@@ -1,0 +1,148 @@
+{
+ "items": [
+  {
+   "accountId": 10314,
+   "dataType": "ozon_adv",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T04:07:36+00:00",
+   "syncEndedAt": "2026-12-05T05:01:15+00:00"
+  },
+  {
+   "accountId": 10314,
+   "dataType": "ozon_report",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T05:01:17+00:00",
+   "syncEndedAt": "2026-12-05T05:01:22+00:00"
+  },
+  {
+   "accountId": 10719,
+   "dataType": "wb_report",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T11:32:58+00:00",
+   "syncEndedAt": "2026-12-05T11:33:01+00:00"
+  },
+  {
+   "accountId": 10720,
+   "dataType": "ozon_adv",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T04:07:37+00:00",
+   "syncEndedAt": "2026-12-05T04:53:06+00:00"
+  },
+  {
+   "accountId": 10720,
+   "dataType": "ozon_report",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T04:53:08+00:00",
+   "syncEndedAt": "2026-12-05T04:53:13+00:00"
+  },
+  {
+   "accountId": 10721,
+   "dataType": "ozon_adv",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T04:07:37+00:00",
+   "syncEndedAt": "2026-12-05T04:41:04+00:00"
+  },
+  {
+   "accountId": 10721,
+   "dataType": "ozon_report",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T14:17:13+00:00",
+   "syncEndedAt": "2026-12-05T14:17:16+00:00"
+  },
+  {
+   "accountId": 10783,
+   "dataType": "wb_report",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T11:36:17+00:00",
+   "syncEndedAt": "2026-12-05T11:36:21+00:00"
+  },
+  {
+   "accountId": 11320,
+   "dataType": "wb_report",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T11:31:41+00:00",
+   "syncEndedAt": "2026-12-05T11:31:43+00:00"
+  },
+  {
+   "accountId": 18179,
+   "dataType": "wb_report",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T11:30:41+00:00",
+   "syncEndedAt": "2026-12-05T11:30:44+00:00"
+  },
+  {
+   "accountId": 22213,
+   "dataType": "wb_report",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T11:27:12+00:00",
+   "syncEndedAt": "2026-12-05T11:27:15+00:00"
+  },
+  {
+   "accountId": 28798,
+   "dataType": "ym_netting_payments",
+   "status": "incomplete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-02",
+   "syncStartedAt": "2026-12-05T09:10:45+00:00",
+   "syncEndedAt": "2026-12-05T09:11:36+00:00"
+  },
+  {
+   "accountId": 28798,
+   "dataType": "ym_report",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T09:15:16+00:00",
+   "syncEndedAt": "2026-12-05T09:15:19+00:00"
+  },
+  {
+   "accountId": 28798,
+   "dataType": "ym_service_cost",
+   "status": "incomplete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": null,
+   "syncStartedAt": "2026-12-05T09:10:45+00:00",
+   "syncEndedAt": "2026-12-05T09:15:13+00:00"
+  },
+  {
+   "accountId": 31434,
+   "dataType": "ozon_adv",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T04:07:37+00:00",
+   "syncEndedAt": "2026-12-05T04:30:18+00:00"
+  },
+  {
+   "accountId": 31434,
+   "dataType": "ozon_report",
+   "status": "complete",
+   "checkedDate": "2026-12-04",
+   "lastDataDate": "2026-12-04",
+   "syncStartedAt": "2026-12-05T04:40:24+00:00",
+   "syncEndedAt": "2026-12-05T04:40:30+00:00"
+  }
+ ]
+}

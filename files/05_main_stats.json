@@ -1,0 +1,262 @@
+{
+ "stats": {
+  "realisation": 60300716.45,
+  "sales": 22304014.73,
+  "toTransfer": 7140012.69,
+  "returns": 7109926.55,
+  "costOfSales": 15347911.87,
+  "fines": 7175.94,
+  "compensationForSubstitutedGoods": 0,
+  "reimbursementOfTransportationCosts": 0,
+  "paymentForMarriageAndLostGoods": 0,
+  "logistics": 4771300.79,
+  "rejectionsAndReturns": 11819,
+  "totalSales": 9501,
+  "tax": 13076.9,
+  "taxBase": 20896946.58,
+  "profit": 4816722.26,
+  "profitWithoutExpense": 4816722.26,
+  "ordersCount": 27061,
+  "orders": 192141960.88,
+  "returnsCount": 10799,
+  "salesCount": 10504,
+  "refunds": 1003,
+  "storage": 94279.43,
+  "advertisingExpense": 4728142.57,
+  "advertisingExpenseBonus": 35051,
+  "advertisingExpenseSum": 4763193.57,
+  "commission": 26507818.92,
+  "acquiring": 588857.44,
+  "acceptanceSum": 0,
+  "expense": 0,
+  "otherDeduction": 895317.8,
+  "capitalizationByCost": 122396098.45,
+  "capitalizationByPrice": 376112935.03,
+  "averageCapitalizationByCost": 125787662.46,
+  "compensation": 34877731.76,
+  "stockBalance": 75253,
+  "stockBalanceInWh": 48003,
+  "stockBalanceInWayFromClient": 5978,
+  "stockBalanceInWayToClient": 21272,
+  "userWarehouseStockBalance": 0,
+  "userWarehouseCapitalizationByCost": 0,
+  "stockBalanceOverall": 75253,
+  "wbFinalReward": 2197528.84,
+  "selfBuyoutProfitAdjustment": 0,
+  "selfBuyoutCashback": 0,
+  "selfBuyoutAmount": 0,
+  "selfBuyoutQty": 0,
+  "fbsStockBalance": 92239,
+  "fbsCapitalizationByCost": 134391357.78,
+  "commissionAcquiring": 598488.3,
+  "nominalCommission": 30018166.15,
+  "loyaltyDiscount": 0,
+  "feeBenefitDiscount": 0,
+  "mpDiscount": -4108999.87,
+  "salesCorrection": 0,
+  "compensationPoints": 33887701.85,
+  "compensationPointsOzon": 33881640.85,
+  "compensationPointsYm": 6061,
+  "lamodaCoupon": 0,
+  "commissionDiscount": 0,
+  "cost": 1615.4,
+  "averageLogisticsCost": 502.19,
+  "averageProfitPerPiece": 506.97,
+  "averagePriceAfterSPP": 2347.54,
+  "averagePriceBeforeSPP": 6346.78,
+  "averageRedemption": 44.56,
+  "profitability": 7.99,
+  "marginality": 7.99,
+  "marginalityWithoutExpense": 7.99,
+  "roi": 31.38,
+  "drr": 7.84,
+  "drrz": 2.46,
+  "drrBonus": 0.06,
+  "drrSum": 7.9,
+  "wbCompensationAmount": 37996701.72,
+  "logisticsShare": 7.91,
+  "storageShare": 0.16,
+  "salesTurnover": 55.44,
+  "gmroi": 3.83,
+  "gmroiYear": 199.67,
+  "ordersTurnover": 19.47,
+  "expensesShare": 0,
+  "otherDeductionShare": 1.48,
+  "costOfSalesShare": 25.45,
+  "taxShare": 0.02,
+  "commissionShare": 43.96,
+  "finesShare": 0.01,
+  "compensationShare": 57.84,
+  "acceptanceSumShare": 0,
+  "orderPrice": 7100.33,
+  "totalPaid": 20414674.68,
+  "customMetrics": {
+   "customMetric4364": 23.59,
+   "customMetric4354": 31.38,
+   "customMetric4353": 0.31,
+   "customMetric163": 63.01
+  }
+ },
+ "financialMod": false,
+ "fromCache": false,
+ "profitDetalization": [
+  {
+   "title": "Реализация",
+   "amount": 60300716.45
+  },
+  {
+   "title": "Купон Lamoda",
+   "amount": 0
+  },
+  {
+   "title": "Коррекции продаж",
+   "amount": 0
+  },
+  {
+   "title": "Компенсации без баллов",
+   "amount": 990029.91
+  },
+  {
+   "title": "Скидка на комиссионное вознаграждение",
+   "amount": 0
+  },
+  {
+   "title": "Номинальная комиссия",
+   "amount": -30018166.15
+  },
+  {
+   "title": "Эквайринг",
+   "amount": -598488.3
+  },
+  {
+   "title": "Возврат комиссии",
+   "amount": 0
+  },
+  {
+   "title": "Скидка за вызовы и награды",
+   "amount": 0
+  },
+  {
+   "title": "Логистика",
+   "amount": -4771300.79
+  },
+  {
+   "title": "Хранение",
+   "amount": -94279.43
+  },
+  {
+   "title": "Платная приемка",
+   "amount": 0
+  },
+  {
+   "title": "Прочие удержания",
+   "amount": -895317.8
+  },
+  {
+   "title": "Себестоимость продаж",
+   "amount": -15347911.87
+  },
+  {
+   "title": "Операционные расходы",
+   "amount": 0
+  },
+  {
+   "title": "Налоги",
+   "amount": -13076.9
+  },
+  {
+   "title": "Штрафы",
+   "amount": -7175.94
+  },
+  {
+   "title": "Реклама",
+   "amount": -4728142.57
+  },
+  {
+   "title": "Расходы на самовыкупы",
+   "amount": 0
+  },
+  {
+   "title": "Разница расчёта",
+   "amount": -164.35
+  }
+ ],
+ "mpDiscountDetalization": [
+  {
+   "title": "СПП",
+   "amount": 4108999.87
+  },
+  {
+   "title": "Баллы за скидки",
+   "amount": 33881640.85
+  },
+  {
+   "title": "Баллы за скидку яндекс маркет",
+   "amount": 6061
+  },
+  {
+   "title": "Купон Lamoda",
+   "amount": 0
+  }
+ ],
+ "compensationDetalization": [
+  {
+   "title": "Товарная компенсация",
+   "amount": 979694.2
+  },
+  {
+   "title": "Добровольная компенсация при возврате",
+   "amount": 10335.71
+  }
+ ],
+ "compensationWithPointsDetalization": [
+  {
+   "title": "Баллы за скидки",
+   "amount": 33881640.85
+  },
+  {
+   "title": "Товарная компенсация",
+   "amount": 979694.2
+  },
+  {
+   "title": "Добровольная компенсация при возврате",
+   "amount": 10335.71
+  },
+  {
+   "title": "Баллы за скидку яндекс маркет",
+   "amount": 6061
+  }
+ ],
+ "advertisingDetalization": [
+  {
+   "title": "Оплата за заказ - все товары",
+   "amount": 3948463.21
+  },
+  {
+   "title": "CPM Единая ставка",
+   "amount": 690373
+  },
+  {
+   "title": "CPM Ручная ставка",
+   "amount": 35000
+  },
+  {
+   "title": "Баннерная рекламная кампания",
+   "amount": 35000
+  },
+  {
+   "title": "ОЗК - поиск и рекомендации",
+   "amount": 13874.36
+  },
+  {
+   "title": "CPC",
+   "amount": 5000
+  },
+  {
+   "title": "Буст продаж",
+   "amount": 432
+  }
+ ],
+ "hasSelfBuyouts": false,
+ "fbsStockUpdatedAt": "2026-12-04T20:21:00+00:00"
+}

@@ -1,0 +1,3 @@
+﻿as_of;master_id;ean;warehouse;stock_state;qty;unit;reserved_qty;defect_qty;source_ref
+2026-11-23;MON-IVET-GR-42;4600000000011;Основной склад;ready_warehouse;120;шт;15;0;1C-REG-001
+2026-11-23;MON-IVET-GR-42;4600000000011;Цех;sewing;80;шт;0;0;1C-PROD-014

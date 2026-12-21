@@ -1,0 +1,2 @@
+﻿production_order_id;master_id;ean;stage;qty_input;qty_expected;qty_done;qty_defect;fabric_article;fabric_consumed;start_date;planned_output_date;actual_output_date;workshop;line_or_team;responsible;status;source_ref
+PO-001;MON-IVET-GR-42;4600000000011;sewing;100;95;40;2;FUT-3N-GR;135;2026-11-18;2026-11-28;;Цех 1;Бригада А;Иванов;in_progress;1C-PROD-014

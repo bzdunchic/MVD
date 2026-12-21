@@ -1,0 +1,1 @@
+{"method": "POST", "path": "/reporting/facets", "body": {"_dimensions": ["accounts", "accountTypes", "brands", "categories", "groups", "legalEntities", "deliveryMethods"]}, "params": null, "at": "20261205_200010_958997"}

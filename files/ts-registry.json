@@ -1,0 +1,2379 @@
+[
+ {
+  "path": "/warehouse/operation/{id}",
+  "method": "GET",
+  "tag": "Складские операции",
+  "summary": "Получение информации об операции склада",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": "WarehouseOperationDetailDto"
+ },
+ {
+  "path": "/warehouse/operation/{id}",
+  "method": "PUT",
+  "tag": "Складские операции",
+  "summary": "Редактировать операцию склада",
+  "params": [
+   "id"
+  ],
+  "body": "WarehouseOperationUpdateDto",
+  "resp": "WarehouseOperationDto"
+ },
+ {
+  "path": "/warehouse/operation/{id}",
+  "method": "DELETE",
+  "tag": "Складские операции",
+  "summary": "Удалить операцию склада",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/warehouse/stock-settings",
+  "method": "GET",
+  "tag": "Склады и остатки",
+  "summary": "Настройка складов расчёта остатков",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/warehouse/stock-settings",
+  "method": "PUT",
+  "tag": "Склады и остатки",
+  "summary": "Обновить набор выключенных складов",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/income/list",
+  "method": "GET",
+  "tag": "Себестоимость",
+  "summary": "Список себестоимости без параметров (устаревший)",
+  "params": [
+   "deliveryMethod",
+   "emptyOnlyDeliveryMethods[]"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/income/list",
+  "method": "POST",
+  "tag": "Себестоимость",
+  "summary": "Список артикулов с себестоимостью и фулфилментом",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/income/costs",
+  "method": "POST",
+  "tag": "Себестоимость",
+  "summary": "Сохранить значения себестоимости и фулфилмента",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/income/cost/set-from-xls",
+  "method": "POST",
+  "tag": "Себестоимость",
+  "summary": "Импорт себестоимости из XLS/XLSX (синхронный, legacy)",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/income/cost-filter-values",
+  "method": "GET",
+  "tag": "Себестоимость",
+  "summary": "Получить доступные значения фильтров для страницы себестоимости (legacy)",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/report/v2",
+  "method": "POST",
+  "tag": "Сводный отчёт и P&L",
+  "summary": "Сводный отчёт V2",
+  "params": [
+   "xls"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/report/detalization",
+  "method": "POST",
+  "tag": "Сводный отчёт и P&L",
+  "summary": "Детализация агрегированных данных (компенсации, комиссии, логистика и т.п.)",
+  "params": [],
+  "body": "ReportDetalizationRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/report/pnl/v2",
+  "method": "POST",
+  "tag": "Сводный отчёт и P&L",
+  "summary": "Получить отчёт P&L (Profit & Loss) V2",
+  "params": [
+   "xls"
+  ],
+  "body": "PnlReportV2RequestDto",
+  "resp": null
+ },
+ {
+  "path": "/rnp/article",
+  "method": "GET",
+  "tag": "РНП — Настройки",
+  "summary": "Список артикулов РНП",
+  "params": [
+   "page",
+   "limit",
+   "withSales"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/rnp/article",
+  "method": "POST",
+  "tag": "РНП — Настройки",
+  "summary": "Добавить артикулы в РНП",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/rnp/article",
+  "method": "DELETE",
+  "tag": "РНП — Настройки",
+  "summary": "Удалить артикулы из РНП",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/rnp-import/template",
+  "method": "POST",
+  "tag": "РНП — Импорт",
+  "summary": "Скачать шаблон Excel для импорта данных РНП",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/rnp-import/import",
+  "method": "POST",
+  "tag": "РНП — Импорт",
+  "summary": "Импорт данных РНП из Excel файла",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/rnp/plan-data",
+  "method": "PUT",
+  "tag": "РНП — Отчёт",
+  "summary": "Ввод плановых значений РНП по артикулу и дате",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/rnp-report/v2/summary",
+  "method": "POST",
+  "tag": "РНП — Отчёт",
+  "summary": "Сводные данные РНП (v2)",
+  "params": [
+   "export",
+   "xls"
+  ],
+  "body": "RnpSummaryRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/rnp-report/v2/filter-values",
+  "method": "GET",
+  "tag": "РНП — Отчёт",
+  "summary": "Данные для фильтров РНП (v2)",
+  "params": [],
+  "body": null,
+  "resp": "RnpFilterValuesDto"
+ },
+ {
+  "path": "/rnp-report/v2/totals",
+  "method": "POST",
+  "tag": "РНП — Отчёт",
+  "summary": "Сводные totals РНП по артикулам (v2)",
+  "params": [],
+  "body": "RnpReportTotalsRequestDto",
+  "resp": "RnpReportTotalsResponseDto"
+ },
+ {
+  "path": "/rnp-report/v2",
+  "method": "POST",
+  "tag": "РНП — Отчёт",
+  "summary": "Данные РНП по артикулам (v2)",
+  "params": [
+   "export",
+   "xls"
+  ],
+  "body": "RnpReportRequestDto",
+  "resp": "RnpReportV2ResponseDto"
+ },
+ {
+  "path": "/rnp/user-data",
+  "method": "PUT",
+  "tag": "РНП — Отчёт",
+  "summary": "Ручной ввод фактических данных РНП по артикулу и дате",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/warehouse/article-mapping/import",
+  "method": "POST",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Импорт маппинга артикулов из XLSX",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/warehouse/article-mapping/export",
+  "method": "GET",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Экспорт маппинга артикулов в XLSX",
+  "params": [
+   "vendorCodes[]",
+   "sizes[]",
+   "accounts[]",
+   "bySize"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/warehouse/article-mapping",
+  "method": "GET",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Список маппинга артикулов склада",
+  "params": [
+   "page",
+   "limit",
+   "vendorCodes[]",
+   "sizes[]",
+   "accounts[]",
+   "sort[]",
+   "bySize"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/warehouse/article-mapping/filter-aggregation",
+  "method": "GET",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Получение доступных значений фильтров маппинга артикулов",
+  "params": [],
+  "body": null,
+  "resp": "FilterAggregationDto"
+ },
+ {
+  "path": "/warehouse/my/meta",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получить метаданные истории складских остатков",
+  "params": [],
+  "body": "MyWarehousesFiltersRequestDto",
+  "resp": "MyWarehousesMetaResponseDto"
+ },
+ {
+  "path": "/warehouse/my/dynamics",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получить динамику складских остатков",
+  "params": [],
+  "body": "MyWarehousesFiltersRequestDto",
+  "resp": "MyWarehousesDynamicsResponseDto"
+ },
+ {
+  "path": "/warehouse/my/summary",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получить сводку складских остатков",
+  "params": [],
+  "body": "MyWarehousesFiltersRequestDto",
+  "resp": "MyWarehousesSummaryResponseDto"
+ },
+ {
+  "path": "/warehouse/my/distribution/categories",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получить распределение остатков по категориям",
+  "params": [],
+  "body": "MyWarehousesFiltersRequestDto",
+  "resp": "MyWarehousesCategoryDistributionResponseDto"
+ },
+ {
+  "path": "/warehouse/my/distribution/warehouses",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получить распределение остатков по складам",
+  "params": [],
+  "body": "MyWarehousesFiltersRequestDto",
+  "resp": "MyWarehousesWarehouseDistributionResponseDto"
+ },
+ {
+  "path": "/warehouse/my/warehouses",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получить таблицу собственных складов",
+  "params": [],
+  "body": "MyWarehousesFiltersRequestDto",
+  "resp": "MyWarehousesListResponseDto"
+ },
+ {
+  "path": "/warehouse/my/facets",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получить фасеты вкладки «Мои склады»",
+  "params": [],
+  "body": "MyWarehousesFiltersRequestDto",
+  "resp": "MyWarehousesFacetsResponseDto"
+ },
+ {
+  "path": "/warehouse/my/widgets/in-transit",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получить виджет поставок в пути",
+  "params": [],
+  "body": "MyWarehousesFiltersRequestDto",
+  "resp": "MyWarehousesInTransitWidgetResponseDto"
+ },
+ {
+  "path": "/warehouse/my/widgets/transfers",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получить виджет перемещений за период",
+  "params": [],
+  "body": "MyWarehousesFiltersRequestDto",
+  "resp": "MyWarehousesTransfersWidgetResponseDto"
+ },
+ {
+  "path": "/warehouse/my/operations/preview",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получить превью последних операций",
+  "params": [],
+  "body": "MyWarehousesFiltersRequestDto",
+  "resp": "MyWarehousesOperationsPreviewResponseDto"
+ },
+ {
+  "path": "/warehouse/operation/article/list",
+  "method": "POST",
+  "tag": "Складские операции",
+  "summary": "Получить список warehouse артикулов для операций (v2)",
+  "params": [],
+  "body": "ArticleListRequestDto",
+  "resp": "ArticleListResponseDto"
+ },
+ {
+  "path": "/warehouse/operation/article/filter-aggregation",
+  "method": "GET",
+  "tag": "Складские операции",
+  "summary": "Получить данные для фильтров warehouse артикулов",
+  "params": [
+   "notEmpty"
+  ],
+  "body": null,
+  "resp": "ArticleFilterAggregationDto"
+ },
+ {
+  "path": "/warehouse/operation/list",
+  "method": "POST",
+  "tag": "Складские операции",
+  "summary": "Получить список операций склада",
+  "params": [],
+  "body": "WarehouseOperationListRequestDto",
+  "resp": "WarehouseOperationListResponseDto"
+ },
+ {
+  "path": "/warehouse/operation/filter-aggregation",
+  "method": "GET",
+  "tag": "Складские операции",
+  "summary": "Получить данные для фильтров операций",
+  "params": [],
+  "body": null,
+  "resp": "WarehouseOperationFilterAggregationDto"
+ },
+ {
+  "path": "/warehouse/operation/facets",
+  "method": "POST",
+  "tag": "Складские операции",
+  "summary": "Получить фасеты операций склада",
+  "params": [],
+  "body": "WarehouseOperationFacetsRequestDto",
+  "resp": "WarehouseOperationFacetsResponseDto"
+ },
+ {
+  "path": "/warehouse/operation",
+  "method": "POST",
+  "tag": "Складские операции",
+  "summary": "Создать операцию склада",
+  "params": [],
+  "body": "WarehouseOperationCreateDto",
+  "resp": null
+ },
+ {
+  "path": "/warehouse/operation/batch",
+  "method": "DELETE",
+  "tag": "Складские операции",
+  "summary": "Массовое удаление операций склада",
+  "params": [],
+  "body": "BatchDeleteOperationRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/warehouse/operation/batch",
+  "method": "PATCH",
+  "tag": "Складские операции",
+  "summary": "Массовые действия над операциями склада",
+  "params": [],
+  "body": "BatchOperationRequestDto",
+  "resp": "BatchOperationResponseDto"
+ },
+ {
+  "path": "/warehouse/operation/{id}/recalculate-costs",
+  "method": "POST",
+  "tag": "Складские операции",
+  "summary": "Пересчитать себестоимость позиций операции",
+  "params": [
+   "id"
+  ],
+  "body": "RecalculateOperationCostsRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/warehouse/operation/import",
+  "method": "POST",
+  "tag": "Складские операции",
+  "summary": "Парсинг артикулов из файла",
+  "params": [],
+  "body": null,
+  "resp": "WarehouseOperationImportResponseDto"
+ },
+ {
+  "path": "/warehouse/operation/{id}/financial-operations",
+  "method": "POST",
+  "tag": "Складские операции",
+  "summary": "Связать финансовые операции со складской операцией",
+  "params": [
+   "id"
+  ],
+  "body": "LinkFinancialOperationsRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/warehouse/stock-balance/v2/settings",
+  "method": "GET",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Получить настройки колонок остатков",
+  "params": [],
+  "body": null,
+  "resp": "StockBalanceColumnSettingsDto"
+ },
+ {
+  "path": "/warehouse/stock-balance/v2/settings",
+  "method": "PUT",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Обновить настройки колонок остатков",
+  "params": [],
+  "body": "StockBalanceColumnSettingsUpdateDto",
+  "resp": "StockBalanceColumnSettingsDto"
+ },
+ {
+  "path": "/warehouse",
+  "method": "GET",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Получение списка складов",
+  "params": [
+   "page",
+   "limit",
+   "sort",
+   "direction",
+   "marketplace-only",
+   "user-only",
+   "platforms",
+   "search"
+  ],
+  "body": null,
+  "resp": "WarehousePaginationDto"
+ },
+ {
+  "path": "/warehouse",
+  "method": "POST",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Создание пользовательского склада",
+  "params": [],
+  "body": "WarehouseCreateDto",
+  "resp": null
+ },
+ {
+  "path": "/warehouse/{id}",
+  "method": "GET",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Получение склада по ID",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": "WarehouseDetailDto"
+ },
+ {
+  "path": "/warehouse/{id}",
+  "method": "PUT",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Обновление склада",
+  "params": [
+   "id"
+  ],
+  "body": "WarehouseUpdateDto",
+  "resp": "WarehouseDto"
+ },
+ {
+  "path": "/warehouse/{id}",
+  "method": "DELETE",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Удаление склада",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/warehouse/stock-balance",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получение остатков на складах по размерам",
+  "params": [],
+  "body": "StockBalanceRequestDto",
+  "resp": "StockBalanceBySizeResponseDto"
+ },
+ {
+  "path": "/warehouse/stock-balance/facets",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получение фасетов остатков на складах",
+  "params": [],
+  "body": "WarehouseStockBalanceFacetsRequestDto",
+  "resp": "WarehouseStockBalanceFacetsResponseDto"
+ },
+ {
+  "path": "/warehouse/stock-balance/by-article",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получение остатков на складах по артикулам",
+  "params": [],
+  "body": "StockBalanceRequestDto",
+  "resp": "StockBalanceByArticleResponseDto"
+ },
+ {
+  "path": "/warehouse/stock-balance/v2",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получение остатков по складам V2",
+  "params": [],
+  "body": "StockBalanceV2RequestDto",
+  "resp": "StockBalanceV2ResponseDto"
+ },
+ {
+  "path": "/warehouse/stock-balance/v2/transit-details",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Детализация транзита по артикулу (тултип) V2",
+  "params": [],
+  "body": "StockBalanceV2TransitDetailsRequestDto",
+  "resp": "StockBalanceV2TransitDetailsResponseDto"
+ },
+ {
+  "path": "/warehouse/stock-balance/v2/warehouses",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получение шапки (списка складов) для остатков V2",
+  "params": [],
+  "body": "StockBalanceV2WarehousesRequestDto",
+  "resp": "StockBalanceV2WarehousesResponseDto"
+ },
+ {
+  "path": "/warehouse/user",
+  "method": "GET",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Получение пользовательских складов",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/warehouse/stock-balance/filter-aggregation",
+  "method": "GET",
+  "tag": "Склады и остатки",
+  "summary": "Получение фильтров для остатков на складах",
+  "params": [
+   "warehouseIds[]"
+  ],
+  "body": null,
+  "resp": "StockBalanceFilterAggregationDto"
+ },
+ {
+  "path": "/warehouse/{id}/stock-balance",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получение остатков на складе по размерам",
+  "params": [
+   "id"
+  ],
+  "body": "StockBalanceRequestDto",
+  "resp": "StockBalanceBySizeResponseDto"
+ },
+ {
+  "path": "/warehouse/{id}/stock-balance/by-article",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получение остатков на конкретном складе",
+  "params": [
+   "id"
+  ],
+  "body": "StockBalanceByArticleSortRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/warehouse/stock-balance/export",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Экспорт остатков склада в XLSX",
+  "params": [],
+  "body": "StockBalanceExportRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/warehouse/operation/export",
+  "method": "POST",
+  "tag": "Складские операции",
+  "summary": "Запустить экспорт складских операций",
+  "params": [],
+  "body": "WarehouseOperationsExportRequestDto",
+  "resp": "WarehouseExportResponseDto"
+ },
+ {
+  "path": "/warehouse/operation/{id}/export",
+  "method": "POST",
+  "tag": "Складские операции",
+  "summary": "Запустить экспорт позиций складской операции",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": "WarehouseExportResponseDto"
+ },
+ {
+  "path": "/warehouse/settings/accounts",
+  "method": "GET",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Получить настройки складов для всех аккаунтов",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/warehouse/settings/accounts",
+  "method": "PUT",
+  "tag": "Склады — справочник и настройки",
+  "summary": "Массовое обновление настроек складов для аккаунтов",
+  "params": [],
+  "body": "SaveWarehouseAccountSettingsBulkDto",
+  "resp": null
+ },
+ {
+  "path": "/rnp-report/v2/heat-map",
+  "method": "POST",
+  "tag": "РНП — Отчёт",
+  "summary": "Тепловая карта РНП v2 (несколько метрик)",
+  "params": [],
+  "body": "RnpHeatMapV2RequestDto",
+  "resp": "RnpHeatMapV2ResponseDto"
+ },
+ {
+  "path": "/rnp/settings/operational-expenses",
+  "method": "GET",
+  "tag": "РНП — Настройки",
+  "summary": "Получить настройку учёта операционных расходов в прогнозных метриках",
+  "params": [],
+  "body": null,
+  "resp": "OperationalExpensesSettingsResponseDto"
+ },
+ {
+  "path": "/rnp/settings/operational-expenses",
+  "method": "PUT",
+  "tag": "РНП — Настройки",
+  "summary": "Изменить настройку учёта операционных расходов в прогнозных метриках",
+  "params": [],
+  "body": "OperationalExpensesSettingsUpdateDto",
+  "resp": "OperationalExpensesSettingsResponseDto"
+ },
+ {
+  "path": "/rnp/settings/other-deductions",
+  "method": "GET",
+  "tag": "РНП — Настройки",
+  "summary": "Получить настройку учёта прочих удержаний в прогнозных метриках",
+  "params": [],
+  "body": null,
+  "resp": "OtherDeductionsSettingsResponseDto"
+ },
+ {
+  "path": "/rnp/settings/other-deductions",
+  "method": "PUT",
+  "tag": "РНП — Настройки",
+  "summary": "Изменить настройку учёта прочих удержаний в прогнозных метриках",
+  "params": [],
+  "body": "OtherDeductionsSettingsUpdateDto",
+  "resp": "OtherDeductionsSettingsResponseDto"
+ },
+ {
+  "path": "/rnp/report-status",
+  "method": "GET",
+  "tag": "РНП — Отчёт",
+  "summary": "Статус генерации РНП-отчёта",
+  "params": [],
+  "body": null,
+  "resp": "RnpReportStatusDto"
+ },
+ {
+  "path": "/rnp-report/v2/grouped/comments",
+  "method": "POST",
+  "tag": "РНП — Отчёт",
+  "summary": "Количество комментариев по группам сводной РНП",
+  "params": [],
+  "body": "RnpGroupedCommentsRequestDto",
+  "resp": "RnpGroupedCommentsResponseDto"
+ },
+ {
+  "path": "/rnp-report/v2/grouped",
+  "method": "POST",
+  "tag": "РНП — Отчёт",
+  "summary": "Сводная РНП по разрезам",
+  "params": [],
+  "body": "RnpGroupedReportRequestDto",
+  "resp": "RnpGroupedReportResponseDto"
+ },
+ {
+  "path": "/rnp-report/v2/grouped/export",
+  "method": "POST",
+  "tag": "РНП — Отчёт",
+  "summary": "Запустить фоновую xlsx-выгрузку сводной РНП по разрезам",
+  "params": [],
+  "body": "RnpGroupedExportRequestDto",
+  "resp": "RnpExportResponseDto"
+ },
+ {
+  "path": "/rnp-report/v2/grouped/stock-detail",
+  "method": "POST",
+  "tag": "РНП — Отчёт",
+  "summary": "Детализация остатков по складам для строки сводной РНП",
+  "params": [],
+  "body": "RnpGroupedStockDetailRequestDto",
+  "resp": "RnpGroupedStockDetailResponseDto"
+ },
+ {
+  "path": "/rnp/article/import-from-report",
+  "method": "POST",
+  "tag": "РНП",
+  "summary": "Импорт артикулов РНП из xlsx-файла отчёта",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/rnp/settings/retrospective-period",
+  "method": "GET",
+  "tag": "РНП — Настройки",
+  "summary": "Получить настройку периода ретроспективы для прогнозных метрик РНП",
+  "params": [],
+  "body": null,
+  "resp": "RetrospectivePeriodResponseDto"
+ },
+ {
+  "path": "/rnp/settings/retrospective-period",
+  "method": "PUT",
+  "tag": "РНП — Настройки",
+  "summary": "Изменить период ретроспективы для прогнозных метрик РНП",
+  "params": [],
+  "body": "RetrospectivePeriodUpdateDto",
+  "resp": "RetrospectivePeriodResponseDto"
+ },
+ {
+  "path": "/rnp/article/stock-detail",
+  "method": "POST",
+  "tag": "РНП — Отчёт",
+  "summary": "Детализация остатков по складам для артикула",
+  "params": [],
+  "body": "RnpStockDetailRequestDto",
+  "resp": "RnpStockDetailResponseDto"
+ },
+ {
+  "path": "/rnp/sync-status",
+  "method": "GET",
+  "tag": "РНП — Отчёт",
+  "summary": "Агрегированный статус intraday-прогона РНП по текущему пользователю за сегодня",
+  "params": [],
+  "body": null,
+  "resp": "RnpSyncStatusDto"
+ },
+ {
+  "path": "/reporting/aggregated-view/day",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Агрегированный вид по дням",
+  "params": [],
+  "body": "DayAggregatedViewRequestDto",
+  "resp": "AggregatedViewResponseDto"
+ },
+ {
+  "path": "/reporting/aggregated-view/month",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Агрегированный вид по месяцам",
+  "params": [],
+  "body": "MonthAggregatedViewRequestDto",
+  "resp": "AggregatedViewResponseDto"
+ },
+ {
+  "path": "/reporting/aggregated-view/week",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Агрегированный вид по неделям",
+  "params": [],
+  "body": "WeekAggregatedViewRequestDto",
+  "resp": "AggregatedViewResponseDto"
+ },
+ {
+  "path": "/reporting/aggregated-view/day/export",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Запустить фоновый экспорт агрегированного вида по дням в Excel",
+  "params": [],
+  "body": "DayAggregatedViewExportRequestDto",
+  "resp": "ReportExportResponseDto"
+ },
+ {
+  "path": "/reporting/aggregated-view/week/export",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Запустить фоновый экспорт агрегированного вида по неделям в Excel",
+  "params": [],
+  "body": "WeekAggregatedViewExportRequestDto",
+  "resp": "ReportExportResponseDto"
+ },
+ {
+  "path": "/reporting/aggregated-view/month/export",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Запустить фоновый экспорт агрегированного вида по месяцам в Excel",
+  "params": [],
+  "body": "MonthAggregatedViewExportRequestDto",
+  "resp": "ReportExportResponseDto"
+ },
+ {
+  "path": "/reporting/facets",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Доступные значения фасетных фильтров (аккаунты, бренды, категории, артикулы, группы)",
+  "params": [],
+  "body": "FacetsRequestDto",
+  "resp": "FacetsResponseDto"
+ },
+ {
+  "path": "/reporting/main",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Основной отчёт с данными по товарам, статистике и выручке",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/reporting/main/chart",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Получение данных графика для основного отчёта",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/reporting/main/articles/dynamics",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Дневная динамика по артикулам текущей страницы таблицы (мини-графики)",
+  "params": [],
+  "body": "ArticleDynamicsRequestDto",
+  "resp": "ArticlesDynamicsResponseDto"
+ },
+ {
+  "path": "/reporting/main/widgets",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "TOP-виджеты и структура выручки главного экрана оцифровки",
+  "params": [],
+  "body": "MainWidgetsRequestDto",
+  "resp": "MainWidgetsResponseDto"
+ },
+ {
+  "path": "/report/pnl/export",
+  "method": "POST",
+  "tag": "Сводный отчёт и P&L",
+  "summary": "Запустить фоновый экспорт P&L отчёта в Excel",
+  "params": [],
+  "body": "PnlReportExportRequestDto",
+  "resp": "ReportExportResponseDto"
+ },
+ {
+  "path": "/reporting/main/products",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Таблица товаров страницы оцифровки с пользовательской группировкой",
+  "params": [],
+  "body": null,
+  "resp": "ProductsReportingResponseDto"
+ },
+ {
+  "path": "/reporting/main/products/sizes",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Размерные строки для карточек таблицы товаров оцифровки",
+  "params": [],
+  "body": null,
+  "resp": "ProductSizesResponseDto"
+ },
+ {
+  "path": "/reporting/main/products/export",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "Запустить фоновый экспорт таблицы товаров оцифровки в xlsx",
+  "params": [],
+  "body": null,
+  "resp": "ReportExportResponseDto"
+ },
+ {
+  "path": "/reporting/main/stats",
+  "method": "POST",
+  "tag": "Оцифровка — отчёты",
+  "summary": "KPI-виджеты страницы оцифровки (независимы от группировки таблицы)",
+  "params": [],
+  "body": null,
+  "resp": "StatsReportingResponseDto"
+ },
+ {
+  "path": "/v1/operation/bill/list",
+  "method": "POST",
+  "tag": "Финансы — счета",
+  "summary": "Получить список счетов",
+  "params": [],
+  "body": "BillListRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/bill",
+  "method": "POST",
+  "tag": "Финансы — счета",
+  "summary": "Создать счёт",
+  "params": [],
+  "body": "BillCreateRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/bill/{id}",
+  "method": "PUT",
+  "tag": "Финансы — счета",
+  "summary": "Редактировать счёт",
+  "params": [
+   "id"
+  ],
+  "body": "BillUpdateRequestDto",
+  "resp": "BillDto"
+ },
+ {
+  "path": "/v1/operation/bill/{id}",
+  "method": "DELETE",
+  "tag": "Финансы — счета",
+  "summary": "Удалить счёт",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/bill/balance",
+  "method": "GET",
+  "tag": "Финансы — счета",
+  "summary": "Получить балансы счетов",
+  "params": [
+   "bills[]",
+   "legalEntities[]"
+  ],
+  "body": null,
+  "resp": "BillBalanceResponseDto"
+ },
+ {
+  "path": "/v1/operation/bill/export",
+  "method": "POST",
+  "tag": "Финансы — счета",
+  "summary": "Экспорт счетов в Excel",
+  "params": [],
+  "body": "BillExportRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/counterparty/list",
+  "method": "POST",
+  "tag": "Финансы — контрагенты",
+  "summary": "Получить список контрагентов",
+  "params": [],
+  "body": "CounterpartyListRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/counterparty/{id}",
+  "method": "GET",
+  "tag": "Финансы — контрагенты",
+  "summary": "Получить карточку контрагента",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": "CounterpartyDetailDto"
+ },
+ {
+  "path": "/v1/operation/counterparty/{id}",
+  "method": "PUT",
+  "tag": "Финансы — контрагенты",
+  "summary": "Редактировать контрагента",
+  "params": [
+   "id"
+  ],
+  "body": "CounterpartyUpdateRequestDto",
+  "resp": "CounterpartyDto"
+ },
+ {
+  "path": "/v1/operation/counterparty/{id}",
+  "method": "DELETE",
+  "tag": "Финансы — контрагенты",
+  "summary": "Удалить контрагента",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/counterparty",
+  "method": "PUT",
+  "tag": "Финансы — операции",
+  "summary": "Установить контрагента операции",
+  "params": [],
+  "body": "OperationAddCounterpartyRequestDto",
+  "resp": "OperationDto"
+ },
+ {
+  "path": "/v1/operation/counterparty",
+  "method": "POST",
+  "tag": "Финансы — контрагенты",
+  "summary": "Создать контрагента",
+  "params": [],
+  "body": "CounterpartyCreateRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/counterparty/export",
+  "method": "POST",
+  "tag": "Финансы — контрагенты",
+  "summary": "Экспорт контрагентов в Excel",
+  "params": [],
+  "body": "CounterpartyExportRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/category/list",
+  "method": "POST",
+  "tag": "Финансы — статьи",
+  "summary": "Получить список статей операций",
+  "params": [],
+  "body": "OperationCategoryListRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/category",
+  "method": "PUT",
+  "tag": "Финансы — операции",
+  "summary": "Установить статью операции",
+  "params": [],
+  "body": "OperationAddCategoryRequestDto",
+  "resp": "OperationDto"
+ },
+ {
+  "path": "/v1/operation/category",
+  "method": "POST",
+  "tag": "Финансы — статьи",
+  "summary": "Создать статью",
+  "params": [],
+  "body": "OperationCategoryCreateRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/category/{id}",
+  "method": "PUT",
+  "tag": "Финансы — статьи",
+  "summary": "Редактировать статью",
+  "params": [
+   "id"
+  ],
+  "body": "OperationCategoryUpdateRequestDto",
+  "resp": "OperationCategoryDto"
+ },
+ {
+  "path": "/v1/operation/category/{id}",
+  "method": "DELETE",
+  "tag": "Финансы — статьи",
+  "summary": "Удалить статьи",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/category/export",
+  "method": "POST",
+  "tag": "Финансы — статьи",
+  "summary": "Экспорт статей в Excel",
+  "params": [],
+  "body": "OperationCategoryExportRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/category-group/list",
+  "method": "POST",
+  "tag": "Финансы — статьи",
+  "summary": "Получить список групп статей",
+  "params": [],
+  "body": "OperationCategoryGroupListRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/category-group/{id}",
+  "method": "GET",
+  "tag": "Финансы — статьи",
+  "summary": "Получить состав группы статей",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": "OperationCategoryGroupDetailDto"
+ },
+ {
+  "path": "/v1/operation/category-group/{id}",
+  "method": "PUT",
+  "tag": "Финансы — статьи",
+  "summary": "Редактировать группу статей",
+  "params": [
+   "id"
+  ],
+  "body": "OperationCategoryGroupUpdateRequestDto",
+  "resp": "OperationCategoryGroupDto"
+ },
+ {
+  "path": "/v1/operation/category-group/{id}",
+  "method": "DELETE",
+  "tag": "Финансы — статьи",
+  "summary": "Удалить группу статей",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/category-group",
+  "method": "POST",
+  "tag": "Финансы — статьи",
+  "summary": "Создать группу статей",
+  "params": [],
+  "body": "OperationCategoryGroupCreateRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/filter-values",
+  "method": "POST",
+  "tag": "Финансы — операции",
+  "summary": "Данные для фильтров списка операций",
+  "params": [],
+  "body": "OperationFilterValuesRequestDto",
+  "resp": "OperationFilterValuesDto"
+ },
+ {
+  "path": "/v1/operation/list",
+  "method": "POST",
+  "tag": "Финансы — операции",
+  "summary": "Получить список операций",
+  "params": [],
+  "body": "OperationListRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation",
+  "method": "POST",
+  "tag": "Финансы — операции",
+  "summary": "Создать операцию",
+  "params": [],
+  "body": "OperationCreateRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/{id}",
+  "method": "PUT",
+  "tag": "Финансы — операции",
+  "summary": "Редактировать операцию",
+  "params": [
+   "id"
+  ],
+  "body": "OperationUpdateRequestDto",
+  "resp": "OperationDto"
+ },
+ {
+  "path": "/v1/operation/{id}",
+  "method": "DELETE",
+  "tag": "Финансы — операции",
+  "summary": "Удалить операцию",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/{id}/confirm",
+  "method": "PATCH",
+  "tag": "Финансы — операции",
+  "summary": "Подтвердить / отменить подтверждение операции",
+  "params": [
+   "id"
+  ],
+  "body": "OperationConfirmRequestDto",
+  "resp": "OperationDto"
+ },
+ {
+  "path": "/v1/operation/bulk",
+  "method": "PUT",
+  "tag": "Финансы — операции",
+  "summary": "Массовое редактирование операций",
+  "params": [],
+  "body": "OperationBulkEditRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/bulk",
+  "method": "DELETE",
+  "tag": "Финансы — операции",
+  "summary": "Массовое удаление операций",
+  "params": [],
+  "body": "OperationBulkDeleteRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/{operationId}/distribution",
+  "method": "PUT",
+  "tag": "Финансы — операции",
+  "summary": "Добавить распределение к операции",
+  "params": [
+   "id",
+   "operationId"
+  ],
+  "body": "OperationDistributionDto",
+  "resp": "OperationDto"
+ },
+ {
+  "path": "/v1/operation/distribution-entities",
+  "method": "GET",
+  "tag": "Финансы — операции",
+  "summary": "Получить сущности распределения",
+  "params": [],
+  "body": null,
+  "resp": "OperationDistributionEntitiesDto"
+ },
+ {
+  "path": "/v1/operation/export",
+  "method": "POST",
+  "tag": "Финансы — операции",
+  "summary": "Экспорт операций в Excel",
+  "params": [],
+  "body": "OperationExportRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/history/list",
+  "method": "POST",
+  "tag": "Финансы — операции",
+  "summary": "Список истории изменений операций",
+  "params": [],
+  "body": "OperationHistoryListRequestDto",
+  "resp": "OperationHistoryListDto"
+ },
+ {
+  "path": "/v1/operation/history/filter-values",
+  "method": "POST",
+  "tag": "Финансы — операции",
+  "summary": "Данные для фильтров истории изменений операций",
+  "params": [],
+  "body": "OperationHistoryFilterValuesRequestDto",
+  "resp": "OperationHistoryFilterValuesDto"
+ },
+ {
+  "path": "/v1/operation/import/template",
+  "method": "GET",
+  "tag": "Финансы — импорт операций",
+  "summary": "Скачать файл шаблона операций",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/import/template/1c",
+  "method": "GET",
+  "tag": "Финансы — импорт операций",
+  "summary": "Скачать пример банковской выписки 1С",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/import/file/list",
+  "method": "GET",
+  "tag": "Финансы — импорт операций",
+  "summary": "Получить список файлов импорта",
+  "params": [
+   "page",
+   "limit"
+  ],
+  "body": null,
+  "resp": "OperationImportFileListResponseDto"
+ },
+ {
+  "path": "/v1/operation/import/file/upload",
+  "method": "POST",
+  "tag": "Финансы — импорт операций",
+  "summary": "Загрузить файл для импорта",
+  "params": [],
+  "body": null,
+  "resp": "OperationImportFileInfoDto"
+ },
+ {
+  "path": "/v1/operation/import/file/{id}",
+  "method": "GET",
+  "tag": "Финансы — импорт операций",
+  "summary": "Получить превью данных файла",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/import/file/{id}",
+  "method": "POST",
+  "tag": "Финансы — импорт операций",
+  "summary": "Настроить маппинг колонок и запустить импорт",
+  "params": [
+   "id"
+  ],
+  "body": "ConfigureImportRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/import/file/{id}",
+  "method": "DELETE",
+  "tag": "Финансы — импорт операций",
+  "summary": "Удалить файл импорта",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/import/file/{id}/confirm",
+  "method": "POST",
+  "tag": "Финансы — импорт операций",
+  "summary": "Подтвердить счёт и запустить импорт выписки 1С",
+  "params": [
+   "id"
+  ],
+  "body": "ConfirmBankStatementImportRequestDto",
+  "resp": "ConfirmBankStatementImportResponseDto"
+ },
+ {
+  "path": "/v1/operation/import/errors",
+  "method": "GET",
+  "tag": "Финансы — импорт операций",
+  "summary": "Получить активные ошибки импорта операций",
+  "params": [
+   "page",
+   "limit",
+   "importType",
+   "billId"
+  ],
+  "body": null,
+  "resp": "OperationImportErrorListResponseDto"
+ },
+ {
+  "path": "/v1/operation/import/errors/clear",
+  "method": "POST",
+  "tag": "Финансы — импорт операций",
+  "summary": "Очистить активные ошибки импорта операций",
+  "params": [],
+  "body": "OperationImportErrorClearRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/operation/settings",
+  "method": "GET",
+  "tag": "Финансы — операции",
+  "summary": "Получить настройки операций",
+  "params": [],
+  "body": null,
+  "resp": "FinanceUserSettingsDto"
+ },
+ {
+  "path": "/v1/operation/settings",
+  "method": "PUT",
+  "tag": "Финансы — операции",
+  "summary": "Обновить настройки операций",
+  "params": [],
+  "body": "OperationUserSettingsUpdateRequestDto",
+  "resp": "FinanceUserSettingsDto"
+ },
+ {
+  "path": "/v1/cashflow/filter-values",
+  "method": "POST",
+  "tag": "Финансы — ДДС",
+  "summary": "Данные для фильтров ДДС",
+  "params": [],
+  "body": "CashFlowFilterValuesRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/cashflow/report",
+  "method": "POST",
+  "tag": "Финансы — ДДС",
+  "summary": "Получить отчёт CashFlow",
+  "params": [],
+  "body": "CashFlowReportRequestDto",
+  "resp": "CashFlowReportResponseDto"
+ },
+ {
+  "path": "/v1/cashflow/payment-calendar",
+  "method": "POST",
+  "tag": "Финансы — ДДС",
+  "summary": "Платёжный календарь",
+  "params": [],
+  "body": "PaymentCalendarRequestDto",
+  "resp": "PaymentCalendarResponseDto"
+ },
+ {
+  "path": "/adv/campaigns",
+  "method": "POST",
+  "tag": "Рекламные кампании",
+  "summary": "Список рекламных кампаний с метриками",
+  "params": [
+   "sort_by",
+   "sort_order"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/adv/campaigns/summary",
+  "method": "POST",
+  "tag": "Рекламные кампании",
+  "summary": "Сводная таблица по дням",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/adv/campaigns/report",
+  "method": "POST",
+  "tag": "Рекламные кампании",
+  "summary": "Объединенный отчет по рекламным кампаниям",
+  "params": [],
+  "body": null,
+  "resp": "AdvCampaignReportDto"
+ },
+ {
+  "path": "/adv/campaigns/chart",
+  "method": "POST",
+  "tag": "Рекламные кампании",
+  "summary": "Данные для графика",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/adv/campaigns/{id}",
+  "method": "GET",
+  "tag": "Рекламные кампании",
+  "summary": "Детальная информация о рекламной кампании",
+  "params": [
+   "id",
+   "date_from",
+   "date_to"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/adv/campaigns/{id}/keywords",
+  "method": "GET",
+  "tag": "Рекламные кампании",
+  "summary": "Список ключевых слов кампании",
+  "params": [
+   "id",
+   "date_from",
+   "date_to",
+   "page",
+   "limit"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/adv/campaigns/{id}/keywords/{keyword}/daily",
+  "method": "GET",
+  "tag": "Рекламные кампании",
+  "summary": "Статистика по ключевому слову по дням",
+  "params": [
+   "id",
+   "keyword",
+   "date_from",
+   "date_to"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/adv/campaigns/filter-values",
+  "method": "GET",
+  "tag": "Рекламные кампании",
+  "summary": "Значения для фильтров модуля рекламных кампаний",
+  "params": [
+   "date_from",
+   "date_to"
+  ],
+  "body": null,
+  "resp": "AdvFilterValuesDto"
+ },
+ {
+  "path": "/adv/campaigns/{id}/filter-values",
+  "method": "GET",
+  "tag": "Рекламные кампании",
+  "summary": "Значения фильтров для конкретной рекламной кампании",
+  "params": [
+   "id",
+   "date_from",
+   "date_to"
+  ],
+  "body": null,
+  "resp": "AdvSingleCampaignFilterValuesDto"
+ },
+ {
+  "path": "/adv/campaigns/{id}/full-report",
+  "method": "POST",
+  "tag": "Рекламные кампании",
+  "summary": "Полный отчет по рекламной кампании",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": "AdvCampaignFullReportDto"
+ },
+ {
+  "path": "/adv/campaigns/{id}/total-report",
+  "method": "POST",
+  "tag": "Рекламные кампании",
+  "summary": "Краткий отчет по кампании (только totals)",
+  "params": [
+   "xls",
+   "id"
+  ],
+  "body": null,
+  "resp": "AdvCampaignTotalReportDto"
+ },
+ {
+  "path": "/adv/campaigns/{id}/clusters",
+  "method": "POST",
+  "tag": "Рекламные кампании",
+  "summary": "Список поисковых кластеров кампании или детальная информация по кластеру",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/ozon-adv/campaigns/filter-values",
+  "method": "GET",
+  "tag": "Рекламные кампании Ozon",
+  "summary": "Значения для фильтров рекламных кампаний Ozon",
+  "params": [
+   "date_from",
+   "date_to"
+  ],
+  "body": null,
+  "resp": "OzonAdvFilterValuesDto"
+ },
+ {
+  "path": "/ozon-adv/campaigns/report",
+  "method": "POST",
+  "tag": "Рекламные кампании Ozon",
+  "summary": "Объединенный отчет по рекламным кампаниям Ozon",
+  "params": [],
+  "body": null,
+  "resp": "OzonAdvCampaignReportDto"
+ },
+ {
+  "path": "/ozon-adv/campaigns/{id}/filter-values",
+  "method": "GET",
+  "tag": "Рекламные кампании Ozon",
+  "summary": "Значения фильтров для конкретной кампании Ozon",
+  "params": [
+   "id",
+   "date_from",
+   "date_to"
+  ],
+  "body": null,
+  "resp": "OzonAdvSingleCampaignFilterValuesDto"
+ },
+ {
+  "path": "/ozon-adv/campaigns/{id}/total-report",
+  "method": "POST",
+  "tag": "Рекламные кампании Ozon",
+  "summary": "Краткий отчет по кампании Ozon (только totals)",
+  "params": [
+   "xls",
+   "id"
+  ],
+  "body": null,
+  "resp": "OzonAdvCampaignTotalReportDto"
+ },
+ {
+  "path": "/ozon-adv/campaigns/{id}/full-report",
+  "method": "POST",
+  "tag": "Рекламные кампании Ozon",
+  "summary": "Полный отчет по рекламной кампании Ozon",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": "OzonAdvCampaignFullReportDto"
+ },
+ {
+  "path": "/files/{id}/download",
+  "method": "GET",
+  "tag": "Файлы",
+  "summary": "Скачать файл по ID",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/files/{id}/status",
+  "method": "GET",
+  "tag": "Файлы",
+  "summary": "Получить статус обработки файла по ID",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": "FileStatusResponseDto"
+ },
+ {
+  "path": "/income/export",
+  "method": "POST",
+  "tag": "Себестоимость",
+  "summary": "Запустить экспорт себестоимости в Excel",
+  "params": [],
+  "body": "IncomeCostExportRequestDto",
+  "resp": "IncomeCostExportResponseDto"
+ },
+ {
+  "path": "/income/import",
+  "method": "POST",
+  "tag": "Себестоимость",
+  "summary": "Импорт себестоимости из Excel файла",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/income/facets",
+  "method": "POST",
+  "tag": "Себестоимость",
+  "summary": "Получить доступные значения фильтров для раздела «Себестоимость»",
+  "params": [],
+  "body": "IncomeFacetsRequestDto",
+  "resp": "IncomeFacetsResponseDto"
+ },
+ {
+  "path": "/v1/self-buyout/facets",
+  "method": "POST",
+  "tag": "Самовыкупы",
+  "summary": "Получить доступные значения фильтров раздела «Самовыкупы»",
+  "params": [],
+  "body": "SelfBuyoutFacetsRequestDto",
+  "resp": "SelfBuyoutFacetsResponseDto"
+ },
+ {
+  "path": "/v1/self-buyout/import/template",
+  "method": "GET",
+  "tag": "Самовыкупы",
+  "summary": "Скачать шаблон импорта самовыкупов",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/self-buyout/import",
+  "method": "POST",
+  "tag": "Самовыкупы",
+  "summary": "Импорт самовыкупов из Excel",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/self-buyout/import/errors",
+  "method": "GET",
+  "tag": "Самовыкупы",
+  "summary": "Список импортов самовыкупов (история загрузок и их ошибки)",
+  "params": [
+   "page",
+   "limit",
+   "onlyWithErrors"
+  ],
+  "body": null,
+  "resp": "SelfBuyoutImportListResponseDto"
+ },
+ {
+  "path": "/v1/self-buyout/records/list",
+  "method": "POST",
+  "tag": "Самовыкупы",
+  "summary": "Таблица записей самовыкупов",
+  "params": [],
+  "body": "SelfBuyoutRecordsListRequestDto",
+  "resp": "SelfBuyoutRecordsResponseDto"
+ },
+ {
+  "path": "/v1/self-buyout/records",
+  "method": "POST",
+  "tag": "Самовыкупы",
+  "summary": "Создать запись самовыкупа",
+  "params": [],
+  "body": "CreateSelfBuyoutRecordRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/self-buyout/records/{id}",
+  "method": "PUT",
+  "tag": "Самовыкупы",
+  "summary": "Обновить запись самовыкупа",
+  "params": [
+   "id"
+  ],
+  "body": "UpdateSelfBuyoutRecordRequestDto",
+  "resp": "SelfBuyoutRecordDto"
+ },
+ {
+  "path": "/v1/self-buyout/records/{id}",
+  "method": "DELETE",
+  "tag": "Самовыкупы",
+  "summary": "Удалить запись самовыкупа (мягко)",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/self-buyout/records/bulk-delete",
+  "method": "POST",
+  "tag": "Самовыкупы",
+  "summary": "Массовое удаление записей самовыкупов (мягко)",
+  "params": [],
+  "body": "BulkDeleteSelfBuyoutRecordsRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/stock/daily-export",
+  "method": "GET",
+  "tag": "Склады и остатки",
+  "summary": "Ежедневная выгрузка остатков: ссылка на файл",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/stock/daily-export/download",
+  "method": "GET",
+  "tag": "Склады и остатки",
+  "summary": "Скачивание CSV ежедневной выгрузки остатков",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/stock-history",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получение истории остатков (общий режим)",
+  "params": [],
+  "body": null,
+  "resp": "StockHistoryResponseDto"
+ },
+ {
+  "path": "/stock-history/{nmId}",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Получение истории остатков по товару",
+  "params": [
+   "nmId",
+   "mode"
+  ],
+  "body": null,
+  "resp": "StockHistoryResponseDto"
+ },
+ {
+  "path": "/stock-history/filter-aggregation/{nmId}",
+  "method": "GET",
+  "tag": "Склады и остатки",
+  "summary": "Получение фильтров для товара",
+  "params": [
+   "nmId",
+   "dateFrom",
+   "dateTo",
+   "bySize",
+   "accountId"
+  ],
+  "body": null,
+  "resp": "StockHistoryFilterAggregationDto"
+ },
+ {
+  "path": "/warehouse/history/facets",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Фасеты фильтров истории остатков",
+  "params": [],
+  "body": null,
+  "resp": "StockHistoryFacetsResponseDto"
+ },
+ {
+  "path": "/warehouse/history",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "История остатков (таблица/тепловая карта)",
+  "params": [],
+  "body": null,
+  "resp": "StockHistoryTableResponseDto"
+ },
+ {
+  "path": "/warehouse/history/export",
+  "method": "POST",
+  "tag": "Склады и остатки",
+  "summary": "Экспорт истории остатков (CSV)",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/product-metrics",
+  "method": "GET",
+  "tag": "Метрики товаров",
+  "summary": "Получить справочник метрик товаров",
+  "params": [
+   "context"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/plan-fact/filter-aggregation",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Получение фильтров: артикулы, аккаунты, группы, бренды и категории из планов пользователя",
+  "params": [],
+  "body": "PlanFilterAggregationQueryDto",
+  "resp": "PlanFiltersResponseDto"
+ },
+ {
+  "path": "/plan-fact/{planId}",
+  "method": "GET",
+  "tag": "План-факт",
+  "summary": "Получение плана по ID",
+  "params": [
+   "planId"
+  ],
+  "body": null,
+  "resp": "PlanListItemDto"
+ },
+ {
+  "path": "/plan-fact/{planId}",
+  "method": "DELETE",
+  "tag": "План-факт",
+  "summary": "Удаление плана",
+  "params": [
+   "planId"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/plan-fact/{planId}",
+  "method": "PATCH",
+  "tag": "План-факт",
+  "summary": "Редактирование плана (название и период)",
+  "params": [
+   "planId"
+  ],
+  "body": "PlanUpdateRequestDto",
+  "resp": "PlanResponseDto"
+ },
+ {
+  "path": "/plan-fact/list",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Получение списка планов с пагинацией и фильтрацией",
+  "params": [],
+  "body": "PlanListRequestDto",
+  "resp": "PlanListResponseDto"
+ },
+ {
+  "path": "/plan-fact",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Создание нового плана с артикулами, баркодами и метриками",
+  "params": [],
+  "body": "PlanCreateWithItemsRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/plan-fact/period-facts",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Значения метрик по списку артикулов за произвольный период (для распределения плана)",
+  "params": [],
+  "body": "PlanPeriodFactsRequestDto",
+  "resp": "PlanPeriodFactsResponseDto"
+ },
+ {
+  "path": "/plan-fact/{planId}/products",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Добавление продуктов в существующий план",
+  "params": [
+   "planId"
+  ],
+  "body": "PlanAddProductsRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/plan-fact/{planId}/products/{productId}",
+  "method": "DELETE",
+  "tag": "План-факт",
+  "summary": "Удаление продукта из плана",
+  "params": [
+   "planId",
+   "productId"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/plan-fact/{planId}/pin",
+  "method": "PATCH",
+  "tag": "План-факт",
+  "summary": "Закрепить/открепить план",
+  "params": [
+   "planId"
+  ],
+  "body": null,
+  "resp": "PlanResponseDto"
+ },
+ {
+  "path": "/plan-fact/{planId}/goals",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Массовое обновление целей плана (матрица продукт × метрика)",
+  "params": [
+   "planId"
+  ],
+  "body": "PlanGoalsSyncRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/plan-fact/{planId}/export",
+  "method": "GET",
+  "tag": "План-факт",
+  "summary": "Экспорт плана в XLSX",
+  "params": [
+   "planId"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/plan-fact/{planId}/import",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Импорт продуктов и плановых значений из XLSX файла",
+  "params": [
+   "planId"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/plan-fact/{planId}/metrics",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Синхронизация метрик плана",
+  "params": [
+   "planId"
+  ],
+  "body": "PlanMetricsSyncRequestDto",
+  "resp": "PlanResponseDto"
+ },
+ {
+  "path": "/plan-fact/{planId}/daily-metric",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Фактические значения метрики по продуктам плана и агрегат planTotal по всем строкам; гранулярность день/неделя/месяц",
+  "params": [
+   "planId"
+  ],
+  "body": "PlanDailyMetricRequestDto",
+  "resp": "PlanDailyMetricResponseDto"
+ },
+ {
+  "path": "/plan-fact/metrics",
+  "method": "GET",
+  "tag": "План-факт",
+  "summary": "Каталог метрик, доступных для планирования в План-Факте",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v2/plan-fact/{planId}",
+  "method": "GET",
+  "tag": "План-факт",
+  "summary": "Получить план-факт по ID",
+  "params": [
+   "planId"
+  ],
+  "body": null,
+  "resp": "PlanWithSubjectsDto"
+ },
+ {
+  "path": "/v2/plan-fact/list",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Получить список планов",
+  "params": [],
+  "body": "PlanListRequestDto",
+  "resp": "PlanSubjectsListResponseDto"
+ },
+ {
+  "path": "/v2/plan-fact/distribute",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Предпросмотр распределения целевых значений по субъектам",
+  "params": [],
+  "body": "PlanDistributeRequestDto",
+  "resp": "PlanDistributeResponseDto"
+ },
+ {
+  "path": "/v2/plan-fact/{planId}/goals",
+  "method": "POST",
+  "tag": "План-факт",
+  "summary": "Массовое обновление целей плана на двух уровнях: общий план и субъекты (артикул/вариант)",
+  "params": [
+   "planId"
+  ],
+  "body": "PlanSubjectGoalsSyncRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/ym-adv/campaigns/filter-values",
+  "method": "GET",
+  "tag": "Рекламные кампании Яндекс Маркет",
+  "summary": "Значения для фильтров рекламных кампаний Яндекс Маркет",
+  "params": [
+   "date_from",
+   "date_to"
+  ],
+  "body": null,
+  "resp": "YmAdvFilterValuesDto"
+ },
+ {
+  "path": "/ym-adv/campaigns/{id}/filter-values",
+  "method": "GET",
+  "tag": "Рекламные кампании Яндекс Маркет",
+  "summary": "Значения фильтров для конкретной кампании Яндекс Маркет",
+  "params": [
+   "id",
+   "date_from",
+   "date_to"
+  ],
+  "body": null,
+  "resp": "YmAdvSingleCampaignFilterValuesDto"
+ },
+ {
+  "path": "/ym-adv/campaigns/report",
+  "method": "POST",
+  "tag": "Рекламные кампании Яндекс Маркет",
+  "summary": "Объединенный отчет по рекламным кампаниям Яндекс Маркет",
+  "params": [],
+  "body": null,
+  "resp": "YmAdvCampaignReportDto"
+ },
+ {
+  "path": "/ym-adv/campaigns/{id}/full-report",
+  "method": "POST",
+  "tag": "Рекламные кампании Яндекс Маркет",
+  "summary": "Полный отчет по рекламной кампании Яндекс Маркет",
+  "params": [
+   "id"
+  ],
+  "body": null,
+  "resp": "YmAdvCampaignFullReportDto"
+ },
+ {
+  "path": "/other-deduction/wb/types",
+  "method": "GET",
+  "tag": "Прочие удержания",
+  "summary": "Типы прочих удержаний",
+  "params": [],
+  "body": null,
+  "resp": "OtherDeductionTypesResponseDto"
+ },
+ {
+  "path": "/other-deduction/wb",
+  "method": "GET",
+  "tag": "Прочие удержания",
+  "summary": "Список прочих удержаний",
+  "params": [
+   "wbAccountId[]",
+   "nmId[]",
+   "typeId[]",
+   "dateFrom",
+   "dateTo",
+   "page",
+   "limit"
+  ],
+  "body": null,
+  "resp": "OtherDeductionListResponseDto"
+ },
+ {
+  "path": "/v1/comments/list",
+  "method": "POST",
+  "tag": "Комментарии",
+  "summary": "Получить список комментариев",
+  "params": [],
+  "body": "CommentListRequestDto",
+  "resp": "CommentListResponseDto"
+ },
+ {
+  "path": "/v1/comments/aggregations",
+  "method": "POST",
+  "tag": "Комментарии",
+  "summary": "Получить агрегации по комментариям",
+  "params": [],
+  "body": "CommentAggregationRequestDto",
+  "resp": "CommentAggregationResponseDto"
+ },
+ {
+  "path": "/v1/comments",
+  "method": "POST",
+  "tag": "Комментарии",
+  "summary": "Создать комментарий",
+  "params": [],
+  "body": "CommentCreateRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/comments",
+  "method": "DELETE",
+  "tag": "Комментарии",
+  "summary": "Удалить комментарии",
+  "params": [],
+  "body": "CommentDeleteRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/comments/{id}",
+  "method": "PUT",
+  "tag": "Комментарии",
+  "summary": "Обновить комментарий",
+  "params": [
+   "id"
+  ],
+  "body": "CommentUpdateRequestDto",
+  "resp": "CommentDto"
+ },
+ {
+  "path": "/v1/comments/{id}/favorite",
+  "method": "PATCH",
+  "tag": "Комментарии",
+  "summary": "Переключить избранное",
+  "params": [
+   "id"
+  ],
+  "body": "CommentToggleFavoriteRequestDto",
+  "resp": "CommentDto"
+ },
+ {
+  "path": "/v1/comments/count-by-articles",
+  "method": "POST",
+  "tag": "Комментарии",
+  "summary": "Количество комментариев по артикулам",
+  "params": [],
+  "body": "CommentCountByArticlesRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/comments/chart-count-by-date",
+  "method": "POST",
+  "tag": "Комментарии",
+  "summary": "Количество комментариев по датам",
+  "params": [],
+  "body": "CommentChartCountByDateRequestDto",
+  "resp": null
+ },
+ {
+  "path": "/v1/comments/articles",
+  "method": "POST",
+  "tag": "Комментарии",
+  "summary": "Список артикулов для select-формы",
+  "params": [],
+  "body": "CommentArticlesRequestDto",
+  "resp": "CommentArticlesResponseDto"
+ },
+ {
+  "path": "/v1/data-readiness",
+  "method": "GET",
+  "tag": "Готовность данных",
+  "summary": "Получить статус готовности данных по аккаунтам",
+  "params": [
+   "accounts[]",
+   "dataTypes[]"
+  ],
+  "body": null,
+  "resp": "DataReadinessResponseDto"
+ },
+ {
+  "path": "/v1/module-article/list",
+  "method": "POST",
+  "tag": "Подборка товаров репрайсера",
+  "summary": "Каталог товаров, доступных модулю",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/module-article/stats",
+  "method": "GET",
+  "tag": "Подборка товаров репрайсера",
+  "summary": "Счётчики товаров модуля",
+  "params": [
+   "module"
+  ],
+  "body": null,
+  "resp": "ModuleArticleStatsDto"
+ },
+ {
+  "path": "/v1/module-article",
+  "method": "POST",
+  "tag": "Подборка товаров репрайсера",
+  "summary": "Добавить товары в подборку модуля",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/module-article",
+  "method": "DELETE",
+  "tag": "Подборка товаров репрайсера",
+  "summary": "Убрать товары из подборки модуля",
+  "params": [],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/module-article/facets",
+  "method": "POST",
+  "tag": "Подборка товаров репрайсера",
+  "summary": "Фасеты панели выбора товаров модуля",
+  "params": [],
+  "body": null,
+  "resp": "ModuleArticleFacetsResponseDto"
+ },
+ {
+  "path": "/v1/module-article/export",
+  "method": "GET",
+  "tag": "Подборка товаров репрайсера",
+  "summary": "Выгрузить подборку товаров модуля в xlsx",
+  "params": [
+   "module"
+  ],
+  "body": null,
+  "resp": null
+ },
+ {
+  "path": "/v1/module-article/export",
+  "method": "POST",
+  "tag": "Подборка товаров репрайсера",
+  "summary": "Запустить выгрузку каталога товаров модуля в xlsx",
+  "params": [],
+  "body": null,
+  "resp": "ModuleArticleExportResponseDto"
+ },
+ {
+  "path": "/v1/module-article/import-file",
+  "method": "POST",
+  "tag": "Подборка товаров репрайсера",
+  "summary": "Импортировать товары в подборку модуля из файла",
+  "params": [],
+  "body": null,
+  "resp": "ModuleArticleImportResultDto"
+ }
+]
