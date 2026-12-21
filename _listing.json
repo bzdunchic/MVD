@@ -1,0 +1,2234 @@
+[
+ {
+  "path": "/00_step0_report.json",
+  "type": "file",
+  "name": "00_step0_report.json",
+  "created": "2026-12-05T21:26:55+00:00",
+  "modified": "2026-12-05T21:26:55+00:00",
+  "size": 30735,
+  "mime_type": "application/json",
+  "md5": "e35bd5ac882ddf8e07b54dd45d48aa74",
+  "sha256": "20bb8b04712ba4dbb9cbfc3263c36858b77b42b13a7f9fc3d99f17f97971f6cd",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:eda1362478481fb1b70ad08afa87552e37aaae3f8414a56da48f37355db40d08",
+  "revision": 1796506015436680,
+  "comment_ids": {
+   "public_resource": "1495374130:eda1362478481fb1b70ad08afa87552e37aaae3f8414a56da48f37355db40d08",
+   "private_resource": "1495374130:eda1362478481fb1b70ad08afa87552e37aaae3f8414a56da48f37355db40d08"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/42cf5ec3b9f5d3a099c036474a01f4be2580aaee5a0688e4af75459e92b42518/6b14ba54/4H31Np8W7G9GZMLiFBoEFSg_ORxfQB1PHDeLOvDY6ii49ewHKojc06kYYLnAaCcRL9Yav_6OQ-lomxfkEujOrw%3D%3D?uid=0&filename=00_step0_report.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=30735&hid=602494b399d72db0be54eb856eaacc33&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=e35bd5ac882ddf8e07b54dd45d48aa74"
+ },
+ {
+  "path": "/00_ФАКТУРА_TRUESTATS.md",
+  "type": "file",
+  "name": "00_ФАКТУРА_TRUESTATS.md",
+  "created": "2026-12-05T21:26:48+00:00",
+  "modified": "2026-12-05T21:26:48+00:00",
+  "size": 14768,
+  "mime_type": "text/plain",
+  "md5": "1644ca363071ffb2070c6eaedad130f6",
+  "sha256": "9173b8a8a175afa74b14aa2a52ba4e9af68266a4850ec4ad9e4e9dcef2a85be0",
+  "preview": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "compressed",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/ca3a260d79c74f7a85c71ad6ac05a03b5fa227e888f21f0463bd08e4f5113b26/6b14ba54/zQRr9JyOLVRHCgRUTO2yNDTPbzOgmfATtdeFV318h4GXGOYj-56_3esFS5zjbtTlPh7TgDu-h9hEEtHwPKcvYw%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:0ab5b2668c670c37298dfe358f47ff6eedd5e9c1a2871f6a6653d4512726bb1e",
+  "revision": 1796506010155737,
+  "comment_ids": {
+   "public_resource": "1495374130:0ab5b2668c670c37298dfe358f47ff6eedd5e9c1a2871f6a6653d4512726bb1e",
+   "private_resource": "1495374130:0ab5b2668c670c37298dfe358f47ff6eedd5e9c1a2871f6a6653d4512726bb1e"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/0a4211b25e08648a0bf247eae7b2558e645d5a2722074c7de0e265981d095785/6b14ba54/4H31Np8W7G9GZMLiFBoEFUFwkLvkqwa-xtxVJkW2Bg_cUpeWKs1ctHDtUzom5GD0vWhPevo-qRS6pjgCNigvIg%3D%3D?uid=0&filename=00_%D0%A4%D0%90%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_TRUESTATS.md&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=14768&hid=c615fdaed7cae0ea564a33d2d7f0d3fa&media_type=compressed&tknv=v3&is_direct_zip_experiment=1&etag=1644ca363071ffb2070c6eaedad130f6"
+ },
+ {
+  "path": "/01_data_readiness.json",
+  "type": "file",
+  "name": "01_data_readiness.json",
+  "created": "2026-12-05T21:26:54+00:00",
+  "modified": "2026-12-05T21:26:54+00:00",
+  "size": 3953,
+  "mime_type": "application/json",
+  "md5": "85e0b1edefd661865298fb1fb5fb2900",
+  "sha256": "22d6ecc7f9318dcab851c4fec1ca359f26255cd1bd122f55a2d35c9bb7a2abfc",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:320a0478bef9c423026bbfcca64552898c159b586a83abb77b1c09489ae417b6",
+  "revision": 1796506015192440,
+  "comment_ids": {
+   "public_resource": "1495374130:320a0478bef9c423026bbfcca64552898c159b586a83abb77b1c09489ae417b6",
+   "private_resource": "1495374130:320a0478bef9c423026bbfcca64552898c159b586a83abb77b1c09489ae417b6"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/a9b9b72505bf34da1e1c991d370d0ad34a8ae8553b9999610e954db5ca69ff97/6b14ba54/4H31Np8W7G9GZMLiFBoEFetbD5jlVanUFwsk7bnjvFudRTm_IvePjuCft-moxXDkVQjX6c3YGX6tUx8p3H6N9w%3D%3D?uid=0&filename=01_data_readiness.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=3953&hid=9c4191f603f982649a6bdb04c961ec57&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=85e0b1edefd661865298fb1fb5fb2900"
+ },
+ {
+  "path": "/01_АРХИТЕКТУРА_MVD.md",
+  "type": "file",
+  "name": "01_АРХИТЕКТУРА_MVD.md",
+  "created": "2026-12-05T21:26:49+00:00",
+  "modified": "2026-12-05T21:26:49+00:00",
+  "size": 14178,
+  "mime_type": "text/plain",
+  "md5": "b9a39f3718fc930d97c0d7e097868275",
+  "sha256": "a38d08258d817a2da098a7a443978f151ba4201e0b74adee48f8ee1db34fd652",
+  "preview": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "compressed",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6c0e4318681cf587893e6e07c1105a1b2b6442f6273565009706bfb7c3397631/6b14ba54/KehUiXUHhQzvi268DcOD4TTPbzOgmfATtdeFV318h4FPv3B2vyMWS7tF-cfNs4oBHliow51v26aZ50FQBfYExg%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:25cf458db8cad0bb8be7b164a84b4dcfcab8cf5e56554af06e4a7b1f1461ae31",
+  "revision": 1796506010090651,
+  "comment_ids": {
+   "public_resource": "1495374130:25cf458db8cad0bb8be7b164a84b4dcfcab8cf5e56554af06e4a7b1f1461ae31",
+   "private_resource": "1495374130:25cf458db8cad0bb8be7b164a84b4dcfcab8cf5e56554af06e4a7b1f1461ae31"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/433d9276fcbdefc6f808a442c69e4783c628084f6539d3c569b56572bb555cd5/6b14ba54/4H31Np8W7G9GZMLiFBoEFaYLMfacQ3HvCjpBAHXa-RfHD-z3h1mD5HbOQd5eyeecPXUPCTp5SbO-PaJM6oSleA%3D%3D?uid=0&filename=01_%D0%90%D0%A0%D0%A5%D0%98%D0%A2%D0%95%D0%9A%D0%A2%D0%A3%D0%A0%D0%90_MVD.md&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=14178&hid=57356ed3ab1390a93a9411b1a90e27fc&media_type=compressed&tknv=v3&is_direct_zip_experiment=1&etag=b9a39f3718fc930d97c0d7e097868275"
+ },
+ {
+  "path": "/02_facets.json",
+  "type": "file",
+  "name": "02_facets.json",
+  "created": "2026-12-05T21:26:54+00:00",
+  "modified": "2026-12-05T21:26:54+00:00",
+  "size": 13258,
+  "mime_type": "application/json",
+  "md5": "20ff6e458ce514f951f4df961ba590e9",
+  "sha256": "95efe7b2ce66416e4c1ceb94addab22739cbe73080d01597e40876da3ff889c1",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:1155609373a86f87ec6f331789cbf7d565ee5a68ed772dba83ba70f50cf4e138",
+  "revision": 1796506014846314,
+  "comment_ids": {
+   "public_resource": "1495374130:1155609373a86f87ec6f331789cbf7d565ee5a68ed772dba83ba70f50cf4e138",
+   "private_resource": "1495374130:1155609373a86f87ec6f331789cbf7d565ee5a68ed772dba83ba70f50cf4e138"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/ce43188ed6aee7db0529c65148f755d20c2716e3ae59448d1a89c4aa691d52bc/6b14ba54/4H31Np8W7G9GZMLiFBoEFbT_LjNWOg_Iev-Od4Pv0z54aJGfvs9XsjkLZlxcbGTmafDRRwhXTeJr_OOsuZ9utQ%3D%3D?uid=0&filename=02_facets.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=13258&hid=74c543c47ec2ff71830847fa63cf3b6b&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=20ff6e458ce514f951f4df961ba590e9"
+ },
+ {
+  "path": "/02_ЧТО_БЕРЁМ_ИЗ_NEXORA.md",
+  "type": "file",
+  "name": "02_ЧТО_БЕРЁМ_ИЗ_NEXORA.md",
+  "created": "2026-12-05T21:26:48+00:00",
+  "modified": "2026-12-05T21:26:48+00:00",
+  "size": 6191,
+  "mime_type": "text/plain",
+  "md5": "9f39f85706fbd54b804d704f18fe27bc",
+  "sha256": "749ce63063e0ade4707944543d9a5ec717ffb3ed02250be7d3d58031301d0b45",
+  "preview": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "compressed",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/8329ab5234fb3db522a1d56cfb62f128e4302a7b8420685c2812ce36a37c979c/6b14ba54/rkRXsIFBsYMhMnw0Dh8N0PhoY45KJzHfqcJ2GnwNum-BSugMWPvtBSIqSlrjxpUS4fzfWuTLyXeytF5x_k_H4Q%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:a5ee13cf18d1e704007e74c1c6e6cb41f89c252b5190c7fc190cfcee9b1b2ae0",
+  "revision": 1796506009633563,
+  "comment_ids": {
+   "public_resource": "1495374130:a5ee13cf18d1e704007e74c1c6e6cb41f89c252b5190c7fc190cfcee9b1b2ae0",
+   "private_resource": "1495374130:a5ee13cf18d1e704007e74c1c6e6cb41f89c252b5190c7fc190cfcee9b1b2ae0"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/4cf5d736d082edc6bfdc3f46af4f1648612f0a1f756ec96e0f7d102cec803c27/6b14ba54/4H31Np8W7G9GZMLiFBoEFeXuHW2z9tsPT7Y_k5WdPCi5VESbsYCchJaVp5G-O5h-MzXZ32Tyl95pcthkV_qVmA%3D%3D?uid=0&filename=02_%D0%A7%D0%A2%D0%9E_%D0%91%D0%95%D0%A0%D0%81%D0%9C_%D0%98%D0%97_NEXORA.md&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=6191&hid=46c78e4b1f1e805ef7afcbad2a669ff0&media_type=compressed&tknv=v3&is_direct_zip_experiment=1&etag=9f39f85706fbd54b804d704f18fe27bc"
+ },
+ {
+  "path": "/03_product_metrics.json",
+  "type": "file",
+  "name": "03_product_metrics.json",
+  "created": "2026-12-05T21:26:53+00:00",
+  "modified": "2026-12-05T21:26:53+00:00",
+  "size": 34517,
+  "mime_type": "application/json",
+  "md5": "d36304867a0773bdcff57d79396e913b",
+  "sha256": "a62387484a7ebc7dc23550d90f85713f6ff6e5efae288e607ebcf3bf985d1abc",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:fcdf03e511c7a32d22f1569ac25ce7e53f834ea295afcb17d5ac6345b239b426",
+  "revision": 1796506013428066,
+  "comment_ids": {
+   "public_resource": "1495374130:fcdf03e511c7a32d22f1569ac25ce7e53f834ea295afcb17d5ac6345b239b426",
+   "private_resource": "1495374130:fcdf03e511c7a32d22f1569ac25ce7e53f834ea295afcb17d5ac6345b239b426"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/01617ebdf08e69d3b1673973ff1f670d8d47d49aea4e20c45f28192a4c4845d0/6b14ba54/4H31Np8W7G9GZMLiFBoEFVP4ljxOyNXCGgwQSmwBYLaFYWk6yKxCrmhPJGMEsMN_gy3APFjGHAkx2VnDTKuQqg%3D%3D?uid=0&filename=03_product_metrics.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=34517&hid=8650ac8d77398da0d1168ab878db9b77&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=d36304867a0773bdcff57d79396e913b"
+ },
+ {
+  "path": "/04_aggregated_day.json",
+  "type": "file",
+  "name": "04_aggregated_day.json",
+  "created": "2026-12-05T21:26:52+00:00",
+  "modified": "2026-12-05T21:26:52+00:00",
+  "size": 19839,
+  "mime_type": "application/json",
+  "md5": "08a5cd24774a50c3a0a13dc438a938ce",
+  "sha256": "f1312978e2efb4a2fed2bb2c48068584c2b8c7c98360590d397022a0f310f909",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:b8e4fbd3f1ca7fba14eaa4c1694b0fcd962b1fdc98bf2485935bf704e518f8c1",
+  "revision": 1796506013139502,
+  "comment_ids": {
+   "public_resource": "1495374130:b8e4fbd3f1ca7fba14eaa4c1694b0fcd962b1fdc98bf2485935bf704e518f8c1",
+   "private_resource": "1495374130:b8e4fbd3f1ca7fba14eaa4c1694b0fcd962b1fdc98bf2485935bf704e518f8c1"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/9bca531bba82e8e944c4632d01762e794ef1e694c664520955beda0b16f698ea/6b14ba54/4H31Np8W7G9GZMLiFBoEFbn4azVadZMm2L_lm_u77AgeYIeNopyKKkL4syod1_OAPI8tZ3jkO9WyJrUpP8DdSg%3D%3D?uid=0&filename=04_aggregated_day.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=19839&hid=571ef044d754fe0755ae1170ddc075c7&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=08a5cd24774a50c3a0a13dc438a938ce"
+ },
+ {
+  "path": "/05_main_stats.json",
+  "type": "file",
+  "name": "05_main_stats.json",
+  "created": "2026-12-05T21:26:52+00:00",
+  "modified": "2026-12-05T21:26:52+00:00",
+  "size": 5954,
+  "mime_type": "application/json",
+  "md5": "860843cbdd977005de49563417efab60",
+  "sha256": "c4fd7e0336844c31a4bfc5ef0580b231be4d45bd05c3fe800897c2fd84b68501",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:a2c7d6ef3e90ceafaa321ca31f1594804ae819a869a6cb48e5de48a485cb40a6",
+  "revision": 1796506012889965,
+  "comment_ids": {
+   "public_resource": "1495374130:a2c7d6ef3e90ceafaa321ca31f1594804ae819a869a6cb48e5de48a485cb40a6",
+   "private_resource": "1495374130:a2c7d6ef3e90ceafaa321ca31f1594804ae819a869a6cb48e5de48a485cb40a6"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/0db6103947d581238b26015ff093789d72380dd76b61cbb606fbc52ac8178c0d/6b14ba54/4H31Np8W7G9GZMLiFBoEFW9k5huIUtklVXhbc13vY7dlpf5jylzhbhO53fSXdqpeG_b4sV6v9FfulyCw6bTJcA%3D%3D?uid=0&filename=05_main_stats.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=5954&hid=3e8425c1bcc06f67697e87e5be0b5674&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=860843cbdd977005de49563417efab60"
+ },
+ {
+  "path": "/06_main_products.json",
+  "type": "file",
+  "name": "06_main_products.json",
+  "created": "2026-12-05T21:26:52+00:00",
+  "modified": "2026-12-05T21:26:52+00:00",
+  "size": 183432,
+  "mime_type": "application/json",
+  "md5": "28525da6671ada2612ac6fc013ce0521",
+  "sha256": "3853f7fdfb831008663547fdea4d718adce10cef5999a9fbc7d8dbcf4c37db78",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:d4e9c6a5c4b75de624b2f9415d90096d8868ffbd36812f77682156b75919101f",
+  "revision": 1796506012854904,
+  "comment_ids": {
+   "public_resource": "1495374130:d4e9c6a5c4b75de624b2f9415d90096d8868ffbd36812f77682156b75919101f",
+   "private_resource": "1495374130:d4e9c6a5c4b75de624b2f9415d90096d8868ffbd36812f77682156b75919101f"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/83a0218ebd4b94de49d2e504e8a834b39ffa2ce5d7f89152a1a91f8a714ebf9b/6b14ba54/4H31Np8W7G9GZMLiFBoEFbmGxAAGsNkPjoRL7rHv1Cg0h7MtbisGAD8lqbGd7WhOG6VCradh2gzGOPdlV8v67g%3D%3D?uid=0&filename=06_main_products.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=183432&hid=58a71838533bbdd57784756cc19aa65e&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=28525da6671ada2612ac6fc013ce0521"
+ },
+ {
+  "path": "/07_widgets.json",
+  "type": "file",
+  "name": "07_widgets.json",
+  "created": "2026-12-05T21:26:52+00:00",
+  "modified": "2026-12-05T21:26:52+00:00",
+  "size": 13592,
+  "mime_type": "application/json",
+  "md5": "268aa39334ce1765f4df568b05ef54cf",
+  "sha256": "5ca741919595f49ded8bdc0695b089f99313af3bb03b0ab4c6b396ddd1bb039f",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:23791e4bf60c435b9f14aad92d136242b6ba0efa1304093f0a4bcb0d5fa3d55b",
+  "revision": 1796506012671555,
+  "comment_ids": {
+   "public_resource": "1495374130:23791e4bf60c435b9f14aad92d136242b6ba0efa1304093f0a4bcb0d5fa3d55b",
+   "private_resource": "1495374130:23791e4bf60c435b9f14aad92d136242b6ba0efa1304093f0a4bcb0d5fa3d55b"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/20a2ebce242963ae4fc1fb31874dbf0ef877474910afb814986e19bb97263e1a/6b14ba54/4H31Np8W7G9GZMLiFBoEFWse8uSbAsOyzmmPaHrCrglBrFugQZzjHY4NQs9xFWO8b6XNUCKbTxPHiqKH2vUdMA%3D%3D?uid=0&filename=07_widgets.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=13592&hid=ef029d584467f161986cdf6f6c8b9ec4&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=268aa39334ce1765f4df568b05ef54cf"
+ },
+ {
+  "path": "/20261205_200004_701374.json",
+  "type": "file",
+  "name": "20261205_200004_701374.json",
+  "created": "2026-12-05T21:26:49+00:00",
+  "modified": "2026-12-05T21:26:49+00:00",
+  "size": 3515,
+  "mime_type": "application/json",
+  "md5": "e8fa47776ed3fb68425aa0783b7568ee",
+  "sha256": "f6ffed6f580082708066f836f27fc57b07121fb6e171e25b6bef11479b3054a8",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:485adaf314b58efae85d87d365ff56c21e30eef70c250c64c56b438f94c708bd",
+  "revision": 1796506009998384,
+  "comment_ids": {
+   "public_resource": "1495374130:485adaf314b58efae85d87d365ff56c21e30eef70c250c64c56b438f94c708bd",
+   "private_resource": "1495374130:485adaf314b58efae85d87d365ff56c21e30eef70c250c64c56b438f94c708bd"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/61c5f5f2a83f0c8678dc2a22f8f4604bac73f023bfe42f15f937fcf2e39ff4ff/6b14ba54/4H31Np8W7G9GZMLiFBoEFfUpPEW4R00YdCo5CoYm09n0dBn1g0Ie3arpQACOgX9GlzFhBXW9SYPchgbncfh0cg%3D%3D?uid=0&filename=20261205_200004_701374.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=3515&hid=06cbc55c69c4d7d44177df6e8d9ce73a&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=e8fa47776ed3fb68425aa0783b7568ee"
+ },
+ {
+  "path": "/20261205_200004_701374.request.json",
+  "type": "file",
+  "name": "20261205_200004_701374.request.json",
+  "created": "2026-12-05T21:26:49+00:00",
+  "modified": "2026-12-05T21:26:49+00:00",
+  "size": 109,
+  "mime_type": "application/json",
+  "md5": "447fa10b1ae118a380056316e7d4f72e",
+  "sha256": "426ca4981c55c80d99cc2818bf6944ce2d0d5521a2473c14c5e14b2e6b82a7d2",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:dcf18d1b91352857e81afec74e961179485b6f2334bfa33eb8933b0c4ea43e7f",
+  "revision": 1796506009768687,
+  "comment_ids": {
+   "public_resource": "1495374130:dcf18d1b91352857e81afec74e961179485b6f2334bfa33eb8933b0c4ea43e7f",
+   "private_resource": "1495374130:dcf18d1b91352857e81afec74e961179485b6f2334bfa33eb8933b0c4ea43e7f"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/d361d98e7b1199b5fd0fe24fb14d551cd13e4a222480645fe90c86edeb3bc5f3/6b14ba54/4H31Np8W7G9GZMLiFBoEFZASgTTXG1mjO8WWJrFzuqSCuDw0LUjC_MWRjVW2xnomfxc4y06jDH7Nu9hy-Q68_w%3D%3D?uid=0&filename=20261205_200004_701374.request.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=109&hid=0a7c87deedbe0f04119ceea15c39efc1&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=447fa10b1ae118a380056316e7d4f72e"
+ },
+ {
+  "path": "/20261205_200010_958997.json",
+  "type": "file",
+  "name": "20261205_200010_958997.json",
+  "created": "2026-12-05T21:26:51+00:00",
+  "modified": "2026-12-05T21:26:51+00:00",
+  "size": 10289,
+  "mime_type": "application/json",
+  "md5": "4a7ca18145a2345f92a3dfc2238f5c9a",
+  "sha256": "2a73e031fa7e00801295080a22d0bf05b7bfaf64d3b9336a6d2c8ea951107a97",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:dc2386d0149cdb7f8501fd88307d12803561f5209ec00821c058668de6b37e20",
+  "revision": 1796506011465951,
+  "comment_ids": {
+   "public_resource": "1495374130:dc2386d0149cdb7f8501fd88307d12803561f5209ec00821c058668de6b37e20",
+   "private_resource": "1495374130:dc2386d0149cdb7f8501fd88307d12803561f5209ec00821c058668de6b37e20"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/442f8b58a20dd52a97ce5875a53e0e40ccca585f0ae5d2afdec0e3477187311a/6b14ba54/4H31Np8W7G9GZMLiFBoEFQIfYMWiW_0yYVQj4NaRh8Y3KF1dcU19kIQQ0LhD8t0lnZ3xm6AOm0LhiFTITNMkdg%3D%3D?uid=0&filename=20261205_200010_958997.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=10289&hid=3a12e3fd6f2923fd122faf7fc6bbed83&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=4a7ca18145a2345f92a3dfc2238f5c9a"
+ },
+ {
+  "path": "/20261205_200010_958997.request.json",
+  "type": "file",
+  "name": "20261205_200010_958997.request.json",
+  "created": "2026-12-05T21:26:50+00:00",
+  "modified": "2026-12-05T21:26:50+00:00",
+  "size": 220,
+  "mime_type": "application/json",
+  "md5": "17e6d07174206c340fce67b9eae6f3ce",
+  "sha256": "6560619a353dccbe5825006f22b0eac549613e076d7bb7a08c3ddfcd65448456",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:59b5ef7fb988df00e62dca7ba1d14156b76871ef239243024b75b847b5a7f55f",
+  "revision": 1796506011217104,
+  "comment_ids": {
+   "public_resource": "1495374130:59b5ef7fb988df00e62dca7ba1d14156b76871ef239243024b75b847b5a7f55f",
+   "private_resource": "1495374130:59b5ef7fb988df00e62dca7ba1d14156b76871ef239243024b75b847b5a7f55f"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/b99f76edaa7171ef452d77ac832e5727059199c08e60213734d19dbe73085662/6b14ba54/4H31Np8W7G9GZMLiFBoEFbSIKERYNsoJeyMMa2gzbnkm8EHRBozOKFnZ89_gm2hsT4zJLRDHEkZ1rSwRt9wGmQ%3D%3D?uid=0&filename=20261205_200010_958997.request.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=220&hid=bb7f63ff0143a29b25aa35daf6f04dda&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=17e6d07174206c340fce67b9eae6f3ce"
+ },
+ {
+  "path": "/20261205_200012_119814.json",
+  "type": "file",
+  "name": "20261205_200012_119814.json",
+  "created": "2026-12-05T21:26:50+00:00",
+  "modified": "2026-12-05T21:26:50+00:00",
+  "size": 32390,
+  "mime_type": "application/json",
+  "md5": "c054855fa24218d9145a08a7588ce8e8",
+  "sha256": "a6338df5aae246ea0c6aa39fcf959e6fb082d392d067672875de7938b3f320c2",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:da160e1c3067b75b988d6ec7beed9728d0e9c1e0e99c4135fd9d144661cc8e6e",
+  "revision": 1796506010859707,
+  "comment_ids": {
+   "public_resource": "1495374130:da160e1c3067b75b988d6ec7beed9728d0e9c1e0e99c4135fd9d144661cc8e6e",
+   "private_resource": "1495374130:da160e1c3067b75b988d6ec7beed9728d0e9c1e0e99c4135fd9d144661cc8e6e"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/f76620de19e46634f9f22a50939ddca5a4a585fb4f8ae958932720d8043157ef/6b14ba54/4H31Np8W7G9GZMLiFBoEFeJPQ-loezjQcw3cPtxN2VRo2cNHdwRznxXkK2Av5QOroPWMYMVUMyxUaMQQnFtPpg%3D%3D?uid=0&filename=20261205_200012_119814.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=32390&hid=db41d7db674867f230f084b0291dffa1&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=c054855fa24218d9145a08a7588ce8e8"
+ },
+ {
+  "path": "/20261205_200012_119814.request.json",
+  "type": "file",
+  "name": "20261205_200012_119814.request.json",
+  "created": "2026-12-05T21:26:50+00:00",
+  "modified": "2026-12-05T21:26:50+00:00",
+  "size": 107,
+  "mime_type": "application/json",
+  "md5": "14f1538efcf3472092f6973f2fefdca8",
+  "sha256": "23b226a28a3d1b2ae4bcf0efb10e450c4b0b7ffd25ba76ec93c72db2c2d2e108",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:e73f28bdafef0bcc29098ebcc0e60675cc2411fe8b0cd0ba1f14840bb120440c",
+  "revision": 1796506010787570,
+  "comment_ids": {
+   "public_resource": "1495374130:e73f28bdafef0bcc29098ebcc0e60675cc2411fe8b0cd0ba1f14840bb120440c",
+   "private_resource": "1495374130:e73f28bdafef0bcc29098ebcc0e60675cc2411fe8b0cd0ba1f14840bb120440c"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/fc3ef64c71f6fafe262d9c5e2f65a0902c83cd611cafe94834c10675e80162de/6b14ba54/4H31Np8W7G9GZMLiFBoEFer4mftXeQOI6YpOrURj_3h59vfbfG31vmwl13lslHW28uN__ICRmsCDlDB_cW37tg%3D%3D?uid=0&filename=20261205_200012_119814.request.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=107&hid=a3bc1ec3e99e717074bdb7793e721707&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=14f1538efcf3472092f6973f2fefdca8"
+ },
+ {
+  "path": "/20261205_200013_814726.json",
+  "type": "file",
+  "name": "20261205_200013_814726.json",
+  "created": "2026-12-05T21:26:52+00:00",
+  "modified": "2026-12-05T21:26:52+00:00",
+  "size": 17781,
+  "mime_type": "application/json",
+  "md5": "871cd1e8da5fa8db24bd9a71ac4586d4",
+  "sha256": "58f5745e4c5ef205d16d151316fdc58d0b4963be9c09460831db3aedfd54dff3",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:cf3e76be974d283f035ff6a127e4b3f169e23fc610e9bf9ba3f58ed5f034cbe2",
+  "revision": 1796506012683920,
+  "comment_ids": {
+   "public_resource": "1495374130:cf3e76be974d283f035ff6a127e4b3f169e23fc610e9bf9ba3f58ed5f034cbe2",
+   "private_resource": "1495374130:cf3e76be974d283f035ff6a127e4b3f169e23fc610e9bf9ba3f58ed5f034cbe2"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/62422b88e1999cc661ccb1ce8f64fb3f97b4b7657c1e86809e1a109456b94558/6b14ba54/4H31Np8W7G9GZMLiFBoEFcmQfxNGMdgbzUFEqedLbRzjWF4zXEYEYilQEbJ72zDuL5F-MxSzh8SCFOiI7DoCVA%3D%3D?uid=0&filename=20261205_200013_814726.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=17781&hid=9704516b0063e58e98433b2502180158&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=871cd1e8da5fa8db24bd9a71ac4586d4"
+ },
+ {
+  "path": "/20261205_200013_814726.request.json",
+  "type": "file",
+  "name": "20261205_200013_814726.request.json",
+  "created": "2026-12-05T21:26:51+00:00",
+  "modified": "2026-12-05T21:26:51+00:00",
+  "size": 191,
+  "mime_type": "application/json",
+  "md5": "16e01d66609b30da964dbaf7085750f4",
+  "sha256": "f3b327527b2b13454b5d4c95cb9a8c79cf5beebc30b20e4177c6db8a85330e84",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:f232ad143c102d4851e133acff9888f291ea67808f956a98c5810ef0e1773d88",
+  "revision": 1796506011944956,
+  "comment_ids": {
+   "public_resource": "1495374130:f232ad143c102d4851e133acff9888f291ea67808f956a98c5810ef0e1773d88",
+   "private_resource": "1495374130:f232ad143c102d4851e133acff9888f291ea67808f956a98c5810ef0e1773d88"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/c495b13d72f47f138f609e7915e9e14720f8349dad9ea9f8afecd467bbba7c27/6b14ba54/4H31Np8W7G9GZMLiFBoEFSHw18cSl1dWVhPJkON4fDJvPpFvKjS1Her-MkI6DrDV0_EufM7Or0DcHIQz4CiieQ%3D%3D?uid=0&filename=20261205_200013_814726.request.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=191&hid=6eadb8b9026d0ae1c7b5af1bf156a451&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=16e01d66609b30da964dbaf7085750f4"
+ },
+ {
+  "path": "/20261205_200114_758355.json",
+  "type": "file",
+  "name": "20261205_200114_758355.json",
+  "created": "2026-12-05T21:26:50+00:00",
+  "modified": "2026-12-05T21:26:50+00:00",
+  "size": 164737,
+  "mime_type": "application/json",
+  "md5": "431bfe465a6f5ca4a212f82ba885486c",
+  "sha256": "2934ab49d3e2ee0d8ac73cd98eae54b90510b623d76ea7e88aba6ba97334aa6e",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:4a5bc5d8601b3f13027c8ed7fbe55094a1753c9b1ffeb4517d1c3542062801a5",
+  "revision": 1796506011301832,
+  "comment_ids": {
+   "public_resource": "1495374130:4a5bc5d8601b3f13027c8ed7fbe55094a1753c9b1ffeb4517d1c3542062801a5",
+   "private_resource": "1495374130:4a5bc5d8601b3f13027c8ed7fbe55094a1753c9b1ffeb4517d1c3542062801a5"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/306be7912eae14089140a3a418e2eb9d6de0fc9d5331a1ef2f2eac575af628d8/6b14ba54/4H31Np8W7G9GZMLiFBoEFSVDepeTB5-MPIL_6SE7xhA_vdXToGSUFnlKmllvZ80PnKBBqCF84RIk_qY0UBJaqQ%3D%3D?uid=0&filename=20261205_200114_758355.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=164737&hid=fc2f38af601d8d9f86c1a49471da1184&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=431bfe465a6f5ca4a212f82ba885486c"
+ },
+ {
+  "path": "/20261205_200114_758355.request.json",
+  "type": "file",
+  "name": "20261205_200114_758355.request.json",
+  "created": "2026-12-05T21:26:50+00:00",
+  "modified": "2026-12-05T21:26:50+00:00",
+  "size": 251,
+  "mime_type": "application/json",
+  "md5": "53274b2cad335b6f869e77ed638578cd",
+  "sha256": "b7334ddbdc9d346dbe4e2d1cfcb6f526ed775c9e9aa9316c3aedcc306aa0f3b6",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:d940ee11abdeb2b02ac6dc59c87d0925dca95315cd83d19243c732b716969c51",
+  "revision": 1796506011211338,
+  "comment_ids": {
+   "public_resource": "1495374130:d940ee11abdeb2b02ac6dc59c87d0925dca95315cd83d19243c732b716969c51",
+   "private_resource": "1495374130:d940ee11abdeb2b02ac6dc59c87d0925dca95315cd83d19243c732b716969c51"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/c58bec2fad276756f6120e1e51a13dba7c714e77483bd4ab13983cdb5130d5b9/6b14ba56/4H31Np8W7G9GZMLiFBoEFW7FLgbBzyIveoD2XvFf-VGL-2RrQhEdaeM3tPzKRBEIAR0YMYymO-22onWJ7gI88Q%3D%3D?uid=0&filename=20261205_200114_758355.request.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=251&hid=891acb9adc6acd8d479a010a53dfe282&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=53274b2cad335b6f869e77ed638578cd"
+ },
+ {
+  "path": "/20261205_200117_654500.json",
+  "type": "file",
+  "name": "20261205_200117_654500.json",
+  "created": "2026-12-05T21:26:49+00:00",
+  "modified": "2026-12-05T21:26:49+00:00",
+  "size": 11702,
+  "mime_type": "application/json",
+  "md5": "abea76b4680a8112fb4ea82528a6143a",
+  "sha256": "f25d2ecd01ddd2d629615112892d0099b7bb3955b934a269959f457a1dc96246",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:3f0ef5b893b53e1d4620b1049f5a3d2427d7d6b474d4d76648ca42727641e379",
+  "revision": 1796506009842923,
+  "comment_ids": {
+   "public_resource": "1495374130:3f0ef5b893b53e1d4620b1049f5a3d2427d7d6b474d4d76648ca42727641e379",
+   "private_resource": "1495374130:3f0ef5b893b53e1d4620b1049f5a3d2427d7d6b474d4d76648ca42727641e379"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/1bfcf9ca42434619bb39e48d0cd65b271470d6d3668a048dc59e45ccd00efff5/6b14ba56/4H31Np8W7G9GZMLiFBoEFf3u1JzAenmFoHovrSQq80VpzhGqSTOzeZ-wVG0slycd9nIW8c_VWh9wPv3DQIDm8g%3D%3D?uid=0&filename=20261205_200117_654500.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=11702&hid=38d10cb6b4bccef7fe26b67815b2b728&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=abea76b4680a8112fb4ea82528a6143a"
+ },
+ {
+  "path": "/20261205_200117_654500.request.json",
+  "type": "file",
+  "name": "20261205_200117_654500.request.json",
+  "created": "2026-12-05T21:26:49+00:00",
+  "modified": "2026-12-05T21:26:49+00:00",
+  "size": 161,
+  "mime_type": "application/json",
+  "md5": "b8cfc0e8958ef724bf8b8826df7755f8",
+  "sha256": "0d1ea0b8cdbbc2a4c864e48487033db45cadbf8abf6f1323d8fa51c4afe7b063",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:fb2763f3a088b33d59676258d8792edbd648230559b0c2ac00566517a7edfd53",
+  "revision": 1796506009350334,
+  "comment_ids": {
+   "public_resource": "1495374130:fb2763f3a088b33d59676258d8792edbd648230559b0c2ac00566517a7edfd53",
+   "private_resource": "1495374130:fb2763f3a088b33d59676258d8792edbd648230559b0c2ac00566517a7edfd53"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/eab7066740e2cdcabedb002fcd99cbc6563c51da15c4d491f7cfd7db713792c7/6b14ba56/4H31Np8W7G9GZMLiFBoEFQUpShgiklKIKttjRnRpDYIMnSNpzT4TupDJTYAtSI3E35qRSCu2MhXY_-x8HcMJJg%3D%3D?uid=0&filename=20261205_200117_654500.request.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=161&hid=d7d2746c7a7403676cf56508d6dfdf7f&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=b8cfc0e8958ef724bf8b8826df7755f8"
+ },
+ {
+  "path": "/391221ebaaff50a3fdc64d5259eeb013.jpg",
+  "type": "file",
+  "name": "391221ebaaff50a3fdc64d5259eeb013.jpg",
+  "created": "2026-12-05T18:26:48+00:00",
+  "modified": "2026-12-05T21:26:31+00:00",
+  "size": 166213,
+  "mime_type": "image/jpeg",
+  "md5": "0ab412775929907d9eb2c97aa3f2f847",
+  "sha256": "6866242e849e56d81f8091b287b04dc9a5040f3b03e0031fb81912a6805fb7ec",
+  "preview": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "image",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/disk/d0ad3b332ba6320e27d370335acb39548cada9f26fa3bf17739f878e20794d93/6b14ba56/4H31Np8W7G9GZMLiFBoEFaaciWuGyDWE-dVGduj3vYf_rOVLHO0gXEo7RpDQ9hXFKIkn9oAAr6-OyN_qwhDS3w%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=166213&hid=6d8091e9f84b4ab5eac934693c09ea0c&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=0ab412775929907d9eb2c97aa3f2f847",
+    "name": "ORIGINAL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/7fca40e84c58a27e0b2083e26675ab3219a4071ada74f4b5b99fe75146766888/6b14ba56/ZLfIbqdtW0aC9ErM5IUWPAaMmPwLqKh4WPETtBu6suTX9EGggijoRFUq8MuC-wp-XTsjsdddJ06XtQyMEQjuPg%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:2d138c8bc803aec379661c291f354c13963f69f0ed1c26d99d268da4ff95f7c8",
+  "revision": 1796505991199427,
+  "comment_ids": {
+   "public_resource": "1495374130:2d138c8bc803aec379661c291f354c13963f69f0ed1c26d99d268da4ff95f7c8",
+   "private_resource": "1495374130:2d138c8bc803aec379661c291f354c13963f69f0ed1c26d99d268da4ff95f7c8"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/70d3ab0c2574ce2616707ca1eb46eca1d91dcd38edae8f74aee61c95743c2a00/6b14ba56/4H31Np8W7G9GZMLiFBoEFaaciWuGyDWE-dVGduj3vYf_rOVLHO0gXEo7RpDQ9hXFKIkn9oAAr6-OyN_qwhDS3w%3D%3D?uid=0&filename=391221ebaaff50a3fdc64d5259eeb013.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=166213&hid=6d8091e9f84b4ab5eac934693c09ea0c&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=0ab412775929907d9eb2c97aa3f2f847"
+ },
+ {
+  "path": "/46e5cc46143510b2eb7baef26861a6a8.jpg",
+  "type": "file",
+  "name": "46e5cc46143510b2eb7baef26861a6a8.jpg",
+  "created": "2026-12-05T18:26:46+00:00",
+  "modified": "2026-12-05T21:26:29+00:00",
+  "size": 195901,
+  "mime_type": "image/jpeg",
+  "md5": "d1f1fdab2a476bfff60688f33496a515",
+  "sha256": "f488223b35628055d56aedba1980ce03cfa14a7212a78e304e5ed801717b0cf8",
+  "preview": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "image",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/disk/c81e395856ad39924d505571fcc8e38f26a1213f6f992c585bddd6609554b9f3/6b14ba56/4H31Np8W7G9GZMLiFBoEFQfWI7N-r_VDbuPZQIegdRfreOYrVeS6H7IPbGoz9NiZ5SEm3TJlvbKItxVu_rDXsQ%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=195901&hid=5b147d20b5091cbf1f789eeeb971e88d&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=d1f1fdab2a476bfff60688f33496a515",
+    "name": "ORIGINAL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b8f266497620a45eb95f84d1536bebdcfff23aec33ac87b7f6502311755a7fec/6b14ba56/_jeBoewqTGgorzr_uzlFHw-pDdw_KNQsPc1Jbkp3JsaBn4OM4K_wOAN12vdVzG3bb92XyIkAAaaPQbOScxuX3w%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:3e6009902f2accb9d1cdc4190ff52fee52e8d8ea7585ee1de45d728adf36fe90",
+  "revision": 1796505990032113,
+  "comment_ids": {
+   "public_resource": "1495374130:3e6009902f2accb9d1cdc4190ff52fee52e8d8ea7585ee1de45d728adf36fe90",
+   "private_resource": "1495374130:3e6009902f2accb9d1cdc4190ff52fee52e8d8ea7585ee1de45d728adf36fe90"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/9783806ce216619b2b9a703ae6f3d079a97236ca199c32dc4a03886ccf298f14/6b14ba56/4H31Np8W7G9GZMLiFBoEFQfWI7N-r_VDbuPZQIegdRfreOYrVeS6H7IPbGoz9NiZ5SEm3TJlvbKItxVu_rDXsQ%3D%3D?uid=0&filename=46e5cc46143510b2eb7baef26861a6a8.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=195901&hid=5b147d20b5091cbf1f789eeeb971e88d&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=d1f1fdab2a476bfff60688f33496a515"
+ },
+ {
+  "path": "/8c9778bb41a6e29e2e48216c988c825b.jpg",
+  "type": "file",
+  "name": "8c9778bb41a6e29e2e48216c988c825b.jpg",
+  "created": "2026-12-05T18:26:46+00:00",
+  "modified": "2026-12-05T21:26:29+00:00",
+  "size": 92332,
+  "mime_type": "image/jpeg",
+  "md5": "34d1024aad63756618866a1a801b1596",
+  "sha256": "71ec1773c935d7f723f1e5a0dfcc0712f60dd0784a7cafc99e88f5fc0b7e907e",
+  "preview": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "image",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/disk/2946b47a1db08cf8954dfdfa99ff9121f5a6a83f415eeb490071181b95a5b687/6b14ba56/SGdFUOeWOyLS80LoymPj9vfLdem6l33RoHMSg7vtsvczCwFxTCHyAm59PYie79eLTjY9DpTZkyfeIkIFJ3z7mw%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=92332&hid=cf0f45ab7374907da94be4d8d4c33882&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=34d1024aad63756618866a1a801b1596",
+    "name": "ORIGINAL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/66415d44c33b5d6bf4f488e82b24de9faa7bc7405e9763bd61ca732658c9dc8f/6b14ba56/HDFRq3xjjCtUISaLqyuyr8DgUgJyNZHNMJHveNyfxKCsAUzapSl3ymJpVj67X3_o6hEGvaD9fiSwC8BtAJGZKA%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:2426db7e75724561b2d7d65fd74a9764c224e6af9dd6f859d1b39315d60a8ac4",
+  "revision": 1796505989491059,
+  "comment_ids": {
+   "public_resource": "1495374130:2426db7e75724561b2d7d65fd74a9764c224e6af9dd6f859d1b39315d60a8ac4",
+   "private_resource": "1495374130:2426db7e75724561b2d7d65fd74a9764c224e6af9dd6f859d1b39315d60a8ac4"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/2a9831234cbc7a79f3b3d56d6c1ac4636b5ddfe93f95b71962bc08d3aca69a03/6b14ba56/SGdFUOeWOyLS80LoymPj9vfLdem6l33RoHMSg7vtsvczCwFxTCHyAm59PYie79eLTjY9DpTZkyfeIkIFJ3z7mw%3D%3D?uid=0&filename=8c9778bb41a6e29e2e48216c988c825b.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=92332&hid=cf0f45ab7374907da94be4d8d4c33882&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=34d1024aad63756618866a1a801b1596"
+ },
+ {
+  "path": "/92e7db8c439f521775de03382dac3119 (1).jpg",
+  "type": "file",
+  "name": "92e7db8c439f521775de03382dac3119 (1).jpg",
+  "created": "2026-12-05T18:26:46+00:00",
+  "modified": "2026-12-05T21:26:30+00:00",
+  "size": 64893,
+  "mime_type": "image/jpeg",
+  "md5": "b35d43650ab1a9fb15065b16b0b3bd4e",
+  "sha256": "1d74aa77740bb95743d0df06381e22baed8114d2f8b8b5de26abd13678f064a2",
+  "preview": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "image",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/disk/0aa1137a1c3c3160b49ce6f4f57dc0eb87ee6def791cce55721f0ea3e5ded320/6b14ba56/YgRJ7HcIw9g4J83w9NDo2nukgLmmOAgO9UTiG1ajnRHHPbxD6ZSNu3y-rMLiKW1x_FIKa4Uvg20w1VzExyflNw%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=64893&hid=3990bb01a76014973df9e6a4b12ffab1&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=b35d43650ab1a9fb15065b16b0b3bd4e",
+    "name": "ORIGINAL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6d4bcea079fca2d5a257afdd310046f921142ef16da109b0592a00d703c89834/6b14ba56/Zb4ANHzKYM3Y3NHeKX9vlZUQe6Y5kPC1XMg-szVegWOlTHWXvhJG3z_J4XzveiMXD2o8DuzjReRnBa7rmL06Jg%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:7c6ca89e2f90b2f4a79fd6067a316704cb2a82659dc5c431ceb20c66fbd29957",
+  "revision": 1796505991076079,
+  "comment_ids": {
+   "public_resource": "1495374130:7c6ca89e2f90b2f4a79fd6067a316704cb2a82659dc5c431ceb20c66fbd29957",
+   "private_resource": "1495374130:7c6ca89e2f90b2f4a79fd6067a316704cb2a82659dc5c431ceb20c66fbd29957"
+  },
+  "exif": {
+   "date_time": "2026-10-04T16:41:47+00:00"
+  },
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/6925e57ecccb6a9b3f9877b9d69b049205121fab1bcbf29bafa0b845e29d2696/6b14ba56/YgRJ7HcIw9g4J83w9NDo2nukgLmmOAgO9UTiG1ajnRHHPbxD6ZSNu3y-rMLiKW1x_FIKa4Uvg20w1VzExyflNw%3D%3D?uid=0&filename=92e7db8c439f521775de03382dac3119%20%281%29.jpg&disposition=attachment&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&fsize=64893&hid=3990bb01a76014973df9e6a4b12ffab1&media_type=image&tknv=v3&is_direct_zip_experiment=1&etag=b35d43650ab1a9fb15065b16b0b3bd4e",
+  "photoslice_time": "2026-10-04T16:41:47+00:00"
+ },
+ {
+  "path": "/README.md",
+  "type": "file",
+  "name": "README.md",
+  "created": "2026-12-05T21:26:47+00:00",
+  "modified": "2026-12-05T21:26:47+00:00",
+  "size": 3327,
+  "mime_type": "text/plain",
+  "md5": "1ed41695b545cd236c20f1fc2f57d3b8",
+  "sha256": "8588289aeb9664cd449382c4acc5828759dcc3a4752b0e77941be896cfd76667",
+  "preview": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "compressed",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/e166d02b79f51ea741357578f5bbfaa7ef8a812f2981d77c0bbef193e0a8468f/6b14ba56/9uhmmw6FVcVaG5TfPLIww7FasxJNdImAr7MSPNbuo51V6Sb7v8Zi2chR3CMESW2GD-2gDAHJ9M-qBvSOgtJf8w%3D%3D?uid=0&filename=README.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:3e71f0710d04c36be2938be27cdaf037620d1d020873c16f7bb03352c80b709d",
+  "revision": 1796506008774454,
+  "comment_ids": {
+   "public_resource": "1495374130:3e71f0710d04c36be2938be27cdaf037620d1d020873c16f7bb03352c80b709d",
+   "private_resource": "1495374130:3e71f0710d04c36be2938be27cdaf037620d1d020873c16f7bb03352c80b709d"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/dac60b5e343cef1cf7fc52aef81c7d6ac82afae0216ea4a765061bb23504dfdb/6b14ba56/4H31Np8W7G9GZMLiFBoEFXKMzy3b8F-rCH7Z3CfONjEHhKWmeJ6Pq-3zGHapx4NZm-1YHGN1ysXUhqs1Xn5AQA%3D%3D?uid=0&filename=README.md&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=3327&hid=bf21e7cef8a7ca0d1562288fbb413694&media_type=compressed&tknv=v3&is_direct_zip_experiment=1&etag=1ed41695b545cd236c20f1fc2f57d3b8"
+ },
+ {
+  "path": "/README1.md",
+  "type": "file",
+  "name": "README1.md",
+  "created": "2026-12-05T21:26:41+00:00",
+  "modified": "2026-12-05T21:26:41+00:00",
+  "size": 557,
+  "mime_type": "text/plain",
+  "md5": "233802aa11d08c8b9e8fb13845d628f3",
+  "sha256": "4b390e3517eea6445bdc15db75c610fa7821b16152e305f0e0afc1f03155359f",
+  "preview": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "compressed",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c54b7b001b736e15c4f68d056948ce0d2506ee76ce52dc95fc4adc066650bed7/6b14ba56/reZoNrAf13orNhkFphdxUTN0oUh5YG8e6PtE59nfRYdUilYP414wvJJ0yGkqk4menAvbkuEYsTE-GFa_pT3rkw%3D%3D?uid=0&filename=README1.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:5af55ba48e11cc4160a210bf7bfaa25c5c106f4a501a52413f76cc705dc2377c",
+  "revision": 1796506002380052,
+  "comment_ids": {
+   "public_resource": "1495374130:5af55ba48e11cc4160a210bf7bfaa25c5c106f4a501a52413f76cc705dc2377c",
+   "private_resource": "1495374130:5af55ba48e11cc4160a210bf7bfaa25c5c106f4a501a52413f76cc705dc2377c"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/e1d40ce297380fe4b4e77df11c54d86548791bbfd7303c40999f83f0cefa8f59/6b14ba56/4H31Np8W7G9GZMLiFBoEFTOGbFjTdYDZBy-5_jeqtlvlFSGq08hctAPf5LRJpDi14hiEwQ1cFHGnWb6mEspX3g%3D%3D?uid=0&filename=README1.md&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=557&hid=d04f8700426671c0cb90d1b8e42fc79f&media_type=compressed&tknv=v3&is_direct_zip_experiment=1&etag=233802aa11d08c8b9e8fb13845d628f3"
+ },
+ {
+  "path": "/TS_ВСЕ_РУЧКИ.md",
+  "type": "file",
+  "name": "TS_ВСЕ_РУЧКИ.md",
+  "created": "2026-12-05T21:26:48+00:00",
+  "modified": "2026-12-05T21:26:48+00:00",
+  "size": 40967,
+  "mime_type": "text/plain",
+  "md5": "bdd59f4d95c237362cc6b3b7c68b6832",
+  "sha256": "aa0eb828e840012fe87288a0b6b476fc70dc74ff7e4ed1be5e35467a5fee1f1a",
+  "preview": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "compressed",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/bfa526092d2817c12cb35afca9a55a834fd0652cc39203e8abd8b0b5aab6b93b/6b14ba56/MMDTgYySuJgGP_S0zlIb7fhoY45KJzHfqcJ2GnwNum-9H-4yj6OOtGs8IFkJu6mKMvibRAZnN8cwXU2PkX03jw%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:19e41e9f9afc6f175334ef8cc3e1290cda73701ab1d9cea00deb9faee715dc01",
+  "revision": 1796506009410560,
+  "comment_ids": {
+   "public_resource": "1495374130:19e41e9f9afc6f175334ef8cc3e1290cda73701ab1d9cea00deb9faee715dc01",
+   "private_resource": "1495374130:19e41e9f9afc6f175334ef8cc3e1290cda73701ab1d9cea00deb9faee715dc01"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/01715caa44d6b75e910bdff70e0a8b562e4dc2b613ccd0cc76b5094af62b5f94/6b14ba56/4H31Np8W7G9GZMLiFBoEFZDr_GXw7Za4dd0rka7pCBKNNCQQ2y2UhDunlIMnL9nab9Mt6KY9rTowdcH1w5N4qQ%3D%3D?uid=0&filename=TS_%D0%92%D0%A1%D0%95_%D0%A0%D0%A3%D0%A7%D0%9A%D0%98.md&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=40967&hid=3e828076e37c9ebeed07b53dd8e468d5&media_type=compressed&tknv=v3&is_direct_zip_experiment=1&etag=bdd59f4d95c237362cc6b3b7c68b6832"
+ },
+ {
+  "path": "/TS_СЛОВАРЬ_МЕТИК.md",
+  "type": "file",
+  "name": "TS_СЛОВАРЬ_МЕТИК.md",
+  "created": "2026-12-05T21:26:48+00:00",
+  "modified": "2026-12-05T21:26:48+00:00",
+  "size": 16010,
+  "mime_type": "text/plain",
+  "md5": "7ca06958845fec401560ffcc83c4d738",
+  "sha256": "d61d62a420a6ac767f284507f2d2c3a49a675c3c4d300a64d77da26c407ebba9",
+  "preview": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "compressed",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/b206d5ebfcfc38e77cb16445b4436184734171ef396352b21e3d8faf45c70f3a/6b14ba56/GEk41DrNo1ayzLjPLtmimiKuRLdGGTE5mw9AqfoJXTlM9ppcAb2aWZ0f953UYWys7SKQPKgNELIsA0bMzrnKOQ%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:0c28b1f146303626d940bb7106335e6000779b31bfd8355f7f2889c6f9390eec",
+  "revision": 1796506009114997,
+  "comment_ids": {
+   "public_resource": "1495374130:0c28b1f146303626d940bb7106335e6000779b31bfd8355f7f2889c6f9390eec",
+   "private_resource": "1495374130:0c28b1f146303626d940bb7106335e6000779b31bfd8355f7f2889c6f9390eec"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/c5492d093deb3fcb7b53a1811709d748771945978b767e7906d0576ddc2118df/6b14ba56/4H31Np8W7G9GZMLiFBoEFUXtW1HCMHTZe7AcV1Hi-jcqfni02SIDDIyYVxIEbCnJJlQkqRQ3f1xDLpSF0sm_zA%3D%3D?uid=0&filename=TS_%D0%A1%D0%9B%D0%9E%D0%92%D0%90%D0%A0%D0%AC_%D0%9C%D0%95%D0%A2%D0%98%D0%9A.md&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=16010&hid=12d06f362081f139fe6f5f9228d6f587&media_type=compressed&tknv=v3&is_direct_zip_experiment=1&etag=7ca06958845fec401560ffcc83c4d738"
+ },
+ {
+  "path": "/analytics.py",
+  "type": "file",
+  "name": "analytics.py",
+  "created": "2026-12-05T21:26:47+00:00",
+  "modified": "2026-12-05T21:26:47+00:00",
+  "size": 17271,
+  "mime_type": "text/x-script.python",
+  "md5": "f17830db7fd259bf7f226629694c2257",
+  "sha256": "a68837b67183fcac40948605f8a3005582769c17ae4da4e340c5b070852c8a70",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:ede3e80fbf5efba64eee4c461ae3824a9ab4fea5f56fd450bea178f4ff747f3b",
+  "revision": 1796506007591659,
+  "comment_ids": {
+   "public_resource": "1495374130:ede3e80fbf5efba64eee4c461ae3824a9ab4fea5f56fd450bea178f4ff747f3b",
+   "private_resource": "1495374130:ede3e80fbf5efba64eee4c461ae3824a9ab4fea5f56fd450bea178f4ff747f3b"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/a682f86d13a9611f24c2861a4568119c0bfcd9dd1be7ed35eede2828f69efb32/6b14ba56/4H31Np8W7G9GZMLiFBoEFcQ1gi-MuN4GA99Uwr2QLSWTQ6W1IN1U3u92DA97reMqA5vYymJp6eVEAwjDGIvaiw%3D%3D?uid=0&filename=analytics.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=17271&hid=1632a178b3edc39eaebaa5b1db293240&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=f17830db7fd259bf7f226629694c2257"
+ },
+ {
+  "path": "/capacity.csv",
+  "type": "file",
+  "name": "capacity.csv",
+  "created": "2026-12-05T21:26:42+00:00",
+  "modified": "2026-12-05T21:26:42+00:00",
+  "size": 194,
+  "mime_type": "text/plain",
+  "md5": "2dca819ca97b42f717150ca67820034e",
+  "sha256": "ec84b9a71ea98fe53981384397e7d394fb2c7bd13baf4b13b77ada5c12ba0809",
+  "preview": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "data",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/73280087a56178538cbc0233a04eea791b6dd745200e94a242251d4bfb677cc1/6b14ba56/_717fA4B3sfhq06YNPaJJzN0oUh5YG8e6PtE59nfRYdbKyw3cGWS28jrol9mQ3d4QyW8me8dqQlTDZJfySp6yw%3D%3D?uid=0&filename=capacity.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:7d64cc38211b01483ef4422b9bbf96dd615dbb195633d36ade32642c31fcda90",
+  "revision": 1796506004197511,
+  "comment_ids": {
+   "public_resource": "1495374130:7d64cc38211b01483ef4422b9bbf96dd615dbb195633d36ade32642c31fcda90",
+   "private_resource": "1495374130:7d64cc38211b01483ef4422b9bbf96dd615dbb195633d36ade32642c31fcda90"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/5edd57f6c32b75337e18979e40d52792056f2c5f36be7796094d3c0e86981429/6b14ba56/4H31Np8W7G9GZMLiFBoEFUqfFHrcBg65RV0tCgsufN8rLb0PcprLwIll9e2Iz6XBrfdwFJfAlzhjR7EV97Ejqg%3D%3D?uid=0&filename=capacity.csv&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=194&hid=90deac88f1e69c80258840977a791682&media_type=data&tknv=v3&is_direct_zip_experiment=1&etag=2dca819ca97b42f717150ca67820034e"
+ },
+ {
+  "path": "/catalog.py",
+  "type": "file",
+  "name": "catalog.py",
+  "created": "2026-12-05T21:26:47+00:00",
+  "modified": "2026-12-05T21:26:47+00:00",
+  "size": 18808,
+  "mime_type": "text/x-script.python",
+  "md5": "4c7ed7108644ee3e609cb98c97eb9d5d",
+  "sha256": "63d334d3cf69b706aaf7c0376ab9030da604fa37480143c9de5e8fbce2bb1bf9",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:e821dcdd5d40829b2d0e071f3f9ef35d4c2559ae679a56be7d14b63530251444",
+  "revision": 1796506007350514,
+  "comment_ids": {
+   "public_resource": "1495374130:e821dcdd5d40829b2d0e071f3f9ef35d4c2559ae679a56be7d14b63530251444",
+   "private_resource": "1495374130:e821dcdd5d40829b2d0e071f3f9ef35d4c2559ae679a56be7d14b63530251444"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/45cd8c8e3304d5d8879c8acfa9723f349e937caff0c03b09dcdd5473bad4d6f5/6b14ba56/4H31Np8W7G9GZMLiFBoEFU5n2iVtJ4UgmKWA2oVwR7xVAxnGK48_8dz2q613dWvYl1sw4F-gcDWAvs6FCx00-w%3D%3D?uid=0&filename=catalog.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=18808&hid=b0ad8081d830d241585212662c0bae01&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=4c7ed7108644ee3e609cb98c97eb9d5d"
+ },
+ {
+  "path": "/chart.umd.js",
+  "type": "file",
+  "name": "chart.umd.js",
+  "created": "2026-12-05T21:26:40+00:00",
+  "modified": "2026-12-05T21:26:40+00:00",
+  "size": 205363,
+  "mime_type": "text/plain",
+  "md5": "97b1e04f218f765154e8c7e7f9032b1f",
+  "sha256": "6e708cb2c2b41604db1f5dec01724856ec53ac867899a1e4e2cfb8f0ace6bed9",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:47594038d368b84fba544e76d419797bf089530c844b8eb9adaa157a9705cd66",
+  "revision": 1796506000274994,
+  "comment_ids": {
+   "public_resource": "1495374130:47594038d368b84fba544e76d419797bf089530c844b8eb9adaa157a9705cd66",
+   "private_resource": "1495374130:47594038d368b84fba544e76d419797bf089530c844b8eb9adaa157a9705cd66"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/28c0867f4c7967db281baa2ce86d572d5a00d0273cfa508ad578b14532a4bbb7/6b14ba56/RqHolXIj2G7VjF5mAsUAqC6zHO0unTbjnJU8Xbij-3wRG1lx7Mgu4BCOs3I6pjqE44KykC8qXMH444MKgx9cNw%3D%3D?uid=0&filename=chart.umd.js&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=205363&hid=5c2e0ca70a1c8bece71b3f47d9c395b9&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=97b1e04f218f765154e8c7e7f9032b1f"
+ },
+ {
+  "path": "/config.py",
+  "type": "file",
+  "name": "config.py",
+  "created": "2026-12-05T21:26:46+00:00",
+  "modified": "2026-12-05T21:26:46+00:00",
+  "size": 8228,
+  "mime_type": "text/x-script.python",
+  "md5": "1ba739dd22c13c1aa67874d585963e0f",
+  "sha256": "460f5e7df7a7b429fdb8273c22b522ad1f75b53ccb1b8e7cd797951c46e8f0ff",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:984b8d0233c5810674e9f2b5803a83634b067b4baa1926e665b5ef1891baed4f",
+  "revision": 1796506007101977,
+  "comment_ids": {
+   "public_resource": "1495374130:984b8d0233c5810674e9f2b5803a83634b067b4baa1926e665b5ef1891baed4f",
+   "private_resource": "1495374130:984b8d0233c5810674e9f2b5803a83634b067b4baa1926e665b5ef1891baed4f"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/8230e440c0b3aaedf4ec8e04d9510cf993ddad25dcfad9e6868501844a5900f2/6b14ba56/4H31Np8W7G9GZMLiFBoEFS2_QMNF1nCsfU8WrgFVxd7XEmwSPCgfExMUcnsDpK66mtO-wUNgA7fq8KYJybSTyQ%3D%3D?uid=0&filename=config.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=8228&hid=2f2142ff34931fca810dbb64ac68ac85&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=1ba739dd22c13c1aa67874d585963e0f"
+ },
+ {
+  "path": "/database.py",
+  "type": "file",
+  "name": "database.py",
+  "created": "2026-12-05T21:26:46+00:00",
+  "modified": "2026-12-05T21:26:46+00:00",
+  "size": 11744,
+  "mime_type": "text/x-script.python",
+  "md5": "df55530aa0831fc7cc9a6e706c37c19b",
+  "sha256": "45a724c15669ee78a5433bceafd6d559a3642ff1a8df65741d77b3522c4bd442",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:8f1967d4255a362e63f7e7e614e616211a1b1a4d9a37efef3013c3213110e4a6",
+  "revision": 1796506007095294,
+  "comment_ids": {
+   "public_resource": "1495374130:8f1967d4255a362e63f7e7e614e616211a1b1a4d9a37efef3013c3213110e4a6",
+   "private_resource": "1495374130:8f1967d4255a362e63f7e7e614e616211a1b1a4d9a37efef3013c3213110e4a6"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/9b2e38e52427bb7c2be732875b8a9f378fc7f67f953eb528cde3e264ddfd29e3/6b14ba56/4H31Np8W7G9GZMLiFBoEFZMYzNs1Yn-IaEwjAnRbHQfGrL-Psyl3GPnkkfZfgzLYBQ1VNBlRzzR-8V2YdIM79A%3D%3D?uid=0&filename=database.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=11744&hid=60e440bb98132d12a5f72554984943b3&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=df55530aa0831fc7cc9a6e706c37c19b"
+ },
+ {
+  "path": "/etl.py",
+  "type": "file",
+  "name": "etl.py",
+  "created": "2026-12-05T21:26:46+00:00",
+  "modified": "2026-12-05T21:26:46+00:00",
+  "size": 32759,
+  "mime_type": "text/x-script.python",
+  "md5": "3155a2508f2dd2567f725ca8137f721b",
+  "sha256": "f73f09f1e5e8ff466169efe578c8ab62f37e55ae73561d8c05bbe819ffe42c1e",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:0dea495232570fc85f3deb03c043ace3dda1c98d2f5e17750ab3b0fc858f3f7a",
+  "revision": 1796506006450619,
+  "comment_ids": {
+   "public_resource": "1495374130:0dea495232570fc85f3deb03c043ace3dda1c98d2f5e17750ab3b0fc858f3f7a",
+   "private_resource": "1495374130:0dea495232570fc85f3deb03c043ace3dda1c98d2f5e17750ab3b0fc858f3f7a"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/d948bc19aa5d1885044841c1a6a6e072035ea1d02b7e1973a40434360440bb56/6b14ba56/4H31Np8W7G9GZMLiFBoEFd3gN3n3sOEWc-rxWpd-VjouInryKcvwbBRR2439s1k_ObYJd6-LwKFkuCCaJSsfIg%3D%3D?uid=0&filename=etl.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=32759&hid=582c8e7e2585ed72ab29ea7e3296edf8&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=3155a2508f2dd2567f725ca8137f721b"
+ },
+ {
+  "path": "/fabric_stock.csv",
+  "type": "file",
+  "name": "fabric_stock.csv",
+  "created": "2026-12-05T21:26:42+00:00",
+  "modified": "2026-12-05T21:26:42+00:00",
+  "size": 249,
+  "mime_type": "text/plain",
+  "md5": "2eca9e43b62b6b0abb9354e78ea11d88",
+  "sha256": "2d77e30dea7adfb67879adfee70356963c45baa8d8a9b6cd312e78a1e6cba8b3",
+  "preview": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "data",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/84c4e7aa7d015c9fa68c9065113f885f24830b42333ae2197081fb29b6b8d92f/6b14ba56/Tb1UWMxP1j2HTmVes2I86zN0oUh5YG8e6PtE59nfRYcXW_Nk7GGZU47NI8OqiyHR9zXh650nUY1C7_5uFUjKTA%3D%3D?uid=0&filename=fabric_stock.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:ed06353087fe09f9456321b70e6cb19752274ba841b3f3c73693541a01a5677b",
+  "revision": 1796506003472482,
+  "comment_ids": {
+   "public_resource": "1495374130:ed06353087fe09f9456321b70e6cb19752274ba841b3f3c73693541a01a5677b",
+   "private_resource": "1495374130:ed06353087fe09f9456321b70e6cb19752274ba841b3f3c73693541a01a5677b"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/116d66923f5b5df8d56ff76c88f4db950aa87ecf2e4103e36f8481bf26ccbb52/6b14ba56/4H31Np8W7G9GZMLiFBoEFcR3eGxbMJ3GGjur7v_Mop1DmmU1bN_lyE4uy-eDPBahSc6MQaOWDooUcpFO4wIi-Q%3D%3D?uid=0&filename=fabric_stock.csv&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=249&hid=584c473e4c749072eade0678f08a292f&media_type=data&tknv=v3&is_direct_zip_experiment=1&etag=2eca9e43b62b6b0abb9354e78ea11d88"
+ },
+ {
+  "path": "/management.py",
+  "type": "file",
+  "name": "management.py",
+  "created": "2026-12-05T21:26:45+00:00",
+  "modified": "2026-12-05T21:26:45+00:00",
+  "size": 14969,
+  "mime_type": "text/x-script.python",
+  "md5": "1eaf34248c9d5a3c70a8071ec65a93e0",
+  "sha256": "c8fd7a8df2440e95ae9e250dd99df5921bb32e26b3b2d03e61cdf9b1a7543c49",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:3fcd274219b18877a7d395b2505717411705cbea4b6d95efb24a05915cfc65bc",
+  "revision": 1796506005972569,
+  "comment_ids": {
+   "public_resource": "1495374130:3fcd274219b18877a7d395b2505717411705cbea4b6d95efb24a05915cfc65bc",
+   "private_resource": "1495374130:3fcd274219b18877a7d395b2505717411705cbea4b6d95efb24a05915cfc65bc"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/30d66f6a542467d1d53d382837f8d91609770603b6087aa5ed2033026df5ad37/6b14ba56/4H31Np8W7G9GZMLiFBoEFZoFQd_BM2d2QxYMrUHF438QGdbo4brKQvZ9fN-m5FzbA9fDvUpIjr_cbd6GTr7VGA%3D%3D?uid=0&filename=management.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=14969&hid=c500b81618255ae710c0a0b27a2a1433&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=1eaf34248c9d5a3c70a8071ec65a93e0"
+ },
+ {
+  "path": "/nomenclature.csv",
+  "type": "file",
+  "name": "nomenclature.csv",
+  "created": "2026-12-05T21:26:42+00:00",
+  "modified": "2026-12-05T21:26:42+00:00",
+  "size": 311,
+  "mime_type": "text/plain",
+  "md5": "7f99277216f29cc0d280cb0f36a85f36",
+  "sha256": "1ee3da53f091328b454283d368b11b3923a6f9f8cba87466373292c4b121c36e",
+  "preview": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "data",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/c79a9ea49cacae0b737d563162b3d273d8a5718dad600e4019a1040019bb4836/6b14ba57/N283GGi4syH5EPrK_MKMeTN0oUh5YG8e6PtE59nfRYcN9qP0cYTbljlg6AdszuPsF8GBc2MdnAa1urGsltYmIA%3D%3D?uid=0&filename=nomenclature.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:79d6064d7e53c45e642064243040ca249ac55cc1c2cc74f40ce59aba000a9f5e",
+  "revision": 1796506003282250,
+  "comment_ids": {
+   "public_resource": "1495374130:79d6064d7e53c45e642064243040ca249ac55cc1c2cc74f40ce59aba000a9f5e",
+   "private_resource": "1495374130:79d6064d7e53c45e642064243040ca249ac55cc1c2cc74f40ce59aba000a9f5e"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/abd367eeed78cf684a08bf803aa9ecb3eb5acd24d384301fe05c23c0abd94a5e/6b14ba57/4H31Np8W7G9GZMLiFBoEFfZqQXd-WBwT7QT4rTLWq45megwAJvP54GqiSc-xoSsZ7sl2R4MrEcxr_7DksUKStQ%3D%3D?uid=0&filename=nomenclature.csv&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=311&hid=23ac1d5073580387077f149bff4f26b0&media_type=data&tknv=v3&is_direct_zip_experiment=1&etag=7f99277216f29cc0d280cb0f36a85f36"
+ },
+ {
+  "path": "/ozon_api.py",
+  "type": "file",
+  "name": "ozon_api.py",
+  "created": "2026-12-05T21:26:46+00:00",
+  "modified": "2026-12-05T21:26:46+00:00",
+  "size": 22599,
+  "mime_type": "text/x-script.python",
+  "md5": "f8bcc18657778073a66e4605cf9b3167",
+  "sha256": "37df415519384a09e9ff312bc6dace54cab6630612fb5e9245d5f6cc33ac87e6",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:34fb01cc335e096e38dbce8e647c2c7aeaaaaf5ce8700801e679b3aaeb7a265a",
+  "revision": 1796506006419490,
+  "comment_ids": {
+   "public_resource": "1495374130:34fb01cc335e096e38dbce8e647c2c7aeaaaaf5ce8700801e679b3aaeb7a265a",
+   "private_resource": "1495374130:34fb01cc335e096e38dbce8e647c2c7aeaaaaf5ce8700801e679b3aaeb7a265a"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/dd7df52fba939ae1097640fcade77d6b95dd80dd77c4f548d91e1e172e761231/6b14ba57/4H31Np8W7G9GZMLiFBoEFds-yy3uMuk-bfcmPyEn-JJyITcHl_fvDpa4m4ztTHEqTQ7Q7r9hR7E4MyxvSv8Qig%3D%3D?uid=0&filename=ozon_api.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=22599&hid=e48b4183e611d944c5388e52afb3eab5&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=f8bcc18657778073a66e4605cf9b3167"
+ },
+ {
+  "path": "/parsers.py",
+  "type": "file",
+  "name": "parsers.py",
+  "created": "2026-12-05T21:26:45+00:00",
+  "modified": "2026-12-05T21:26:45+00:00",
+  "size": 17748,
+  "mime_type": "text/x-script.python",
+  "md5": "d439f243a6160bca3b1a08c7aa095df2",
+  "sha256": "5a1f463200b2d6438da3b321dc004be3b6f59587e7cd61e44a4d6726c3aafdb8",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:ea1b54539f6a4cc35113124430937e9b6ddb48fbd6a751f1356d9097eaf8deb9",
+  "revision": 1796506006210589,
+  "comment_ids": {
+   "public_resource": "1495374130:ea1b54539f6a4cc35113124430937e9b6ddb48fbd6a751f1356d9097eaf8deb9",
+   "private_resource": "1495374130:ea1b54539f6a4cc35113124430937e9b6ddb48fbd6a751f1356d9097eaf8deb9"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/38bd526b3a4ff071cd75750d08511f51321ec3edc704916a61e046e1dde4a5e5/6b14ba57/4H31Np8W7G9GZMLiFBoEFcZfZRCeLdPnzZUiiVJxH6ThxpWcs-7-MIV2FBgJmweqE6TNkeinJmN6sLxicQ_o_A%3D%3D?uid=0&filename=parsers.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=17748&hid=01df75cd28c92e8355783c96a4efdb49&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=d439f243a6160bca3b1a08c7aa095df2"
+ },
+ {
+  "path": "/price_template_skeleton.json",
+  "type": "file",
+  "name": "price_template_skeleton.json",
+  "created": "2026-12-05T21:26:42+00:00",
+  "modified": "2026-12-05T21:26:42+00:00",
+  "size": 40836,
+  "mime_type": "application/json",
+  "md5": "aef7f26647782a8ba40761d5da60f21b",
+  "sha256": "1aa1ba3c7866eeb0dd3c735858f92b490f392de285ff7a705ab815b78c31be22",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:e790c63a8dbd59521b39817168ab97680b007763d5af3ca7fc2f5fa15c857d46",
+  "revision": 1796506003222734,
+  "comment_ids": {
+   "public_resource": "1495374130:e790c63a8dbd59521b39817168ab97680b007763d5af3ca7fc2f5fa15c857d46",
+   "private_resource": "1495374130:e790c63a8dbd59521b39817168ab97680b007763d5af3ca7fc2f5fa15c857d46"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/f7de38be18bd9674102e8290f0fcfc28e3ee907947d783dadd7927d9fd1ade71/6b14ba57/4H31Np8W7G9GZMLiFBoEFWVS_VIOsvA2UC2BaMYNb7vDD_o0rDYwxVTs20rlA0k3UMFsOBEWYbP9IaZjB9MeZA%3D%3D?uid=0&filename=price_template_skeleton.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=40836&hid=8796a8aae9570ca4550d7f9266bb1f75&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=aef7f26647782a8ba40761d5da60f21b"
+ },
+ {
+  "path": "/probe_step0.py",
+  "type": "file",
+  "name": "probe_step0.py",
+  "created": "2026-12-05T21:26:40+00:00",
+  "modified": "2026-12-05T21:26:40+00:00",
+  "size": 5469,
+  "mime_type": "text/x-script.python",
+  "md5": "0e1fb67033c1eb8739b40cc01bcc0d60",
+  "sha256": "5cfa0ff0a6a8ca4de2817985cfef7bcbd83cfa41b6b8cc41ec49a849d262e439",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:fde62c3aa0c25bd9d2c08245c185b5bbd82dbdf68d1c50d6b4cc63c2605fc621",
+  "revision": 1796506001184539,
+  "comment_ids": {
+   "public_resource": "1495374130:fde62c3aa0c25bd9d2c08245c185b5bbd82dbdf68d1c50d6b4cc63c2605fc621",
+   "private_resource": "1495374130:fde62c3aa0c25bd9d2c08245c185b5bbd82dbdf68d1c50d6b4cc63c2605fc621"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/2a31c9883b9f2193137c0963fbf7111588aa46b425eead51e5e376599d5c6167/6b14ba57/4H31Np8W7G9GZMLiFBoEFTjMQn7ejyczKwN6CPkh5RTq-QO3o8Znjx7dpAS4ApMBTueEmJ9m5ijjtX0XDxXtOQ%3D%3D?uid=0&filename=probe_step0.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=5469&hid=a1f0ff03b2403f6e0e3ca577c2bb857b&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=0e1fb67033c1eb8739b40cc01bcc0d60"
+ },
+ {
+  "path": "/production_1c.py",
+  "type": "file",
+  "name": "production_1c.py",
+  "created": "2026-12-05T21:26:45+00:00",
+  "modified": "2026-12-05T21:26:45+00:00",
+  "size": 27815,
+  "mime_type": "text/x-script.python",
+  "md5": "6e558f20777323b658d1e05b18cb5806",
+  "sha256": "64c064a9fd393326ed0fd59286313248d767edcc828d56db6e55a8e781462c7d",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:de940f8870457d028e86aeb862f4ed85a0e2355bd9100c5db24eb1883b6588d3",
+  "revision": 1796506005685758,
+  "comment_ids": {
+   "public_resource": "1495374130:de940f8870457d028e86aeb862f4ed85a0e2355bd9100c5db24eb1883b6588d3",
+   "private_resource": "1495374130:de940f8870457d028e86aeb862f4ed85a0e2355bd9100c5db24eb1883b6588d3"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/f613b66eb63b4d851aac24936546b97f80c448d8a56731805eedf82b99639d79/6b14ba57/4H31Np8W7G9GZMLiFBoEFYzci1DFV5okDv6GvnhXCdgtZkKp4X5W92Cf7WY-qS7FBe4RLIv6Hq6Ti6erdZmo8A%3D%3D?uid=0&filename=production_1c.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=27815&hid=5bbbae767105e78cc0fad7712f4e7b1c&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=6e558f20777323b658d1e05b18cb5806"
+ },
+ {
+  "path": "/production_core.py",
+  "type": "file",
+  "name": "production_core.py",
+  "created": "2026-12-05T21:26:45+00:00",
+  "modified": "2026-12-05T21:26:45+00:00",
+  "size": 27500,
+  "mime_type": "text/x-script.python",
+  "md5": "b81370baaacee40a0560e113659c8acb",
+  "sha256": "1cc67f853fc45b6f792414add08376a93b345a710e4b746e910c9c81a06d7ffe",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:53030612fb9d0ff79e90a11caf6a6f6618e916cfc566e1ba732391bba5c6f648",
+  "revision": 1796506005328120,
+  "comment_ids": {
+   "public_resource": "1495374130:53030612fb9d0ff79e90a11caf6a6f6618e916cfc566e1ba732391bba5c6f648",
+   "private_resource": "1495374130:53030612fb9d0ff79e90a11caf6a6f6618e916cfc566e1ba732391bba5c6f648"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/81d35c67606ec70853909fdcac3d5f765dd065c2370c27bd2e4edeee61a36f81/6b14ba57/4H31Np8W7G9GZMLiFBoEFdrVNgM22NuNooLq64BFe-Ohgo4O3VQqqxY4jnbfeJM0W0uk8I9t5Hzr6qqfPMrJEA%3D%3D?uid=0&filename=production_core.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=27500&hid=c612cb611aa078c0af613a532eafab14&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=b81370baaacee40a0560e113659c8acb"
+ },
+ {
+  "path": "/production_orders.csv",
+  "type": "file",
+  "name": "production_orders.csv",
+  "created": "2026-12-05T21:26:42+00:00",
+  "modified": "2026-12-05T21:26:42+00:00",
+  "size": 375,
+  "mime_type": "text/plain",
+  "md5": "4e52e46155156521350440e8543623ba",
+  "sha256": "e1c29e67849892d9293294b0352822a0cf5c5a54b8aebb884e1689416231f90b",
+  "preview": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "data",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/f9da2cb14b8c0ca0141298866d63c0350b45cb97358376bda9ac9d46025c3d99/6b14ba57/Xb8IPw4YZbdmW_rsC2-y8DN0oUh5YG8e6PtE59nfRYeHCv2v0IhKeuB1ZMbTEAjCPrmv-BGPDNuTsty0iQwZKg%3D%3D?uid=0&filename=production_orders.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:310592d82b0325f9ab4466ab5125c3501f221f489cd4b018648aeacdd0df8c0b",
+  "revision": 1796506002959984,
+  "comment_ids": {
+   "public_resource": "1495374130:310592d82b0325f9ab4466ab5125c3501f221f489cd4b018648aeacdd0df8c0b",
+   "private_resource": "1495374130:310592d82b0325f9ab4466ab5125c3501f221f489cd4b018648aeacdd0df8c0b"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/f9724b991be2bb1e1e0e5c127aa1681b92070a48a8510c4a4caa40d7e91d081f/6b14ba57/4H31Np8W7G9GZMLiFBoEFVzJtn_UyiUkPaoGnPVPXtOmFmJcT4ovii5aFCK6rXlObTTj0ju1_KcdggU7n5LylA%3D%3D?uid=0&filename=production_orders.csv&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=375&hid=cb569f64fd0a8a63d656fc34afb66713&media_type=data&tknv=v3&is_direct_zip_experiment=1&etag=4e52e46155156521350440e8543623ba"
+ },
+ {
+  "path": "/sales_1c.csv",
+  "type": "file",
+  "name": "sales_1c.csv",
+  "created": "2026-12-05T21:26:41+00:00",
+  "modified": "2026-12-05T21:26:41+00:00",
+  "size": 128,
+  "mime_type": "text/plain",
+  "md5": "312e86537a6525bdda7a542768e0208f",
+  "sha256": "5836e292ca19b0785c34cf2412b4ea1a2bc85fce8fbea2c72db515d8aa8a5b86",
+  "preview": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "data",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/920520bebac12016901eb4c58481e2e71788a4e9febb843dda7242e5e43c6ce2/6b14ba57/M3_kda0Fg_jSN7isAL5uGzN0oUh5YG8e6PtE59nfRYdYq_tNjq-fjctzrvSXlY6176oXWJ60R8aqZENZwG6OaA%3D%3D?uid=0&filename=sales_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:02b31f995cd0e1d8927c4843600b733b2adf8579e512d602b3c6b305bd032d22",
+  "revision": 1796506001731682,
+  "comment_ids": {
+   "public_resource": "1495374130:02b31f995cd0e1d8927c4843600b733b2adf8579e512d602b3c6b305bd032d22",
+   "private_resource": "1495374130:02b31f995cd0e1d8927c4843600b733b2adf8579e512d602b3c6b305bd032d22"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/0142ac33bfe02e74bd56c48d9784729422ed103b372e6b891c36bb2b8424a4d3/6b14ba57/4H31Np8W7G9GZMLiFBoEFU0S8qEizUBIbLA0xkjGqexGffKSNz4sddVrhHiCfZS5Odpe1IUyMzicn-R9fj9q7g%3D%3D?uid=0&filename=sales_1c.csv&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=128&hid=03250f3ef9bcb3b03bd1e08248f0cdd7&media_type=data&tknv=v3&is_direct_zip_experiment=1&etag=312e86537a6525bdda7a542768e0208f"
+ },
+ {
+  "path": "/sales_1c.py",
+  "type": "file",
+  "name": "sales_1c.py",
+  "created": "2026-12-05T21:26:44+00:00",
+  "modified": "2026-12-05T21:26:44+00:00",
+  "size": 18505,
+  "mime_type": "text/x-script.python",
+  "md5": "a93d7f765e4f098528a9bfee4bf51b70",
+  "sha256": "f9613fc12c99a3257cea5eb9ed20a8b864101a988bb127ea0cdd9137f4e32b39",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:acb1e33867b1b9602526084014de95029dd87409d0d534cd6cfd14f75c2c1d42",
+  "revision": 1796506004605958,
+  "comment_ids": {
+   "public_resource": "1495374130:acb1e33867b1b9602526084014de95029dd87409d0d534cd6cfd14f75c2c1d42",
+   "private_resource": "1495374130:acb1e33867b1b9602526084014de95029dd87409d0d534cd6cfd14f75c2c1d42"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/464a4fe7469bf72e88a7edc517e98d4d748a8f51be4cc1895a4bf1275f032d2e/6b14ba57/4H31Np8W7G9GZMLiFBoEFSI7y6T4HJhQDuFoFeiL2zPGSAM5Ju7q3mqMMAlkhhnT_VWatawgnjeFdNx0tBq_YQ%3D%3D?uid=0&filename=sales_1c.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=18505&hid=5edc9e65871b1f36f66fb4a6a39e369e&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=a93d7f765e4f098528a9bfee4bf51b70"
+ },
+ {
+  "path": "/stock_1c.csv",
+  "type": "file",
+  "name": "stock_1c.csv",
+  "created": "2026-12-05T21:26:41+00:00",
+  "modified": "2026-12-05T21:26:41+00:00",
+  "size": 276,
+  "mime_type": "text/plain",
+  "md5": "e8141e1407557fb90b50a1acd0b730bb",
+  "sha256": "4f6a7ab1e7c674d48498add718a9df4c38a13316947879429f69fa76e38b5331",
+  "preview": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "data",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/5beafac01e0deccfa142bce01a25addac73680b0dea118f635d6c999d373db74/6b14ba57/lyT0lpAtwzV2Ws3Tg_KO_TN0oUh5YG8e6PtE59nfRYf6c2jnmn68Lvpfl-9Yy6GgWwGeyjfMlCsxZh6poPNZ9Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:a98da39c599e71b759d10e0e6eeccc97534f01412d6f680f31d302a63263e073",
+  "revision": 1796506001990207,
+  "comment_ids": {
+   "public_resource": "1495374130:a98da39c599e71b759d10e0e6eeccc97534f01412d6f680f31d302a63263e073",
+   "private_resource": "1495374130:a98da39c599e71b759d10e0e6eeccc97534f01412d6f680f31d302a63263e073"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/fdbccd2585e1414478cc931066b0e2b288089e159d2ee034fa148f93d30d9ab8/6b14ba57/4H31Np8W7G9GZMLiFBoEFR-EbiUsi3ukdvKTwrD0JKlDs7Cx_nIhSMgKsNILoMV2gYFjLCIlukh7c06-wiw96Q%3D%3D?uid=0&filename=stock_1c.csv&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=276&hid=40ecfec5d03907c6132e20091fca51e7&media_type=data&tknv=v3&is_direct_zip_experiment=1&etag=e8141e1407557fb90b50a1acd0b730bb"
+ },
+ {
+  "path": "/structure.py",
+  "type": "file",
+  "name": "structure.py",
+  "created": "2026-12-05T21:26:44+00:00",
+  "modified": "2026-12-05T21:26:44+00:00",
+  "size": 3738,
+  "mime_type": "text/x-script.python",
+  "md5": "535a713fac631c5a9d31f1a6b76fb324",
+  "sha256": "5d6ef9d8d94ec7f79cb5c0419d4357ec2859afaabfdff143a9272e7c06376ad3",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:982c8b5dd59442267d59a91f5cf6835a1abfbd092b5834537e98f9e5801e645f",
+  "revision": 1796506004842606,
+  "comment_ids": {
+   "public_resource": "1495374130:982c8b5dd59442267d59a91f5cf6835a1abfbd092b5834537e98f9e5801e645f",
+   "private_resource": "1495374130:982c8b5dd59442267d59a91f5cf6835a1abfbd092b5834537e98f9e5801e645f"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/ba38415f319a9975ee04b6a9542f1abb990148f2a195f2443968de8ed87c3e5b/6b14ba57/4H31Np8W7G9GZMLiFBoEFbqHOJcWVnlkBtw1Qm8fxzl8TfPKlBH1_9aK_buqvdTU403C6vkmfkU8R0oLQhicsg%3D%3D?uid=0&filename=structure.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=3738&hid=e406d62a1d6d0392f611f9643210b6d4&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=535a713fac631c5a9d31f1a6b76fb324"
+ },
+ {
+  "path": "/ts-registry.json",
+  "type": "file",
+  "name": "ts-registry.json",
+  "created": "2026-12-05T21:26:47+00:00",
+  "modified": "2026-12-05T21:26:47+00:00",
+  "size": 67164,
+  "mime_type": "application/json",
+  "md5": "d0fe8518e5915669a091c6fcc5e8f057",
+  "sha256": "efe71e4375f0896fc4a324519e9ad0d565c3796cefc9622119cd8293da0e7c6c",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:f76eaad8ba7a0b2dc8eeffe81312b0d23a4014e68d1dd710f1b372a29bcae61a",
+  "revision": 1796506007885140,
+  "comment_ids": {
+   "public_resource": "1495374130:f76eaad8ba7a0b2dc8eeffe81312b0d23a4014e68d1dd710f1b372a29bcae61a",
+   "private_resource": "1495374130:f76eaad8ba7a0b2dc8eeffe81312b0d23a4014e68d1dd710f1b372a29bcae61a"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/d629484a1b2de204994cead3da6a7abc0d0665f65c9f3557511a1490cf3792c1/6b14ba57/4H31Np8W7G9GZMLiFBoEFdrPmVAH0fRUGHPdpxWccFq7KdUyhbUmpwHuiemDOmZje1D3aNpvf7jRjVgKyvad0w%3D%3D?uid=0&filename=ts-registry.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=67164&hid=dd11903b05094e3f74d448be78fdcf92&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=d0fe8518e5915669a091c6fcc5e8f057"
+ },
+ {
+  "path": "/ts_client.py",
+  "type": "file",
+  "name": "ts_client.py",
+  "created": "2026-12-05T21:26:41+00:00",
+  "modified": "2026-12-05T21:26:41+00:00",
+  "size": 6666,
+  "mime_type": "text/x-script.python",
+  "md5": "b1c61a9c302773adf764cb0d7075b3c7",
+  "sha256": "b8854186eefcf1526823061f077da47910d9a605406f82debad65437521e6277",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:83c265fc678b730292fc7e3816ef7cc964750775209c212f8d05cc39f73f1a06",
+  "revision": 1796506001441960,
+  "comment_ids": {
+   "public_resource": "1495374130:83c265fc678b730292fc7e3816ef7cc964750775209c212f8d05cc39f73f1a06",
+   "private_resource": "1495374130:83c265fc678b730292fc7e3816ef7cc964750775209c212f8d05cc39f73f1a06"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/e75ff31096baead3a9083f7ffb1a588f7cc2199fc8820e76671f6e7a38752881/6b14ba57/4H31Np8W7G9GZMLiFBoEFU0NKXF0NndiP1QWV-2nlgYVbUpShLvtlwjO4IL4MwOL7-7QJwSk2DK1T9EjoXsv5w%3D%3D?uid=0&filename=ts_client.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=6666&hid=261b835c9089bcb69ee1399765d553c5&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=b1c61a9c302773adf764cb0d7075b3c7"
+ },
+ {
+  "path": "/wb.py",
+  "type": "file",
+  "name": "wb.py",
+  "created": "2026-12-05T21:26:44+00:00",
+  "modified": "2026-12-05T21:26:44+00:00",
+  "size": 42229,
+  "mime_type": "text/plain",
+  "md5": "5ed2113b668c8738bd0a229fce5b8cd4",
+  "sha256": "91adcf58d779df08857cacf2059e69073788b60eb6a762b0aab7afc171ae2230",
+  "preview": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/6e614b434c608a5a54dfdd134ff09661eefd4000fddf9b16a7a918ebafb3c34d/6b14ba57/TeLyL5NOOQ0BdCF0UkwtDzN0oUh5YG8e6PtE59nfRYczOEVjSbCWCrq0G96w9A0lsw_A38Kupjlgukw4tuVBIw%3D%3D?uid=0&filename=wb.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:728c09aef556811fbcf355961ddf6a56d66cd58d9452e68f7ce2e9810fbc05e7",
+  "revision": 1796506005372762,
+  "comment_ids": {
+   "public_resource": "1495374130:728c09aef556811fbcf355961ddf6a56d66cd58d9452e68f7ce2e9810fbc05e7",
+   "private_resource": "1495374130:728c09aef556811fbcf355961ddf6a56d66cd58d9452e68f7ce2e9810fbc05e7"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/e5c6be2f5de2bedce9a9baa0697b802b63056c879dccf7f1658f4a300617f1f0/6b14ba57/4H31Np8W7G9GZMLiFBoEFbBiMM-2zM_p2Hdq5IDt2EL10D5bgl38WQqeGRkYYeNmZOTKxMGHgfsJHmdTmP_m0Q%3D%3D?uid=0&filename=wb.py&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=42229&hid=20ec9609c30e2d0015fdf937c3e823c7&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=5ed2113b668c8738bd0a229fce5b8cd4"
+ },
+ {
+  "path": "/wb_finance.py",
+  "type": "file",
+  "name": "wb_finance.py",
+  "created": "2026-12-05T21:26:44+00:00",
+  "modified": "2026-12-05T21:26:44+00:00",
+  "size": 32708,
+  "mime_type": "text/x-script.python",
+  "md5": "e14f5301911993eaf02449aeeb54a756",
+  "sha256": "6a436085c5431069be1683ce746d9497584976d906489dae49f57ee26e2e9226",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:5f3a7bccfb60dae48f88b6a04e350b1201606259bc674e7167ac495ea63ae9a4",
+  "revision": 1796506004641501,
+  "comment_ids": {
+   "public_resource": "1495374130:5f3a7bccfb60dae48f88b6a04e350b1201606259bc674e7167ac495ea63ae9a4",
+   "private_resource": "1495374130:5f3a7bccfb60dae48f88b6a04e350b1201606259bc674e7167ac495ea63ae9a4"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/11591214a374265c3cc7e4b0dfb0b0cad4d79e3f34f8826fcaaefc1ba1c76f0a/6b14ba57/4H31Np8W7G9GZMLiFBoEFSssXPg7mII1YwW3e6PhM-c9xeKnZyWPp-_c38WZ8dLSCri5RIs5GTR8DnAR0jtJUA%3D%3D?uid=0&filename=wb_finance.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=32708&hid=0ef1fc41571c07055320c7082d70a5df&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=e14f5301911993eaf02449aeeb54a756"
+ },
+ {
+  "path": "/wh_names.json",
+  "type": "file",
+  "name": "wh_names.json",
+  "created": "2026-12-05T21:26:40+00:00",
+  "modified": "2026-12-05T21:26:40+00:00",
+  "size": 575,
+  "mime_type": "application/json",
+  "md5": "4bea3ed08231335a7b8f56ed696dccba",
+  "sha256": "9ff30a73e9542c7d02c62a823fd87dc9ed3cd66f8d0e0a23943ede0754bbec92",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "unknown",
+  "resource_id": "1495374130:a03c75fc1963167083f23210e517147b1568e534edd8c18cc54052f35d1838d0",
+  "revision": 1796506001184538,
+  "comment_ids": {
+   "public_resource": "1495374130:a03c75fc1963167083f23210e517147b1568e534edd8c18cc54052f35d1838d0",
+   "private_resource": "1495374130:a03c75fc1963167083f23210e517147b1568e534edd8c18cc54052f35d1838d0"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/f660292618530189552fdee0a9796dc15d9eaaf818813f4f91d71fcb396957e8/6b14ba57/4H31Np8W7G9GZMLiFBoEFYvfWnk6n1L4_MDP3i7-90J4fUeGgCAlgUjJNj1wF_pK2MF5Ebr1Y0Je8NMtjs16iw%3D%3D?uid=0&filename=wh_names.json&disposition=attachment&hash=&limit=0&content_type=application%2Fjson&owner_uid=0&fsize=575&hid=c09489a7118cd3a8f511702592a9d177&media_type=unknown&tknv=v3&is_direct_zip_experiment=1&etag=4bea3ed08231335a7b8f56ed696dccba"
+ },
+ {
+  "path": "/xls_lite.py",
+  "type": "file",
+  "name": "xls_lite.py",
+  "created": "2026-12-05T21:26:43+00:00",
+  "modified": "2026-12-05T21:26:43+00:00",
+  "size": 20291,
+  "mime_type": "text/x-script.python",
+  "md5": "109a4382d500318bbdecfa5278755e60",
+  "sha256": "eb15e360032363c2c88b9dc4c658f5c7d97a9595f3e9232ca46cd26b419896b9",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:d76e759f881f483724621f8b6c3b5ee8ef6d1738900295d896119312d80d899c",
+  "revision": 1796506003998689,
+  "comment_ids": {
+   "public_resource": "1495374130:d76e759f881f483724621f8b6c3b5ee8ef6d1738900295d896119312d80d899c",
+   "private_resource": "1495374130:d76e759f881f483724621f8b6c3b5ee8ef6d1738900295d896119312d80d899c"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/58078435791176741cfee45bcd6d6e6fe86ecdfc6e79f503aa9884dd43b67298/6b14ba57/4H31Np8W7G9GZMLiFBoEFb18-wn34peP35GCKiook5ocwyW4wJrFaEOOAc2QhDL73BROmMeGwTGahfkZ6OI5RQ%3D%3D?uid=0&filename=xls_lite.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=20291&hid=490add029fa082316949fc50e79c881d&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=109a4382d500318bbdecfa5278755e60"
+ },
+ {
+  "path": "/ym.py",
+  "type": "file",
+  "name": "ym.py",
+  "created": "2026-12-05T21:26:42+00:00",
+  "modified": "2026-12-05T21:26:42+00:00",
+  "size": 11159,
+  "mime_type": "text/plain",
+  "md5": "9c37265a3a8e73fad045152961714780",
+  "sha256": "59f2a87bce167bf3208f9fb907352599fff34e29f88e6f0564dbc91b1e80c548",
+  "preview": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "sizes": [
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1",
+    "name": "DEFAULT"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXS&crop=0",
+    "name": "XXXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXS&crop=0",
+    "name": "XXS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XS&crop=0",
+    "name": "XS"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "S"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=M&crop=0",
+    "name": "M"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=L&crop=0",
+    "name": "L"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XL&crop=0",
+    "name": "XL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXL&crop=0",
+    "name": "XXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=XXXL&crop=0",
+    "name": "XXXL"
+   },
+   {
+    "url": "https://downloader.disk.yandex.ru/preview/a47c7397b8498387e399fb0e3a5d4e1a72264f4527ba4b27bf4a422b6d2a0762/6b14ba57/EMe2sBhtG9o5AV7EGT7sMmZn1BBXPzs1RWAlJaNqOqR_1XvEqrPSkUCuA_GLmALQrznjVg8erYMQNTjUgpx37w%3D%3D?uid=0&filename=ym.py&disposition=inline&hash=&limit=0&content_type=image%2Fjpeg&owner_uid=0&tknv=v3&is_direct_zip_experiment=1&size=S&crop=0",
+    "name": "C"
+   }
+  ],
+  "resource_id": "1495374130:de65ffd2956af778a79f11410f06ee943b3e04738b5ecaa2a48b4ea04271e0d6",
+  "revision": 1796506004202702,
+  "comment_ids": {
+   "public_resource": "1495374130:de65ffd2956af778a79f11410f06ee943b3e04738b5ecaa2a48b4ea04271e0d6",
+   "private_resource": "1495374130:de65ffd2956af778a79f11410f06ee943b3e04738b5ecaa2a48b4ea04271e0d6"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/2291ff16e10fc9fceba9da30021b259fa3b3fc5c41c910dbbf29c03f76fe40f4/6b14ba57/4H31Np8W7G9GZMLiFBoEFbw0-ALbyFXSE18sodCiaxVsgbT2uAOnRgDZt4PS_MjvefrcVpPJTl4Y-ezTTCNZow%3D%3D?uid=0&filename=ym.py&disposition=attachment&hash=&limit=0&content_type=text%2Fplain&owner_uid=0&fsize=11159&hid=c41f5e0d441f86920dcad9181c30811f&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=9c37265a3a8e73fad045152961714780"
+ },
+ {
+  "path": "/ym_finance.py",
+  "type": "file",
+  "name": "ym_finance.py",
+  "created": "2026-12-05T21:26:44+00:00",
+  "modified": "2026-12-05T21:26:44+00:00",
+  "size": 37510,
+  "mime_type": "text/x-script.python",
+  "md5": "936629b4a00cc1bd0fbd7efa5becc96a",
+  "sha256": "86758e14b109ce036ddfd8c8b7964226822c5869257bb7b990057c892982a743",
+  "public_key": "ufvBZxw7PPEJKqKW+vUj6swl0kMzpblLPhnmX6Ssozvu6Z5pUkB/Da0eNKaSBgvTq/J6bpmRyOJonT3VoXnDag==",
+  "media_type": "development",
+  "resource_id": "1495374130:3c8717ed1a90be6310cf3dfc4cd772495b336d9523247af8b8bbb09c66fcaa73",
+  "revision": 1796506004397512,
+  "comment_ids": {
+   "public_resource": "1495374130:3c8717ed1a90be6310cf3dfc4cd772495b336d9523247af8b8bbb09c66fcaa73",
+   "private_resource": "1495374130:3c8717ed1a90be6310cf3dfc4cd772495b336d9523247af8b8bbb09c66fcaa73"
+  },
+  "exif": {},
+  "antivirus_status": "clean",
+  "file": "https://downloader.disk.yandex.ru/disk/d964ce89394ddcd89c1cb06c0b756f7320122d56b9a26de62d7a77b6a929aafa/6b14ba57/4H31Np8W7G9GZMLiFBoEFcrOFNnoM98_8ZwGoOfjsmoO9R8zmAN111LNOH6kps4LFwZ7LIk8eTZgyFhRoy0WnA%3D%3D?uid=0&filename=ym_finance.py&disposition=attachment&hash=&limit=0&content_type=text%2Fx-script.python&owner_uid=0&fsize=37510&hid=8c621a6037a4c57f6b9c1b46bc0135ad&media_type=development&tknv=v3&is_direct_zip_experiment=1&etag=936629b4a00cc1bd0fbd7efa5becc96a"
+ }
+]

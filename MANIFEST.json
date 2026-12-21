@@ -1,0 +1,24 @@
+{
+ "version": "0.8.0",
+ "kind": "update",
+ "built": "2026-12-19T21:40:15",
+ "files": [
+  "README.md",
+  "STATUS.md",
+  "VERSION",
+  "app/cards.py",
+  "app/keys.py",
+  "app/server.py",
+  "app/static/app.js",
+  "app/static/index.html",
+  "app/static/styles.css",
+  "app/sync.py",
+  "docs/ПЕРЕНОС_В_НОВЫЙ_ЧАТ.md",
+  "docs/РЕЛИЗЫ.md",
+  "mvd.py",
+  "tests/test_sync.py",
+  "tools/build_release.py",
+  "tools/dom_smoke.js",
+  "tools/ui_check.py"
+ ]
+}

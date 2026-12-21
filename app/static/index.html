@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MVD · управленческий контур</title>
+<link rel="stylesheet" href="styles.css?v=20">
+</head>
+<body>
+<div class="shell">
+
+  <!-- ══ левое меню: разделы → инструменты раздела ══ -->
+  <aside class="side">
+    <div class="brand">
+      <span class="logo">M</span>
+      <div class="brand-t"><b>MVD</b><div class="mut" style="font-size:11px">данные TrueStats как есть</div></div>
+      <button id="btn-burger" class="burger" title="свернуть меню" aria-label="свернуть меню">
+        <span></span><span></span><span></span></button>
+    </div>
+    <nav id="nav" role="navigation" aria-label="Разделы"></nav>
+    <div class="side-foot">
+      <button id="btn-theme" class="ghost sm" title="Светлая / тёмная тема">◐ тема</button>
+      <span class="mut" id="ver"></span>
+    </div>
+  </aside>
+
+  <div class="main">
+    <!-- ══ сквозные фильтры: площадка · кабинет · бренд · модель ══ -->
+    <header class="top">
+      <div class="filters">
+        <div class="fgroup" id="f-mps">
+          <span class="flab">Площадки</span>
+          <button class="chip mp Ozon" data-mp="Ozon">Ozon</button>
+          <button class="chip mp WB" data-mp="WB">Wildberries</button>
+          <button class="chip mp YM" data-mp="YM">Яндекс Маркет</button>
+        </div>
+        <div class="fgroup cabs">
+          <span class="flab">Кабинеты</span>
+          <button id="cab-btn" class="chip selbtn">все кабинеты ▾</button>
+          <span id="cab-pop" class="pop"></span>
+        </div>
+        <div class="fgroup">
+          <span class="flab">Бренд</span>
+          <select id="f-brand" class="sel"></select>
+        </div>
+        <div class="fgroup grow">
+          <span class="flab">Модель / артикул</span>
+          <input id="f-q" class="inp" placeholder="Ивет, Шайни, 3015145333…">
+        </div>
+      </div>
+      <div class="fgroup period">
+        <span class="flab">Период</span>
+        <button class="chip pr on" data-days="7">7 дн</button>
+        <button class="chip pr" data-days="14">14 дн</button>
+        <button class="chip pr" data-days="30">30 дн</button>
+        <button class="chip pr" data-days="90">90 дн</button>
+        <button id="p-cal" class="cal-btn" title="выбрать период в календаре: один клик — начало, второй — конец">
+          <span id="p-cal-txt">период</span><i class="car">▾</i>
+        </button>
+        <span class="mut cov" id="p-cov">—</span>
+      </div>
+      <div id="cal-pop" class="cal-pop"></div>
+      <div class="top-right">
+        <div class="mut" id="period-lab">—</div>
+        <button id="btn-refresh" class="ghost sm">↻ обновить</button>
+        <span class="dot" id="status-dot"></span>
+      </div>
+    </header>
+
+    <!-- ═══════════ ДАШБОРД (свод / площадка) ═══════════ -->
+    <section class="scr on" id="scr-dash">
+      <div class="hd">
+        <div><h1 id="d-title">Свод бизнеса</h1>
+          <div class="sub" id="d-sub">—</div></div>
+        <div class="note" id="d-basis"></div>
+      </div>
+      <div class="kpis" id="d-kpis"></div>
+      <div class="note" id="d-money-note"></div>
+      <div class="card" id="c-days-wrap">
+        <h3>По дням: продажи · к выводу · прибыль</h3>
+        <div class="sub">своя подневная база (TS main/products за каждый день) — ряд уважает выбранные площадку, кабинет и период</div>
+        <div class="chips" id="ch-days-metrics"></div>
+        <canvas id="c-days" height="120"></canvas>
+        <div class="note" id="ch-days-note"></div>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <h3>Где деньги: площадки и кабинеты</h3>
+          <div class="sub">продажи после СПП, сумма к выводу и прибыль в выбранном разрезе</div>
+          <canvas id="c-mp" height="150"></canvas>
+          <table class="t" id="t-cab"></table>
+        </div>
+        <div class="card">
+          <h3>Склад: из чего состоит остаток</h3>
+          <div class="sub">ФБО целиком = на складе + в пути к клиенту + в пути обратно; ФБС — отдельная база</div>
+          <div class="stk" id="d-stock"></div>
+          <h3 style="margin-top:14px">Бренды и категории</h3>
+          <table class="t" id="t-brand"></table>
+        </div>
+      </div>
+      <div class="grid g2">
+        <div class="card"><h3>Топ моделей по продажам</h3>
+          <div class="sub">модель = первый сегмент vendorCode; клик — откроет карточку модели</div>
+          <table class="t" id="t-topmodels"></table></div>
+        <div class="card"><h3>Топ артикулов</h3>
+          <div class="sub">строки таблицы артикулов TrueStats</div>
+          <table class="t" id="t-topart"></table></div>
+      </div>
+      <div class="card" id="c-trend-wrap">
+        <div class="hd-in">
+          <h3>Динамика по дням · <span id="ch-span">—</span></h3>
+          <div class="row wr">
+            <button class="chip pr2 on" data-r="daily">по дням</button>
+            <button class="chip pr2" data-r="weekly">по неделям</button>
+            <button class="chip tg on" data-t="prev">предыдущий период</button>
+            <button class="chip tg on" data-t="fc">прогноз +7</button>
+            <button class="ghost sm" id="ch-all">все метрики</button>
+            <button class="ghost sm" id="ch-money"> только деньги</button>
+          </div>
+        </div>
+        <div class="chips" id="ch-metrics"></div>
+        <div class="chart-box"><canvas id="c-trend" height="150"></canvas></div>
+        <div class="src" id="ch-note">ряд суточных агрегатов TrueStats (aggregated-view/day): TS отдаёт их
+          по всему профилю кабинета, без разбивки по площадке и артикулу. Прогнос — линейный тренд ×
+          коэффициент дня недели: оценка для планирования, не факт и не обещание.</div>
+      </div>
+    </section>
+
+    <!-- ═══════════ МОДЕЛИ ═══════════ -->
+    <section class="scr" id="scr-models">
+      <div class="hd">
+        <div><h1>Модели</h1><div class="sub">одна строка ИТОГО по модели + строка на каждый кабинет — решение принимается по модели целиком</div></div>
+        <div class="hd-in">
+          <input id="m-q" class="inp" placeholder="найти модель">
+          <input id="m-min" class="inp num" type="number" placeholder="мин. заказов" title="отсечь шум: моделей с меньшим числом заказов">
+          <span class="mut" id="m-count"></span>
+        </div>
+      </div>
+      <div class="note" id="m-note"></div>
+      <div class="card"><table class="t wide" id="t-models"></table></div>
+    </section>
+
+    <!-- ═══════════ ОСТАТКИ ═══════════ -->
+    <section class="scr" id="scr-stocks">
+      <div class="hd">
+        <div><h1 id="s-title">Остатки</h1><div class="sub">все запасы из TrueStats: склад, пути, ФБС, свой склад</div></div>
+        <div class="hd-in"><span class="mut" id="s-count"></span></div>
+      </div>
+      <div class="kpis sm" id="s-kpis"></div>
+      <div class="grid g3">
+        <div class="card"><h3>Дефицит</h3><div class="sub">меньше 7 дней покрытия доступным остатком</div>
+          <table class="t" id="t-def"></table></div>
+        <div class="card"><h3>Неликвид</h3><div class="sub">остаток есть, выкупов за период нет</div>
+          <div id="s-dead" class="big"></div></div>
+        <div class="card"><h3>По кабинетам</h3><table class="t" id="t-stockcab"></table></div>
+      </div>
+      <div class="card"><h3>Артикулы</h3>
+        <div class="sub">клик по заголовку — сортировка</div>
+        <table class="t wide" id="t-stock"></table></div>
+    </section>
+
+    <!-- ═══════════ ОТГРУЗКА ФБО ═══════════ -->
+    <section class="scr" id="scr-fbo">
+      <div class="hd">
+        <div><h1>Отгрузка ФБО</h1>
+          <div class="sub">позиция = модель + цвет + <b>размер</b>. Заказы/выкупы — TrueStats за период,
+            штрихкоды и остатки — из кабинета площадки. «В пути к клиенту» делим по % выкупа:
+            выкупленное на склад не вернётся</div></div>
+        <div class="hd-in">
+          <button id="f-rows" class="ghost sm">⇣ размеры из TS</button>
+          <button id="f-cab-pull" class="ghost sm">⇣ штрихкоды и склады из кабинета</button>
+          <button id="f-csv" class="pri sm">⤓ CSV для склада</button>
+          <button id="f-xlsx" class="ghost sm" title="если Excel всё же нужен">⤓ XLSX</button>
+        </div>
+      </div>
+      <div class="filters">
+        <div class="fgroup">
+          <span class="flab">Кабинеты (по площадке)</span>
+          <button id="fb-cab-btn" class="chip selbtn">все кабинеты ▾</button>
+          <span id="fb-cab-pop" class="pop"></span>
+        </div>
+        <div class="fgroup">
+          <span class="flab">Период данных</span>
+          <input id="f-from" type="hidden"><input id="f-to" type="hidden">
+          <button id="fb-cal" class="cal-btn"><span id="fb-cal-txt">выбрать период</span><i class="car">▾</i></button>
+          <span id="fb-cal-pop" class="cal-pop"></span>
+        </div>
+        <div class="fgroup">
+          <span class="flab">На сколько дней везём</span>
+          <input id="f-hz" class="inp num" type="number" value="14" style="width:64px">
+        </div>
+        <div class="fgroup">
+          <span class="flab">База расчёта</span>
+          <select id="f-basis" class="inp sel">
+            <option value="orders">по заказам (остаток на заказ)</option>
+            <option value="sales">по выкупам</option>
+          </select>
+        </div>
+        <div class="fgroup">
+          <span class="flab">Ограничения</span>
+          <label class="mut" title="склад собирает пачками по 5 шт: округляем ВНИЗ уже после того, как посчитали, сколько можно снять с ФБС">
+            <input id="f-div5" type="checkbox" checked> пачками по
+            <input id="f-step" class="inp num" type="number" value="5" style="width:50px"> шт</label>
+          <label class="mut"><input id="f-keep" type="checkbox" checked> оставить на ФБС не меньше
+            <input id="f-min" class="inp num" type="number" value="5" style="width:50px"></label>
+          <label class="mut"><input id="f-cover" type="checkbox" checked> «в пути к клиенту» тоже считать</label>
+          <label class="mut"><input id="f-all" type="checkbox"> показывать и без отгрузки</label>
+        </div>
+        <div class="fgroup grow">
+          <span class="flab">Поиск</span>
+          <input id="f-q" class="inp" placeholder="Ивет, Фрида, размер…">
+        </div>
+      </div>
+      <div class="kpis sm" id="f-kpis"></div>
+      <div class="note" id="f-note"></div>
+      <div class="card"><h3>Что везём на склад</h3>
+        <div class="sub">наведение на «склад» — остатки модели по складам; клик по строке — дрилл по размерам.
+          Баркод помечен источником: <b>кабинет</b> — наш, <b>TrueStats</b> — сверить вручную</div>
+        <table class="t wide" id="t-fbo"></table></div>
+    </section>
+
+    <!-- ═══════════ ШТРИХКОДЫ (БАЗА ЗНАНИЙ) ═══════════ -->
+
+
+    <section class="scr" id="scr-kb">
+      <div class="hd">
+        <div><h1>Штрихкоды · база знаний</h1>
+          <div class="sub">главный ключ позиции — официальный GTIN вида <b>4…</b>: он одинаков на Ozon, WB,
+            ЯМ и в 1С. Площадочные артикулы (offer_id, nmID, SKU) привязаны к нему</div></div>
+        <div class="hd-in">
+          <button id="k-pull" class="ghost sm">⇣ штрихкоды WB из кабинета</button>
+          <button id="k-csv" class="pri sm">⤓ CSV базы знаний</button>
+        </div>
+      </div>
+      <div class="filters">
+        <div class="fgroup grow">
+          <span class="flab">Поиск</span>
+          <input id="k-q" class="inp" placeholder="4670435926310 · Ивет · Фрида-3">
+        </div>
+        <div class="fgroup">
+          <span class="flab">Площадка</span>
+          <span id="k-mp" class="chips"></span>
+        </div>
+        <div class="fgroup">
+          <span class="flab">Показывать</span>
+          <label class="mut"><input id="k-cross" type="checkbox"> только связки 2+ площадок</label>
+          <label class="mut"><input id="k-conf" type="checkbox"> только спорное</label>
+        </div>
+        <span class="mut" id="k-count"></span>
+      </div>
+      <div class="kpis sm" id="k-kpis"></div>
+      <div class="note" id="k-note"></div>
+      <div class="card"><h3>Штрихкод → модель, цвет, размер, артикулы площадок</h3>
+        <div class="sub">клик по строке — дерево: модель → цвет → размер → что где лежит.
+          Зелёный штрихкод — позиция найдена на двух и более площадках</div>
+        <table class="t wide" id="t-kb"></table></div>
+    </section>
+
+    <!-- ═══════════ КАРТИНА (недельная матрица) ═══════════ -->
+    <section class="scr" id="scr-picture">
+      <span id="ln-cal-pop" class="cal-pop"></span>
+      <div class="hd">
+        <div><h1>Картина</h1>
+          <div class="sub">недельная матрица «Заказы | Выкуп | %выкупа» по модель+цвет — как в файле
+            коллег, только цифры тянутся из кабинетов и сохраняются</div></div>
+        <div class="hd-in">
+          <button id="q-build" class="ghost sm">⇣ собрать недели из TS</button>
+          <button id="q-xlsx" class="ghost sm">⤓ выгрузить (CSV)</button>
+        </div>
+      </div>
+      <div class="filters">
+        <div class="fgroup">
+          <span class="flab">Кабинет</span>
+          <button id="q-cab-btn" class="chip selbtn">все кабинеты ▾</button>
+          <span id="q-cab-pop" class="pop"></span>
+        </div>
+        <div class="fgroup">
+          <span class="flab">Недель</span>
+          <input id="q-n" class="inp num" type="number" value="8" min="2" max="26" style="width:60px">
+        </div>
+        <div class="fgroup">
+          <span class="flab">Последняя неделя заканчивается</span>
+          <input id="q-anchor" type="hidden">
+          <button id="qa-cal" class="cal-btn"><span id="qa-cal-txt">выбрать день</span><i class="car">▾</i></button>
+          <span id="qa-cal-pop" class="cal-pop"></span>
+        </div>
+        <div class="fgroup">
+          <span class="flab">Сортировка</span>
+          <select id="q-sort" class="inp sel">
+            <option value="orders">по заказам</option>
+            <option value="sales">по выкупам</option>
+            <option value="stock">по остатку</option>
+            <option value="growth">по росту</option>
+            <option value="article">по алфавиту</option>
+          </select>
+        </div>
+        <div class="fgroup grow">
+          <span class="flab">Поиск</span>
+          <input id="q-q" class="inp" placeholder="Плюма, ДЖЕЙМС…">
+        </div>
+      </div>
+      <div class="kpis sm" id="q-kpis"></div>
+      <div class="note" id="q-note"></div>
+      <div class="card"><h3>Динамика по неделям</h3>
+        <div class="sub">«КСЗ» — склад в неделях покрытия; комментарий и дата выхода — ручные, сохраняются сразу</div>
+        <div class="wr"><table class="t wide" id="t-pic"></table></div></div>
+    </section>
+
+    <!-- ═══════════ СИСТЕМНЫЙ ЖУРНАЛ ═══════════ -->
+    <section class="scr" id="scr-log">
+      <div class="hd">
+        <div><h1>Системный журнал</h1>
+          <div class="sub">все синхронизации, ошибки страниц и долгие ответы API — чтобы отдать файл
+            и понять, что произошло, без гадания</div></div>
+        <div class="hd-in">
+          <select id="g-lvl" class="inp sel">
+            <option value="">все уровни</option><option value="error">только ошибки</option>
+            <option value="warn">ошибки и предупреждения</option>
+          </select>
+          <input id="g-day" type="hidden">
+          <button id="gd-cal" class="cal-btn"><span id="gd-cal-txt">все дни</span><i class="car">▾</i></button>
+          <span id="gd-cal-pop" class="cal-pop"></span>
+          <button id="g-refresh" class="ghost sm">↻ обновить</button>
+          <button id="g-dl" class="pri sm">⤓ скачать журнал</button>
+        </div>
+      </div>
+      <div class="kpis sm" id="g-kpis"></div>
+      <div class="note" id="g-note"></div>
+      <div class="card"><h3>Последние события</h3>
+        <div class="sub">логи лежат в data/logs/ · файлы старше 14 дней удаляются автоматически</div>
+        <div class="log" id="g-list"></div></div>
+    </section>
+
+    <!-- ═══════════ ЮНИТ-ЭКОНОМИКА ═══════════ -->
+    <section class="scr" id="scr-unit">
+      <div class="hd">
+        <div><h1 id="u-title">Юнит-экономика</h1>
+          <div class="sub">таблица для решения «какую цену ставить»: факт TS слева, планировщик справа</div></div>
+        <div class="hd-in">
+          <input id="u-q" class="inp" placeholder="найти модель">
+          <label class="mut">цель маржи <input id="u-goal" class="inp num" type="number" value="20" style="width:56px"> %</label>
+          <button id="u-export" class="ghost sm">⤓ выгрузить план цен (CSV)</button>
+          <button id="u-clear" class="ghost sm">✕ сбросить правки</button>
+        </div>
+      </div>
+      <div class="kpis sm" id="u-kpis"></div>
+      <div class="note" id="u-note"></div>
+      <div class="card"><table class="t wide" id="t-unit"></table></div>
+    </section>
+
+    <!-- ═══════════ АНАЛИТИКА КАРТОЧЕК (из API кабинета, не из TS) ═══════════ -->
+    <section class="scr" id="scr-cards">
+      <div class="hd">
+        <div><h1 id="c-title">Аналитика карточек</h1>
+          <div class="sub">то, чего в TrueStats нет: показы, переходы, корзины — из API кабинета, историей по дням</div></div>
+        <div class="hd-in">
+          <select id="c-days" class="sel"><option value="7">7 дней</option><option value="14" selected>14 дней</option><option value="30">30 дней</option></select>
+          <button id="c-load" class="pri sm">⇓ Загрузить историю</button>
+        </div>
+      </div>
+      <div class="kpis sm" id="c-kpis"></div>
+      <div class="note" id="c-note"></div>
+      <div class="grid g2">
+        <div class="card"><h3>Воронка карточки</h3>
+          <div class="sub">показы → переходы → корзина → заказ · база: API кабинета, SKU×день</div>
+          <div id="c-funnel"></div></div>
+        <div class="card"><div class="hd-in"><h3>По дням</h3>
+            <div class="row wr"><button class="chip tgc on" data-t="prev">пред. период</button>
+              <button class="chip tgc" data-t="fc">прогноз +7</button></div></div>
+          <div class="chips" id="c-metrics"></div>
+          <div class="chart-box"><canvas id="c-chart" height="150"></canvas></div>
+          <div class="mut" id="c-status" style="margin-top:8px"></div></div>
+      </div>
+      <div class="card"><div class="hd-in"><h3>Карточки</h3>
+          <span class="mut" id="c-cov"></span></div>
+        <div class="sub">клик по строке — карточка SKU с дневным рядом; сортировка — по шапке колонки</div>
+        <table class="t wide" id="t-cards"></table></div>
+    </section>
+
+    <!-- ═══════════ СИНХРОНИЗАЦИЯ ═══════════ -->
+    <!-- ═══════════ СИНХРОНИЗАЦИЯ: один пульт на все данные ═══════════ -->
+    <section class="scr" id="scr-sync">
+      <div class="hd">
+        <div><h1>Синхронизация</h1>
+          <div class="sub">одно место: что качать, что уже лежит по дням, где дыры и ошибки
+            и качается ли само. Всё скачанное хранится локально в вашей базе</div></div>
+        <div class="hd-in">
+          <button id="sy-log" class="ghost sm" title="файл со всеми прогонами, шагами и ошибками — его можно прислать в чат">⇓ журнал синхронизаций</button>
+          <button id="sy-refresh" class="ghost sm">⟳ обновить</button>
+        </div>
+      </div>
+      <div id="h-kpis" class="kpis"></div>
+      <div class="note" id="h-note"></div>
+
+      <div class="card" id="sy-run">
+        <div class="hd-in"><h3>Загрузка данных</h3><span class="mut" id="sy-run-lab"></span></div>
+        <div class="filters sy-filters">
+          <div class="fgroup period">
+            <span class="flab">Период</span>
+            <button class="chip pr" data-days="7">7 дн</button>
+            <button class="chip pr" data-days="14">14 дн</button>
+            <button class="chip pr" data-days="30">30 дн</button>
+            <button class="chip pr" data-days="90">90 дн</button>
+            <button id="sy-cal" class="cal-btn" title="один календарь на всё приложение"><span id="sy-cal-txt">период</span><i class="car">▾</i></button>
+          </div>
+          <div class="fgroup">
+            <span class="flab">Режим</span>
+            <span class="seg" id="sy-mode">
+              <button class="on" data-mode="gaps" title="качать только недостающие дни и повторить те, что упали">только дыры и ошибки</button>
+              <button data-mode="full" title="перезапросить весь период заново, даже если данные есть">перезапросить всё</button>
+            </span>
+          </div>
+        </div>
+        <div id="sy-cal-pop" class="cal-pop"></div>
+        <div class="sy-parts" id="sy-parts"></div>
+        <div class="row wr">
+          <button id="sy-go" class="pri">▶ Загрузить выбранное</button>
+          <button id="sy-gaps" class="ghost" title="только недостающие дни и ошибки, по основным источникам">⟳ закрыть дыры за период</button>
+          <button id="sy-last" class="ghost" title="быстро: последние 3 дня по основным источникам">⇖ последние 3 дня</button>
+          <span class="mut" id="sy-plan-lab"></span>
+        </div>
+        <div class="bar-wrap"><i id="sy-bar"></i></div>
+        <div id="sy-steps" class="sy-steps"></div>
+        <pre id="sy-live" class="log"></pre>
+      </div>
+
+      <div class="card" id="sy-auto-card">
+        <div class="hd-in"><h3>Автодокачка по таймеру</h3><span class="mut" id="sy-auto-lab"></span></div>
+        <div class="sub">пока страница закрыта, MVD сам докачивает последние дни и повторяет
+          то, что упало. Дыры не копятся.</div>
+        <div class="filters" id="sy-auto"></div>
+      </div>
+
+      <div class="card">
+        <div class="hd-in"><h3>Покрытие по дням</h3><span class="mut" id="h-span"></span>
+          <label class="chk mut" title="спрятать источники, у которых всё загружено"><input type="checkbox" id="sy-only-gaps"> только строки с дырами</label></div>
+        <div class="cal-strip" id="cov-strip"></div>
+        <div class="tw"><table class="tbl cov" id="h-cov"></table></div>
+        <div class="legend"><span class="cov-ok">■</span> день загружен ·
+          <span class="cov-gap">■</span> дыра — нет данных · <span class="cov-na">■</span> снимок/окно, не по дням ·
+          ⇣ — докачать источник за период</div>
+        <div class="legend"><span class="cov-ok">■</span> день загружен ·
+          <span class="cov-gap">■</span> дыра — нет данных · <span class="cov-na">■</span> снимок/окно, не по дням ·
+          ⇣ — докачать источник за период</div>
+      </div>
+
+      <div class="card">
+        <div class="hd-in"><h3>Кабинеты площадок: кто качается, кто встал</h3>
+          <button id="sy-keys-check" class="ghost sm">проверить все ключи</button></div>
+        <div class="sub">по каждому кабинету видно: есть ли ключ, сколько дней лежит, когда
+          последний раз качался и с какой ошибкой упал. Красная строка = кабинет не отдаёт данные.</div>
+        <table class="t" id="sy-cabs"></table>
+      </div>
+
+      <div class="card">
+        <div class="hd-in"><h3>Последние прогоны</h3>
+          <span class="mut">что качалось, сколько заняло, где ошибка</span></div>
+        <div id="sy-hist"></div>
+      </div>
+
+      <div class="card" id="c-keys">
+        <div class="hd-in"><h3>Ключи кабинетов площадок</h3>
+          <span class="mut" id="k-status"></span>
+          <button class="ghost sm" id="k-rescan" title="Перескать dop/.env: подхватит ключи, добавленные руками в файл">найти ключи в .env</button></div>
+        <div class="sub">Аналитика карточек (показы, корзины, позиция) есть только в API самой
+          площадки — TrueStats её не отдаёт. Ключи живут локально: в <b>dop/.env</b> и в базе MVD,
+          наружу из приложения показывается только маска. Сюда же попадают ключи, уже заведённые в .env.</div>
+        <table class="t" id="t-keys"></table>
+        <details class="kadd"><summary>+ добавить или изменить ключ кабинета</summary>
+          <div class="grid g4 form">
+            <label>Площадка<select id="k-mp" class="sel"><option>Ozon</option><option>Wildberries</option>
+              <option>Яндекс Маркет</option></select></label>
+            <label>Название кабинета<input id="k-label" class="inp" placeholder="Monill, Детский бум…"></label>
+            <label>Client-Id / campaignId<input id="k-cid" class="inp" placeholder="Ozon: 2321984 · ЯМ: 149212262"></label>
+            <label>Ключ (токен)<input id="k-key" class="inp" type="password" placeholder="вставьте токен, он не показывается"></label>
+            <label>Secret / businessId<input id="k-secret" class="inp" type="password" placeholder="Ozon: secret Performance · ЯМ: businessId"></label>
+            <label>Метка в .env<input id="k-env" class="inp" placeholder="авто: OZON_MONILL_API_KEY"></label>
+          </div>
+          <div class="row"><button id="k-save" class="pri">Сохранить ключ</button>
+            <span class="mut">пустое поле ключа при правке = оставить прежний токен</span></div>
+        </details>
+        <pre id="k-log" class="log"></pre>
+      </div>
+
+
+      <details class="big"><summary>Готовность данных на стороне TrueStats и все разделы API</summary>
+      <div class="card">
+        <div class="ch hd-in">Готовность данных на стороне TrueStats <span class="mut">/v1/data-readiness</span>
+          <button id="h-ready" class="ghost sm">⟳ спросить TrueStats</button></div>
+        <div class="tw" id="h-ready-box"></div>
+      </div>
+      <div class="card">
+        <div class="ch">Разделы API TrueStats <span class="mut" id="h-api-n"></span></div>
+        <div id="h-api"></div>
+      </div>
+      </details>
+
+      <div class="card">
+        <div class="ch">Правки значений <span class="mut">хранятся локально, применяются к витринам</span></div>
+        <div class="filters">
+          <div class="fgroup"><span class="flab">День</span><input type="hidden" id="h-e-day">
+            <button id="he-cal" class="cal-btn sm"><span id="he-cal-txt">выбрать день</span><i class="car">▾</i></button>
+            <span id="he-cal-pop" class="cal-pop"></span></div>
+          <div class="fgroup"><span class="flab">Артикул</span><input type="text" id="h-e-art" placeholder="пусто = весь день"></div>
+          <div class="fgroup"><span class="flab">Метрика</span><select id="h-e-metric"></select></div>
+          <div class="fgroup"><span class="flab">Новое значение</span><input type="text" id="h-e-val" placeholder="перезапишет источник"></div>
+          <div class="fgroup grow"><span class="flab">Комментарий</span><input type="text" id="h-e-note" placeholder="зачем правим"></div>
+          <div class="fgroup"><span class="flab">&nbsp;</span><button id="h-e-save" class="pri sm">✎ сохранить правку</button></div>
+        </div>
+        <div class="note" id="h-e-now">Выберите день и метрику — покажу, что сейчас в источнике.</div>
+        <div class="note mut">Правка = <b>новое значение</b> (перезапись, не прибавка). День + артикул + кабинет → конкретная строка;
+          день + артикул → сумма по кабинетам; день без артикула → итог дня. Исходник TrueStats не меняется:
+          правка хранится локально и применяется к витринам, «вернуть источник» откатывает её точно.</div>
+        <div class="tw"><table class="tbl" id="h-edits"></table></div>
+      </div>
+      <div class="card">
+        <div class="ch">Ozon Performance · OAuth рекламного кабинета</div>
+        <div id="h-perf"></div>
+      </div>
+      <div class="card">
+        <div class="ch">Ozon Seller · доступ через OAuth частного приложения</div>
+        <div id="h-oauth"></div>
+      </div>
+
+      <details class="big"><summary>Служебное: вызовы TrueStats в этой сессии</summary>
+        <div class="card"><table class="t" id="t-calls"></table>
+          <div class="bar-wrap"><i id="sync-bar"></i></div>
+          <div id="s-sync" class="mut"></div>
+          <pre id="sync-log" class="log"></pre></div>
+      </details>
+    </section>
+
+    <!-- ═══════════ СВЕРКА ═══════════ -->
+    <section class="scr" id="scr-trust">
+      <div class="hd"><div><h1>Сверка и полнота</h1>
+        <div class="sub">проверки «одна метка — одна база» и покрытие данных</div></div></div>
+      <div class="card"><h3>Контрольные соотношения</h3><table class="t" id="t-checks"></table></div>
+      <div class="grid g2">
+        <div class="card"><h3>Полнота по аккаунтам</h3><table class="t" id="t-readiness"></table></div>
+        <div class="card"><h3>Кабинеты в TrueStats</h3><table class="t" id="t-accounts"></table></div>
+      </div>
+      <div class="card"><h3>Кабинеты и юрлица</h3>
+        <div class="sub">имена аккаунтов в TS не доказывают юрлицо — сверка через seller-info площадки
+          (read-only). Ярлык МVD — то, что видно в интерфейсе.</div>
+        <div class="row" style="margin:8px 0"><button id="b-verify" class="ghost sm">⟳ Сверить юрлица с API кабинетов</button>
+          <span class="mut" id="v-status"></span></div>
+        <table class="t" id="t-registry"></table>
+        <div class="sub" style="margin-top:10px"><b>Что проверить не удалось</b></div>
+        <div class="list" id="l-unverified"></div></div>
+      <div class="card"><h3>Справочник метрик</h3><div id="l-dict"></div></div>
+    </section>
+
+    <!-- ═══════════ НАСТРОЙКИ ═══════════ -->
+    <section class="scr" id="scr-settings">
+      <div class="hd"><div><h1>Настройки</h1><div class="sub">токен, глубина загрузки, база ДРР</div></div></div>
+      <div class="grid g2">
+        <div class="card"><h3>Доступ к TrueStats</h3>
+          <div id="s-token" class="mut"></div>
+          <div class="row" style="margin-top:8px">
+            <input id="f-token" class="inp grow" type="password" placeholder="ts_…">
+            <button id="b-eye" class="ghost sm">👁</button><button id="b-token" class="pri sm">Сохранить</button></div>
+          <h3 style="margin-top:16px">Режим загрузки</h3>
+          <div class="form">
+            <label>Период, дней<input id="f-period" class="inp num" type="number"></label>
+            <label>Страниц товаров<input id="f-pages" class="inp num" type="number"></label>
+            <label>Бюджет запросов/сутки<input id="f-budget" class="inp num" type="number"></label>
+            <label>Интервал, сек<input id="f-interval" class="inp num" type="number" step="0.05"></label>
+            <label>База ДРР<select id="f-drr" class="sel"></select></label>
+          </div>
+          <button id="b-save" class="pri sm" style="margin-top:10px">Сохранить настройки</button></div>
+        <div class="card"><h3>Слои данных</h3><div class="list" id="l-layers"></div>
+          <h3 style="margin-top:16px">Тема</h3>
+          <div class="row"><button class="ghost sm" data-theme-set="light">светлая</button>
+            <button class="ghost sm" data-theme-set="dark">тёмная</button>
+            <button class="ghost sm" data-theme-set="auto">по времени</button></div></div>
+      </div>
+    </section>
+
+    <div class="modal" id="modal"><div class="modal-box"><div class="modal-hd">
+        <b id="md-title"></b><button class="ghost sm" id="md-x">✕</button></div>
+      <div class="modal-body" id="md-body"></div></div></div>
+  </div>
+</div>
+<script src="chart.umd.js"></script>
+<script src="app.js?v=29"></script>
+</body>
+</html>

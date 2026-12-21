@@ -1,0 +1,18 @@
+{
+  "period_days": 14,
+  "reload_days": 7,
+  "drr_base": "drr",
+  "theme": "auto",
+  "light_hours": [
+    7,
+    19
+  ],
+  "budget_daily": 10000,
+  "min_interval": 1.05,
+  "products_pages": 4,
+  "backfill_from": "2025-04-15",
+  "cabinets_enabled": false,
+  "onec_enabled": false,
+  "onec_inbox": [],
+  "save_raw": true
+}
